@@ -16,7 +16,7 @@
 <text x="592" y="111"><tspan font-weight="600">83.4%</tspan><tspan class="m"> 2990 / 3585</tspan></text>
 <text x="16" y="145">Verilator</text>
 <rect class="trk" x="150" y="132" width="430" height="18" rx="4"><title>42 not supported</title></rect>
-<rect class="p" x="150.0" y="132" width="288.5" height="18" rx="4"><title>2422 passed (67.6%)</title></rect>
-<rect class="f" x="440.5" y="132" width="132.5" height="18" rx="4"><title>1121 failed (31.3%)</title></rect>
-<text x="592" y="145"><tspan font-weight="600">67.6%</tspan><tspan class="m"> 2422 / 3585</tspan></text>
+<rect class="p" x="150.0" y="132" width="289.9" height="18" rx="4"><title>2434 passed (67.9%)</title></rect>
+<rect class="f" x="441.9" y="132" width="131.0" height="18" rx="4"><title>1109 failed (30.9%)</title></rect>
+<text x="592" y="145"><tspan font-weight="600">67.9%</tspan><tspan class="m"> 2434 / 3585</tspan></text>
 </svg>
