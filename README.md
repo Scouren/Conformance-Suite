@@ -292,7 +292,7 @@ same class, with as many tests in parallel as it has CPUs; treat differences
 under about 20% as noise.
 
 <!-- conformance:start -->
-Measured 2026-11-23 by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/ci.sh` says which).
+Measured 2026-11-30 by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/ci.sh` says which).
 
 ![Verilog (IEEE 1364-2005) conformance](docs/conformance/verilog.svg)
 ![Verilog (IEEE 1364-2005) speed](docs/conformance/verilog-time.svg)
@@ -311,15 +311,15 @@ Measured 2026-11-23 by `.github/workflows/conformance.yml`, each tool at its lat
 
 | Language | Tool | Version | Passed | Failed | Not supported | Conformance | Time on common tests |
 |---|---|---|---:|---:|---:|---:|---:|
-| Verilog (IEEE 1364-2005) | VerA | vera 0.23.0 | 3585 | 0 | 0 | 100.0% | 52.9 s (2248) |
-| Verilog (IEEE 1364-2005) | Icarus Verilog | unpacking 'github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356' into the tarball cache... | 2990 | 553 | 42 | 83.4% | 88.5 s (2248) |
-| Verilog (IEEE 1364-2005) | Verilator | Verilator 5.054 2026-11-01 rev v5.054 | 2434 | 1109 | 42 | 67.9% | 14438.1 s (2248) |
-| Verilog-A | VerA | vera 0.23.0 | 2402 | 1 | 0 | 100.0% | 661.0 s (1322) |
-| Verilog-A | OpenVAF-Reloaded | openvaf-r v24.0.2mob | 1323 | 815 | 265 | 55.1% | 715.0 s (1322) |
-| Verilog-AMS | VerA | vera 0.23.0 | 753 | 0 | 0 | 100.0% | 7.6 s (20) |
-| Verilog-AMS | OpenVAF-Reloaded | openvaf-r v24.0.2mob | 20 | 64 | 669 | 2.7% | 1.4 s (20) |
-| SPICE | ESPice | espice espice 0.20.0 (VerA 0.23.0 0bc0092b345e7b87977e7240660ce6767ea78367; backends: cpu) | 970 | 246 | 2 | 79.6% | 384.9 s (582) |
-| SPICE | ngspice | ** ngspice-45 : Circuit level simulation program | 714 | 502 | 2 | 58.6% | 364.7 s (582) |
+| Verilog (IEEE 1364-2005) | VerA | vera 0.23.0 | 3585 | 0 | 0 | 100.0% | 45.1 s (2248) |
+| Verilog (IEEE 1364-2005) | Icarus Verilog | unpacking 'github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea' into the tarball cache... | 2990 | 553 | 42 | 83.4% | 82.1 s (2248) |
+| Verilog (IEEE 1364-2005) | Verilator | Verilator 5.054 2026-11-01 rev v5.054 | 2434 | 1109 | 42 | 67.9% | 15021.3 s (2248) |
+| Verilog-A | VerA | vera 0.23.0 | 2402 | 1 | 0 | 100.0% | 592.4 s (1322) |
+| Verilog-A | OpenVAF-Reloaded | openvaf-r v24.0.2mob | 1323 | 815 | 265 | 55.1% | 668.9 s (1322) |
+| Verilog-AMS | VerA | vera 0.23.0 | 753 | 0 | 0 | 100.0% | 6.6 s (20) |
+| Verilog-AMS | OpenVAF-Reloaded | openvaf-r v24.0.2mob | 20 | 64 | 669 | 2.7% | 1.3 s (20) |
+| SPICE | ESPice | espice espice 0.20.0 (VerA 0.23.0 0bc0092b345e7b87977e7240660ce6767ea78367; backends: cpu) | 970 | 246 | 2 | 79.6% | 463.7 s (582) |
+| SPICE | ngspice | ** ngspice-45 : Circuit level simulation program | 714 | 502 | 2 | 58.6% | 415.5 s (582) |
 
 </details>
 <!-- conformance:end -->
