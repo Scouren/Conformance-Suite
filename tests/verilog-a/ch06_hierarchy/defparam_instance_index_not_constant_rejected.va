@@ -1,0 +1,20 @@
+// A.9.3: hierarchical_identifier ::= ... identifier [ [ constant_expression ] ]
+// A defparam's path selects an instance-array element by a constant
+// expression; `v` is a variable, so `u[v]` names no element at elaboration.
+// Legal neighbour: defparam_instance_array_element.va.
+//! lrm A.9.3
+//! reject-only E0231
+//! neighbour defparam_instance_array_element.va
+`include "disciplines.vams"
+module c(a);
+  inout a; electrical a;
+  parameter real r = 1.0;
+  analog I(a) <+ V(a) / r;
+endmodule
+module m(p);
+  inout p; electrical p;
+  parameter integer i = 0;
+  integer v;
+  c u[1:0](p);
+  defparam u[v].r = 2.0;
+endmodule

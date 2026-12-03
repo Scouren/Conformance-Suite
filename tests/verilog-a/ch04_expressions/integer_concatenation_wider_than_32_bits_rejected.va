@@ -1,0 +1,13 @@
+// §4.2.13 joins sized operands into one integer, and §3.2.1 makes an integer
+// 32 bits: `{32'd1, 1'b1}` is 33 bits, which no integer holds. A tool
+// diagnoses it rather than wrapping. Legal neighbour: concatenation.va.
+//! lrm 4.2.13
+//! lrm 3.2.1
+//! reject-only E0217
+//! neighbour concatenation.va
+`include "disciplines.vams"
+module m(p);
+  inout p; electrical p;
+  parameter integer k = {32'd1, 1'b1};
+  analog I(p) <+ k * V(p);
+endmodule
