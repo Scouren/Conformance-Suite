@@ -1,0 +1,19 @@
+// §3.6.1.2: a derived nature's ddt_nature is related to its parent's (the
+// same base nature). `Volt2` derives from `Voltage`, whose ddt_nature comes
+// from disciplines.vams, and names `Other`, a base nature of its own.
+// Legal neighbour: ddt_nature_names_and_overrides.va.
+//! lrm 3.6.1.2
+//! reject-only E0374
+`include "disciplines.vams"
+nature Other;
+  units = "X";
+  access = Xx;
+  abstol = 1u;
+endnature
+nature Volt2 : Voltage;
+  ddt_nature = Other;
+endnature
+module m(p);
+  inout p; electrical p;
+  analog I(p) <+ V(p);
+endmodule

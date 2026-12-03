@@ -9,6 +9,7 @@
 //
 //! lrm 2.8
 //! lrm 2.8:1
+//! lrm 6.8
 //! reject-only E0362
 //! neighbour simple_identifiers.va
 `include "disciplines.vams"

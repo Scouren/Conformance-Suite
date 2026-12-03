@@ -9,6 +9,7 @@
 //@ files ex13_5/top.v ex13_5/adder.v ex13_5/adder.vg
 //@ liblist nosuch
 //! inherited IEEE 1364-2005 13.7.1
+//! inherited IEEE 1364-2005 13.2
 //! reject E0244
 //! reject no library map declares library `nosuch`
 //! neighbour command_line_search_order.v

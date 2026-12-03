@@ -185,6 +185,7 @@
 3.6.3:1001	manual	declar.	-	-	?	"Nets declared with a natureless discipline or declared without a discipline ... can not be used in analog behavioral descriptions" (79_, 80_, D discrete_disciplines)
 3.6.4:1	460d1886	must	-	-	?	The net must be assigned a continuous discipline to be declared ground.
 3.6.5:1000	manual	declar.	+	-	?	Undeclared nets may appear in structural descriptions; discipline and domain come from resolution
+3.6.5:1001	manual	declar.	-	-	?	`default_nettype none: "all nets shall be explicitly declared" (IEEE 1364-2005 19.2, which 10.1 imports)
 3.6:1000	manual	declar.	+-	-	?	A net is declared with a discipline type; a non-discipline (e.g. nature) name is refused
 3.7:1	d937c24e	shall-not	+	-	?	A wreal net shall not store its value.
 3.7:2	6bfa4d09	shall	+	-	?	If no driver is connected to a wreal net, its value shall be zero (0.0).
@@ -221,6 +222,7 @@
 4.2.1.1:1	7f5392c4	shall	+	-	?	If the fractional part of the real number is exactly 0.5, it shall be rounded away from zero.
 4.2.1.1:1001	manual	declar.	+	-	?	Real numbers are converted to integers by rounding the real number to the nearest integer, rather than by truncating it.
 4.2.1.1:1002	manual	declar.	+	-	?	Implicit conversion takes place when a real number is assigned to an integer.
+4.2.1.1:1003	manual	declar.	-	-	?	An infinity or a NaN has no nearest integer: 4.2.1.1 defines the conversion by rounding only
 4.2.1.2:1	9a1db718	shall	+	-	?	Implicit conversion shall take place when an expression is assigned to a real.
 4.2.1.2:2	2b360224	error	-	-	?	Individual bits that are x or z in the net or the variable shall be an error (see 7.3.2).
 4.2.1.3:1000	manual	declar.	+	-	?	If either operand is real the other converts to real; integer-only operations stay integer (1/2 = 0).
@@ -377,6 +379,7 @@
 4.6.4.4:1001	manual	declar.	+-	-	?	in either case, the meaning and restrictions on the input are the same as for noise_table()
 4.6.4.6:1000	manual	declar.	+	-	?	Each noise call is an independent source; reusing one call's value correlates the branches.
 4.6.4:1000	manual	declar.	+	-	?	Noise functions are active only in small-signal noise analyses and return 0 otherwise.
+4.6.4:1001	manual	declar.	-	-	?	A noise function contributes to a branch (5.6.1); between ground and ground there is none (1.3.1.1)
 4.6:1000	manual	declar.	+	-	?	Small-signal source functions return 0 when no matching small-signal analysis is active.
 4.7.1:1	2578ddb9	shall	+	-	?	The syntax for defining an analog user-defined function is shown in Syntax 4-5. analog_function_declaration ::= // from A.2.6 analog function [ analog_function_type ] analog_function_identifier ; analog_function_item_declaration { analog_function_item_declaration } analog_function_statement endfunction analog_function_type ::= integer | real | string analog_function_item_declaration ::= analog_blo
 4.7.1:2	71cbf754	unspecified	+	-	?	The analog_function_type specifies the return value of the function; its use is optional. type can be real, integer, or string; if unspecified, the default is real.
@@ -398,6 +401,7 @@
 4.7.3:3	a70bc7ad	must	-	-	?	V(out) <+ maxValue(val1, val2); The following example uses the geomcalc function defined in 4.7.1. dummy = geomcalc(l-dl, w-dw, ar, per); Note that the first two arguments are expressions, and match up with the inputs l and w for the function; the second two arguments must be real identifiers because they match up with the function outputs.
 4.7.3:1001	manual	declar.	+-	-	?	The argument expressions are assigned to the declared inputs, outputs, and inouts in the order of their declaration.
 4.7:1000	manual	declar.	+	-	?	Functions are defined in modules, are analog or digital (1364), and return a value into an expression.
+4.7:1001	manual	declar.	-	-	?	A function call names an analog function defined in the module (4.7.1), a math function (4.3) or an analog operator (4.5)
 4:1000	manual	declar.	0	non-normative	?	Chapter heading; every rule lives in a subclause.
 5.1:1000	manual	declar.	0	non-normative	?	Overview: says ch.5 covers analog blocks, signals, contributions and control; states no rule.
 5.2:1	e634b5b0	shall	+	-	?	All the statements within the analog block shall be executed sequentially at a given point of time, however the effects on the analog variables, nets, and branches contained in various modules in a design are considered concurrently.
@@ -516,6 +520,7 @@
 5.10:1	40f48ad6	error	-	-	?	Null arguments are not allowed in analog events.
 5.10.1:1	67be9a93	shall	+	-	?	The “OR-ing” of events indicates the occurrence of any one of the events specified shall trigger the execution of the procedural statement following the event.
 5.10.1:1001	manual	declar.	+	-	?	"A comma ( , ) can be used interchangeably with the keyword or to OR event expressions."
+5.10.1:1002	manual	declar.	-	-	?	posedge/negedge take a digital operand in an analog event control (7.3.4); the analog form is cross (5.10.3.1)
 5.10:2	7a94e615	error	-	-	?	This statement cannot maintain its internal state since it is only executed intermittently when the corresponding event is triggered — Contribution statements cannot be used inside an event control block because it can generate discontinuity in analog signals — Nested event control statements are not allowed The parentheses around the event expression are required.
 5.10.2:1000	manual	declar.	+-	-	?	initial_step/final_step fire on first/last point per Table 5-1 and analysis list; model can't make/redefine them
 5.10.2:1001	manual	declar.	+	-	?	"final_step will also generate a global event upon the termination of the simulation due to a $finish() simulation control task"
@@ -634,6 +639,7 @@
 6.3.6:1002	manual	declar.	+	-	?	"The five geometrical system parameters ($xposition, $yposition, $angle, $hflip, $vflip) do not have any automatic effect on the simulation."
 6.3.6:1003	manual	declar.	+-	-	?	"there are six system parameters that are implicitly declared for every module: $mfactor, $xposition, $yposition, $angle, $hflip, and $vflip." [geometry_unknown_system_rejected E0907 neg]
 6.3:1001	manual	declar.	+	-	?	"If a defparam assignment conflicts with a paramset instance parameter, the paramset selection will occur with the parameter value specified by the defparam." [fixtures: geometry_paramset.va: seen_angle 300]
+6.3:1002	manual	declar.	-	-	?	An override names a parameter of the module it overrides (6.3.3 "The name shall be the name specified in the instantiated module")
 6.4:1	e975a559	may	+	-	?	The second identifier may instead be the name of a second paramset.
 6.4.1:1	2aadccea	shall-not	-	-	?	Shall not use access functions.
 6.4.1:2	fe2cf6a6	shall-not	-	-	?	Shall not use contribution statements or event control statements.
@@ -737,7 +743,7 @@
 6.7.1:1005	manual	declar.	+	-	?	"Hierarchical references to analog branches and nets can be done in both analog as well as digital blocks."
 6.7:1001	manual	declar.	+	-	?	"The complete path name to any object starts at a top-level module. ... The first name in a path name can also be the top of a hierarchy which starts at the level where the path is being used."
 6.7:1002	manual	declar.	+	-	?	"Hierarchical names consist of instance names separated by periods, where an instance name can be an array element."
-6.7:1003	manual	declar.	+	-	?	"Every identifier in Verilog-AMS HDL has a unique hierarchical path name." [fixtures: escaped_period_is_not_a_path.va]
+6.7:1003	manual	declar.	+-	-	?	"Every identifier in Verilog-AMS HDL has a unique hierarchical path name." [fixtures: escaped_period_is_not_a_path.va]
 6.7:1004	manual	declar.	+	-	?	"Any named object can be referenced uniquely by concatenating the names of the containing module instances or named blocks. The period character (.) separates names in the hierarchy." [fixtures: ams_lexical_escaped_hierarchy.v "9 9"]
 6.8:1	3b6333fa	shall	-	-	?	The following elements define a new scope: Modules Tasks Named blocks Functions Generate blocks Analog functions An identifier shall be used to declare only one item within a scope.
 6.8:2	bdb51e0b	error	-	-	?	This means it is illegal to declare two or more variables with the same name, or to name a task the same as a variable within the same module, or to give an instance the same name as a net connected to its output.
@@ -804,7 +810,7 @@
 7.4.5:1	c70ed5ac	shall	+	-	?	The discipline of nets, without a declared discipline, of a continuous signal shall also be determined by using the discipline resolution algorithms listed in Annex F.
 7.5:1000	manual	declar.	+	-	?	connectmodule declares a connect module, a module the tool inserts to bridge continuous and discrete nets.
 7.6:1	a9c13525	shall	+	-	?	The port disciplines define the default type of disciplines which shall be bridged by the connect module.
-7.6:1001	manual	declar.	+	-	?	"The following combinations of directional qualifiers are supported for the continuous and discrete disciplines of a connect module:" (Table 7-2: input/output, output/input, inout/inout)
+7.6:1001	manual	declar.	+-	-	?	"The following combinations of directional qualifiers are supported for the continuous and discrete disciplines of a connect module:" (Table 7-2: input/output, output/input, inout/inout)
 7.7.1:1	6cc96c14	shall	+-	-	?	The form is connect connect_module_identifier connect_attributes discipline_identifier , discipline_identifier ; where the specified disciplines shall be compatible for both the continuous and discrete disciplines of the given connect module.
 7.7.1:2	89541a11	shall	+-	-	?	The form is connect connect_module_identifier connect_attributes direction discipline_identifier , direction discipline_identifier ; where the specified disciplines shall be compatible for both the continuous and discrete disciplines of the given connect module and the specified directions are used to define the type of connect module.
 7.7.2.1:1	8b3509af	shall	+	-	?	When more than one specified rule applies to a given scenario a warning message shall be issued by the simulator and the first match would be used.
@@ -923,7 +929,7 @@
 9.4.1:1002	manual	declar.	+	-	?	"When $strobe is invoked without arguments, it simply prints a newline character."
 9.4.1:1003	manual	declar.	+	-	?	"$debug ... displays its arguments for each iteration of the analog solver."
 9.4.1:1004	manual	declar.	+	-	?	$monitor: "if the variable or an expression ... changes value compared with the last accepted step —with the exception of the $abstime or $realtime system functions—the entire argument list is displayed" (s01_05/06/07)
-9.4.2:1000	manual	declar.	+	-	?	Table 9-21 escapes \n \t \\ \" \ddd and %% print newline, tab, \, ", the octal character and %
+9.4.2:1000	manual	declar.	+-	-	?	Table 9-21 escapes \n \t \\ \" \ddd and %% print newline, tab, \, ", the octal character and %
 9.4.3:1	0a6b391f	shall	-	-	?	For each % character (except %m, %% and %l) that appears in a string, a corresponding expression argument shall be supplied after the string.
 9.4.3:2	6418f470	shall	+	-	?	This information shall be displayed as "library.cell" corresponding to the library name from which the current module instance was extracted and the cell name of the current module instance.
 9.4.3:1001	manual	declar.	+	-	?	"Any expression argument which has no corresponding format specification is displayed using the default decimal format"
@@ -934,6 +940,7 @@
 9.4.5:1001	manual	declar.	+	-	?	"No termination character or value is required at the end of a string and leading zeros (0) are never printed." (188)
 9.4.6:1	02c395f4	shall-not	+	-	?	All the display tasks, except $debug, shall not display output unless an iteration has been accepted.
 9.4.7:1	9ee12fb0	may	+	-	?	For $strobe, $display, $write, and $monitor: the %r (or %R) format specifier may be used on real expressions in the digital context.
+9.4.7:1000	manual	declar.	-	-	?	The C flags of IEEE 1364-2005 17.1.1.2 Table 17-3 belong to the real conversions %e %f %g (%r)
 9.4:1000	manual	declar.	0	non-normative	?	Heading only: 9.4 has no text of its own; its rules are in 9.4.1-9.4.7
 9.5.1:1	dc5b7f1f	shall	+	-	?	The most significant bit (bit 31) of a multichannel descriptor is reserved and shall always be cleared, limiting an implementation to at most 31 files opened for output via multichannel descriptors.
 9.5.1.1:1	6acd0b95	shall	+	-	?	If a file is opened in a write mode in the first analysis and reopened in that write mode in following analysis, then content written from the following analyses shall be appended to the content written during the previous analyses.
@@ -1031,6 +1038,7 @@
 9.13:1000	manual	declar.	+	-	?	The $dist_* functions work in the analog context; real $rdist_* versions and $arandom are added
 9.14:1	bc57cadf	shall	+	-	?	The system function $clog2 shall return the ceiling of the log base 2 of the argument (the log rounded up to an integer value).
 9.14:1001	manual	declar.	+	-	?	"All of these functions, except $clog2, are aliases of the analog math operators described in 4.3.1" (067-093)
+9.14:1002	manual	declar.	-	-	?	$clog2's argument is an integer or a vector (IEEE 1364-2005 17.11.1)
 9.15:1	8f8a2ed8	shall	+	-	?	$simparam() shall always return a real value; simulation parameters that have integer values shall be coerced to real.
 9.15:2	327bd5ea	shall	+	-	?	However, simulators shall accept the strings in Table 9-27 to access commonly-known simulation parameters, if they support the parameter.
 9.15:3	073ac7a7	shall	+	implementation-defined	?	Table 9-27 — Simulation real and integer parameter names String Units Description "gdev" 1/Ohms Additional conductance to be added to nonlinear branches for conductance homotopy convergence algorithm "gmin" 1/Ohms Minimum conductance placed in parallel with nonlinear branches "imax" Amps Branch current threshold above which the constitutive relation of a nonlinear branch should be linearized "imel
@@ -1138,6 +1146,7 @@
 9.23.4:1001	manual	declar.	+	implementation-defined	?	"A simulator that cannot provide proper information for a given driver type should return 0 (`DRIVER_UNKNOWN)."
 9.23:1000	manual	declar.	+-	-	?	Supplementary driver functions are supported in a connectmodule's digital context only (Table 9-20)
 9:1000	manual	declar.	0	non-normative	?	Chapter heading: chapter 9's rules are in 9.1-9.23
+9:1001	manual	declar.	-	-	?	A system task or function is one Clause 9 lists, called with the argument list its Syntax 9-n box prints
 10.1:1000	manual	declar.	+-	-	?	Directives start with accent grave (0x60), an apostrophe is refused; scope runs across files until superseded.
 10.2:1000	manual	declar.	+-	-	?	`default_discipline applies to later undeclared discrete nets across files, per qualifier; bare or `resetall clears it.
 10.2:1001	manual	declar.	+	-	?	"if this directive is used without a discipline name, discipline resolution will not use a default discipline for nets declared after this directive is encountered in the text stream."
@@ -1550,7 +1559,7 @@ C.4:1	bd873336	error	0	optional	?	The data types of Clause 3 are applicable to b
 C.4:2	9808e408	shall	0	optional	?	All Verilog-A modules shall have a discipline defined for each module.
 C.5:1000	manual	declar.	0	optional	?	Subset rule: === and !== are not supported in Verilog-A (AMS supports them, 7.3.2).
 C.6:1000	manual	declar.	0	optional	?	Subset rule: the 5.4 analog signals apply to Verilog-A unchanged.
-C.7:1000	manual	declar.	0	optional	?	Subset rule: no digital behavior or events, no casex/casez in Verilog-A.
+C.7:1000	manual	declar.	-	optional	?	Subset rule: no digital behavior or events, no casex/casez in Verilog-A.
 C.8:1000	manual	declar.	0	optional	?	Subset rule: Clause 6 hierarchy applies, but real value ports are AMS-only.
 C.9:1000	manual	declar.	0	optional	?	Subset rule: Clause 7 applies only to Verilog-AMS HDL.
 C.10:1000	manual	declar.	0	optional	?	Subset rule: analog cycle applies to both; the 8.2 mixed-signal cycle only to AMS.
@@ -1597,7 +1606,7 @@ E.3.2:1000	manual	declar.	+	-	?	Primitive discipline precedence: port_discipline
 E.3:3	d42f5056	may	+	-	?	Although in a SPICE context the primitives for diode, bjt, mosfet, jfet, and mesfet can be used only in a model definition, in Verilog-AMS they may be used directly in a paramset statement as described in 7.5.
 E.3.3:1	b0583d07	shall	+	-	?	In case of a name match with differences in case, the module or paramset does not interfere with the SPICE primitive, model, or subcircuit, but the resolution method described in E.2.1 shall apply.
 E.3.3:2	39ea8ed4	may	0	optional	?	The Verilog-AMS simulator may issue a warning stating that the Verilog-AMS module or paramset is used instead of the SPICE primitive.
-E.3.3:3	4c6e5247	shall	+	-	?	In case of a Verilog-AMS module or paramset whose name exactly matches that of a SPICE model or subcircuit, the Verilog-AMS simulator shall issue an warning message stating that the Verilog-AMS module or paramset is used instead of the SPICE model or subcircuit.
+E.3.3:3	4c6e5247	shall	+-	-	?	In case of a Verilog-AMS module or paramset whose name exactly matches that of a SPICE model or subcircuit, the Verilog-AMS simulator shall issue an warning message stating that the Verilog-AMS module or paramset is used instead of the SPICE model or subcircuit.
 E.3.3:4	d8684d73	shall	0	non-normative	?	Source fidelity: The phrase “shall issue an warning message” is the wording printed in the published LRM and is retained here.
 E.3.3:1001	manual	declar.	+	-	?	"In the resolution hierarchy of names during elaboration a module or paramset defined in the Verilog-AMS will always be selected in favor of a SPICE primitive, model, or subcircuit using exactly the same name."
 E.3.3:1002	manual	declar.	+	-	?	"In case of a SPICE primitive which is always available in the Verilog-AMS simulator, a Verilog-AMS module or paramset whose name exactly matches that of the primitive will be used in module instantiations."

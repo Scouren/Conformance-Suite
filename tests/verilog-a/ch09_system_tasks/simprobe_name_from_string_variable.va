@@ -1,0 +1,14 @@
+// §9.16: $simprobe's instance name is a string expression; a string
+// variable is one. A tool that resolves the name only at compile time
+// refuses this as a limitation, never as a rule.
+//
+//! lrm 9.16
+`include "disciplines.vams"
+module m(p);
+  inout p; electrical p;
+  string s;
+  analog begin
+    s = "x";
+    I(p) <+ $simprobe(s, "y") * V(p);
+  end
+endmodule

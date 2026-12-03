@@ -9,6 +9,7 @@
 //! lrm 2.9
 //! reject-only a probe (§4.4)
 //! neighbour vera_timepoint_cache.va
+//! reject-only E0530
 `include "disciplines.vams"
 module reject_vera_timepoint_probe(p, n);
   inout p, n; electrical p, n;

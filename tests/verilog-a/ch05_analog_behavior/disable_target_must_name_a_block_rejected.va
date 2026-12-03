@@ -34,8 +34,10 @@
 // NOT match and the fixture fails, as it must until the operand is resolved.
 //
 //! lrm 5.3.2
+//! lrm A.6.5
 //! inherited IEEE 1364-2005 10.3
 //! reject-only names no named block
+//! reject-only E0402
 `include "disciplines.vams"
 module a03_disable_bad_target(p);
   inout p; electrical p;

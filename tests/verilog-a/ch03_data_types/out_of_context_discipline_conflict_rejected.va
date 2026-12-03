@@ -1,0 +1,21 @@
+// §3.6.2: an out-of-context declaration (`other c.n;`) gives a net declared
+// in an instance a discipline. `c.n` is already `electrical` in `child`, and
+// `other` is not compatible with it.
+//! lrm 3.6.2
+//! reject-only E0375
+`include "disciplines.vams"
+discipline other;
+  potential Current;
+  flow Voltage;
+enddiscipline
+module child(a);
+  inout a;
+  electrical a;
+  electrical n;
+  analog V(a, n) <+ I(a, n);
+endmodule
+module top(p);
+  inout p; electrical p;
+  child c(p);
+  other c.n;
+endmodule

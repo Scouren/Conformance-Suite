@@ -17,6 +17,7 @@
 //
 //! lrm G.1
 //! lrm 4.5.7
+//! lrm 4.7
 //! reject-only E0512
 //! reject delay
 `include "disciplines.vams"

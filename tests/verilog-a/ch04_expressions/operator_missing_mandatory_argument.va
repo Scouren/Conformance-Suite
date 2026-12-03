@@ -18,6 +18,7 @@
 //! lrm A.8.2
 //! lrm 4.5.14
 //! lrm A.8.2:1000
+//! lrm 4.5.15
 //! reject-only E0505
 `include "disciplines.vams"
 module ch04_operator_missing_mandatory_argument(p, n);

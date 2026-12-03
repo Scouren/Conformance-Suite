@@ -10,6 +10,7 @@
 //
 //! lrm 6.6.1
 //! lrm 6.6.1:1
+//! lrm A.4.2
 //! reject-only E0238
 //! neighbour generate_loop.va
 `include "disciplines.vams"

@@ -4,6 +4,7 @@
 // parameter legally; it never assigns the local parameter directly.
 //! lrm 3.4.5
 //! lrm 3.4.5:1000
+//! lrm 6.4.2
 //! reject E0911
 `include "disciplines.vams"
 module ps_outer_local_top(p);

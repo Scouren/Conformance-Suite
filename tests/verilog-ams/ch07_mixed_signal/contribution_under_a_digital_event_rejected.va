@@ -34,6 +34,7 @@
 //
 //! lrm 7.3.4
 //! lrm 7.3.6.2
+//! lrm 5.10
 //! reject-only E0406
 //! neighbour posedge_in_an_analog_event_control.va
 `timescale 1ns/1ns

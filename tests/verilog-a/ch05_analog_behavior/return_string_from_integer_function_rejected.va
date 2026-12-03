@@ -15,6 +15,7 @@
 //
 //! lrm 5.11
 //! lrm 5.11:1
+//! lrm 3.3
 //! reject-only E0354
 //! neighbour return_expression_of_the_function_type.va
 `include "disciplines.vams"

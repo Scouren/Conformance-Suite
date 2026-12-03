@@ -19,6 +19,7 @@
 //! lrm 3.10:1001
 //! lrm F.2.1:3
 //! lrm F.2.2:4
+//! lrm 7.4.4
 //! reject-only E0902
 //! neighbour scalar_nets.va
 discipline ch03_conflict_a;

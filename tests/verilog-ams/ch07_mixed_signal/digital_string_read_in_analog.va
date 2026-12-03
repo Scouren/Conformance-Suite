@@ -1,0 +1,16 @@
+// §7.3.2: an analog block may read a digital variable; the read is legal
+// whatever the variable's type. A tool that has no conversion for a string
+// (Table 7-1 converts no string) refuses it as a limitation, never as a rule.
+//
+//! lrm 7.3.2
+`include "disciplines.vams"
+module m(p);
+  inout p; electrical p;
+  string s;
+  real x;
+  initial #1 s = "a";
+  analog begin
+    x = (s == "a") ? 1.0 : 0.0;
+    I(p) <+ x * V(p);
+  end
+endmodule

@@ -9,6 +9,7 @@
 // convention. Legal neighbour: conditional_compilation.v, whose
 // ignored groups are all lexically well formed.
 //! inherited IEEE 1364-2005 19.4
+//! lrm 2.7
 //! reject E0138
 //! reject a string literal may not span lines
 //! neighbour conditional_compilation.v

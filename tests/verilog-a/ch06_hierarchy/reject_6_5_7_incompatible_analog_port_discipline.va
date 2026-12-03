@@ -13,6 +13,7 @@
 //
 //! lrm 6.5.7
 //! lrm 6.5.7:1
+//! lrm 3.11.1
 //! reject-only E0355
 //! neighbour compatible_port_disciplines_share_potential.va
 `include "disciplines.vams"

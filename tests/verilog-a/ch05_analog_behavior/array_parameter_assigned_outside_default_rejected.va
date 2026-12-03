@@ -12,6 +12,7 @@
 //
 //! lrm 5.7
 //! lrm 5.7:4
+//! lrm 3.4
 //! reject-only E0312
 //! neighbour array_assignment_compatible.va
 `include "disciplines.vams"
