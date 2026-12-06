@@ -13,7 +13,7 @@ verilog-a	reject	openvaf/test_data/ui/param_ty.va
 verilog-a	reject	openvaf/test_data/ui/port_without_direction.va
 verilog-a	reject	openvaf/test_data/ui/transition_tolerance_err.va
 verilog-a	reject	openvaf/test_data/ui/vams2023_jumps.va
-verilog-a	compile	openvaf/test_data/syn_ui/begin_keywords.va
+verilog-a	reject	openvaf/test_data/syn_ui/begin_keywords.va	-	LRM=VAMS A.2.1.3 (`electrical a;` with no discipline declared; forbids it; suite issue #1)
 verilog-a	reject	openvaf/test_data/syn_ui/begin_keywords_err.va
 verilog-a	compile	openvaf/test_data/syn_ui/module_overwrite_unknown_lint.va
 verilog-a	reject	openvaf/test_data/syn_ui/overwrite_reserved_ident.va

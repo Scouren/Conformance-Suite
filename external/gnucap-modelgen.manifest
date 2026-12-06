@@ -60,7 +60,7 @@ verilog-a	reject	dump_dep.evt.0.vams	-	LRM=VAMS 6.5.2.2 (forbids it; suite issue
 verilog-a	compile	dump_dep.func0.vams
 verilog-a	compile	dump_dep.int.0.vams
 verilog-a	compile	dump_dep.tern0.vams
-verilog-ams	compile	dump_disciplines.0.vams
+verilog-ams	reject	dump_disciplines.0.vams	-	LRM=VAMS A.2.1.3 (a net names a declared discipline: `voltage n;` names a nature; forbids it; suite issue #1)
 verilog-a	reject	dump_error.0.vams
 verilog-a	reject	dump_error.0a.vams
 verilog-a	reject	dump_error.0b.vams
