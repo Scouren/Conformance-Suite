@@ -2,11 +2,23 @@
 // part-select of it (`d[0+:4]`, IEEE 1364-2005 §5.2.1) is an expression like
 // any other; 7.3.1's one prohibition is a reg wider than 31 bits. A tool
 // that cannot size the select refuses it as a limitation, never as a rule.
+// BY HAND: 8'h5a = 0101_1010; d[0+:4] is bits 3:0 = 4'b1010 = 10 (1364-2005
+// §5.2.1: base 0, width 4, ascending).
+//
 //! lrm 7.3.1
+//! wave V(p) = 1, 1
+//! time 0, 5n
+//! analysis tran
+`include "check.vh"
 `include "disciplines.vams"
 module m(p);
   inout p; electrical p;
   reg [7:0] d;
   initial d = 8'h5a;
-  analog I(p) <+ d[0+:4] * V(p);
+  real x;
+  analog begin
+    x = d[0+:4];
+    if ($abstime > 2n) `CHECKX("d[0+:4] of 8'h5a is the low nibble", x, 10.0);
+    I(p) <+ x * V(p);
+  end
 endmodule

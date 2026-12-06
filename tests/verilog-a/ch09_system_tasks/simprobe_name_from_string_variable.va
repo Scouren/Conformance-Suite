@@ -1,8 +1,18 @@
-// §9.16: $simprobe's instance name is a string expression; a string
-// variable is one. A tool that resolves the name only at compile time
-// refuses this as a limitation, never as a rule.
+// §9.16: "The arguments inst_name and param_name are string values, either a
+// string literal, string parameter, or a string variable." and "If either the
+// inst_name or param_name cannot be resolved, and the optional expression is
+// not supplied, then an error shall be generated."
+//
+// The string variable is a legal name; this one holds "x", the design has no
+// instance called "x", and no third argument is given, so the probe cannot
+// resolve and there is nothing to return in lieu: the missing fallback is the
+// error, not the variable. With a fallback it compiles
+// (simprobe_runtime_name_resolves.va, which checks the run-time name).
 //
 //! lrm 9.16
+//! lrm 9.16:1
+//! reject E0817
+//! neighbour simprobe_runtime_name_resolves.va
 `include "disciplines.vams"
 module m(p);
   inout p; electrical p;

@@ -2,7 +2,14 @@
 // whatever the variable's type. A tool that has no conversion for a string
 // (Table 7-1 converts no string) refuses it as a limitation, never as a rule.
 //
+// BY HAND: s is "a" from 1 ns on, so x = 1.0 once the analog block runs after
+// 2 ns; the check is gated on $abstime so it does not read s before `initial`.
+//
 //! lrm 7.3.2
+//! wave V(p) = 1, 1
+//! time 0, 5n
+//! analysis tran
+`include "check.vh"
 `include "disciplines.vams"
 module m(p);
   inout p; electrical p;
@@ -11,6 +18,7 @@ module m(p);
   initial #1 s = "a";
   analog begin
     x = (s == "a") ? 1.0 : 0.0;
+    if ($abstime > 2n) `CHECKX("a digital string compares equal to the literal it was assigned", x, 1.0);
     I(p) <+ x * V(p);
   end
 endmodule
