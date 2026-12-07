@@ -4,9 +4,9 @@
 <text class="h" x="16" y="26">SPICE: wall time, shorter is faster</text>
 <text class="m" x="16" y="44">the 582 tests all 2 tools pass</text>
 <text x="16" y="65">ngspice</text>
-<rect class="p" x="150" y="52" width="385.3" height="18" rx="4"><title>415.5 s total, median 90 ms per test</title></rect>
-<text x="545.3" y="65"><tspan font-weight="600">415.5 s</tspan><tspan class="m"> median 90 ms/test</tspan></text>
+<rect class="p" x="150" y="52" width="403.2" height="18" rx="4"><title>357.5 s total, median 77 ms per test</title></rect>
+<text x="563.2" y="65"><tspan font-weight="600">357.5 s</tspan><tspan class="m"> median 77 ms/test</tspan></text>
 <text x="16" y="99">ESPice</text>
-<rect class="p" x="150" y="86" width="430.0" height="18" rx="4"><title>463.7 s total, median 90 ms per test</title></rect>
-<text x="590.0" y="99"><tspan font-weight="600">463.7 s</tspan><tspan class="m"> median 90 ms/test</tspan></text>
+<rect class="p" x="150" y="86" width="430.0" height="18" rx="4"><title>381.3 s total, median 72 ms per test</title></rect>
+<text x="590.0" y="99"><tspan font-weight="600">381.3 s</tspan><tspan class="m"> median 72 ms/test</tspan></text>
 </svg>
