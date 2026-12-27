@@ -1,0 +1,89 @@
+{
+ "schema_version": 1,
+ "analysis": "ac",
+ "purpose": "One search over the measures of .ac, .noise and .dc together: three wishes and two conditions, five sizes.",
+ "oracle": {
+  "kind": "exhaustive search",
+  "derivation": "The score, the sum of (weight (goal - result) / goal)^2 over the goals that do not hold, is 0.12795 at its least. Found outside any optimizer: all 16,807 combinations of seven values a size, then ever finer grids around each local best, and again from six of the places where 20 Gauss-Newton descents from random sizes had stopped; all eight end there within 1e-5 of score. The circuit was solved by circuit-spice, which agrees with ngspice 47 at 3,125 sizes. A tolerance is 1.25 times the furthest any combination of sizes with a score within 0.001 of the least lies from the best, and 0.1%.",
+  "source_sha256": "e4c2d36a218f3888736a8d0830b309da63b7ef2c13a997f6b1512c40a97c7a65"
+ },
+ "expect": {
+  "status": "success",
+  "plots": [],
+  "checks": [
+   {
+    "kind": "measure",
+    "name": "w1",
+    "value": 0.000115263,
+    "rtol": 0.14,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "l1",
+    "value": 9.51e-07,
+    "rtol": 0.07,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "w6",
+    "value": 5.52e-05,
+    "rtol": 0.099,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "cc",
+    "value": 1.44563e-12,
+    "rtol": 0.093,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "ibias",
+    "value": 1.72419e-05,
+    "rtol": 0.091,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "gain",
+    "value": 76.3547,
+    "rtol": 0.0035,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "fu",
+    "value": 36094700.0,
+    "rtol": 0.026,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "pm",
+    "value": 1.06372,
+    "rtol": 0.0029,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "nin",
+    "value": 4.52235e-08,
+    "rtol": 0.027,
+    "atol": 0
+   },
+   {
+    "kind": "measure",
+    "name": "isup",
+    "value": 0.000295079,
+    "rtol": 0.0066,
+    "atol": 0
+   }
+  ],
+  "finite_values_required": true,
+  "all_requested_analyses_must_complete": true
+ },
+ "netlist_sha256": "e4c2d36a218f3888736a8d0830b309da63b7ef2c13a997f6b1512c40a97c7a65"
+}

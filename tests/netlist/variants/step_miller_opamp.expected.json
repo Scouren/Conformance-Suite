@@ -1,0 +1,640 @@
+{
+ "schema_version": 1,
+ "analysis": "ac",
+ "purpose": "Two .step cards over a transistor circuit: .op, .ac and .noise at every combination.",
+ "oracle": {
+  "kind": "ngspice-47",
+  "derivation": "Independent ngspice run of this circuit at reltol=1e-6. Stored binary raw doubles, selected by column name. The circuit is run once a size, with the stepped values on its .param card.",
+  "command": "ngspice -n -b -r reference.raw circuit.sp",
+  "source_sha256": "cc7690364745aecada3360ac50e7649d4f5910e1fb5fe0421d79857ffde3ab7c"
+ },
+ "expect": {
+  "status": "success",
+  "plots": [
+   {
+    "name": "Operating Point (w1u=20, ibn=5000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.3915553102978522],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6151354176872081],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.700781250473888],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-7.30653725861091e-05],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=20, ibn=5000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-4516.107342117533, 17.406924214177728],
+       [-2.762465630836962, 117.0836255468723],
+       [0.24424696974283713, 11.708544053483651],
+       [0.25335411733208985, 1.1012928325980338],
+       [0.04107275933748856, 0.030360070908606627]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=20, ibn=5000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [7.697682575121742e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=20, ibn=10000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.4199150715024198],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6446274975954569],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7008278727226127],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-0.00013780038600396345],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=20, ibn=10000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-4064.1711718188535, 8.647086521290104],
+       [-8.661792560739894, 190.59088616582738],
+       [0.20528321717377676, 19.095862208500876],
+       [0.2856516434969958, 1.8622534981945398],
+       [0.0855582861026607, 0.0636444826665905]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=20, ibn=10000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [8.436285098074614e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=20, ibn=20000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.4541399046001984],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6778569232943283],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7009233265520082],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-0.00026003312265283907],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=20, ibn=20000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-3300.350706072746, 3.726281891497249],
+       [-25.377176494683596, 290.0333856667091],
+       [0.0494723206930594, 29.22531127252102],
+       [0.3021973152275578, 2.8911051044805087],
+       [0.15179937440419816, 0.14229379525816646]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=20, ibn=20000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [9.802797156515414e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=60, ibn=5000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.3454862198685964],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6151369734204585],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7007000774344831],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-7.312725022706103e-05],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=60, ibn=5000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-5016.0282223038475, 18.067151728709185],
+       [-3.498307998893903, 139.14941168691436],
+       [0.32555733671130715, 13.915265298137925],
+       [0.33521183071529276, 1.2977233542466158],
+       [0.05124489606883142, 0.02556822258506822]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=60, ibn=5000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [6.46431636635737e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=60, ibn=10000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.3686663894847575],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6446302100297556],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7006895308146852],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-0.00013793384245258788],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=60, ibn=10000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-4852.287048165871, 9.601105382613646],
+       [-11.93898453744004, 244.59990521209397],
+       [0.29748970768856575, 24.514647479367298],
+       [0.40753621569596554, 2.3821460044655773],
+       [0.1157657134080782, 0.06429906222938411]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=60, ibn=10000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [6.542613528937915e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=60, ibn=20000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.394388742597489],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6778616441947349],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7006974406036367],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-0.00026036209698753946],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=60, ibn=20000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-4333.9526116145935, 4.546564734075735],
+       [-38.53959947309343, 409.4140903238968],
+       [0.08965710510315184, 41.30440488763309],
+       [0.4736294073641576, 4.079544489400709],
+       [0.22870075507243587, 0.17568132586306553]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=60, ibn=20000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [6.89788403994981e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=180, ibn=5000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.307911882548265],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6151375867610716],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7006680763028115],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-7.317566017038749e-05],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=180, ibn=5000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-5235.496987478066, 17.91392152778373],
+       [-3.9523508793934754, 152.88201224174563],
+       [0.47014876409346695, 15.285143120746628],
+       [0.46792656423213735, 1.3838920069426415],
+       [0.0541613892744121, 0.008652487229424417]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=180, ibn=5000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [5.894109586055819e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=180, ibn=10000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.3287401049910084],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6446311605457817],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7006410544617907],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-0.00013803152767083408],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=180, ibn=10000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-5195.841846157173, 9.64631503386367],
+       [-14.426164661303186, 279.0640525971136],
+       [0.4529677388379763, 27.975142158935647],
+       [0.580988910904101, 2.687742549770068],
+       [0.12952421352428867, 0.032515800981812795]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=180, ibn=10000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [5.734347245569298e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   },
+   {
+    "name": "Operating Point (w1u=180, ibn=20000)",
+    "match": "exact",
+    "row_count": 1,
+    "columns": {
+     "v(t)": {
+      "values": [1.3507537696383976],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(d2)": {
+      "values": [0.6778633854290206],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "v(out)": {
+      "values": [0.7006141345334791],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     },
+     "i(vdd)": {
+      "values": [-0.00026057528914720567],
+      "rtol": 1e-05,
+      "atol": 1e-12
+     }
+    }
+   },
+   {
+    "name": "AC Analysis (w1u=180, ibn=20000)",
+    "match": "selected_rows",
+    "row_indices": [0, 20, 25, 30, 35],
+    "axis": {
+     "name": "frequency",
+     "values": [10.0, 100000.00000000012, 1000000.0000000015, 10000000.000000019, 100000000.00000024],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "v(out)": {
+      "values": [
+       [-4894.007996047778, 4.776547242518493],
+       [-50.11587255505772, 496.26206846147045],
+       [0.21303744666022695, 50.13310852337937],
+       [0.7111909397732535, 4.927867502753012],
+       [0.2935245720895216, 0.13901374093270508]
+      ],
+      "rtol": 1e-05,
+      "atol": 1e-09
+     }
+    }
+   },
+   {
+    "name": "Noise Spectral Density Curves (w1u=180, ibn=20000)",
+    "match": "exact",
+    "row_count": 1,
+    "axis": {
+     "name": "frequency",
+     "values": [10000.0],
+     "atol": 1e-15,
+     "rtol": 1e-08
+    },
+    "columns": {
+     "inoise_spectrum": {
+      "values": [5.6773646790776184e-08],
+      "rtol": 1e-05,
+      "atol": 0.0
+     }
+    }
+   }
+  ],
+  "finite_values_required": true,
+  "all_requested_analyses_must_complete": true
+ },
+ "netlist_sha256": "cc7690364745aecada3360ac50e7649d4f5910e1fb5fe0421d79857ffde3ab7c"
+}
