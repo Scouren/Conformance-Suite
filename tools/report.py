@@ -47,11 +47,22 @@ def category(name, langs):
     return LANG.get(lang)
 
 
-def svg(title, rows):
+def absent(results):
+    """category -> [(tool, why)]: the tools with a command for its languages that have no results this week, as tools/missing.sh tells."""
+    out = {}
+    for p in sorted(results.glob("*.missing")):
+        conf = (ROOT / f"tools/{p.stem}.conf").read_text()
+        for cat in {LANG[lang] for lang in re.findall(r"^(?:compile|run)\.([\w-]+)", conf, re.M) if lang in LANG}:
+            out.setdefault(cat, []).append((p.stem, " ".join(p.read_text().split())))
+    return out
+
+
+def svg(title, rows, gone=()):
     """A horizontal stacked bar per tool: passed, failed, then the empty
-    track for what it does not support. `rows`: [(tool, version, pass, fail, skip)]."""
+    track for what it does not support. `rows`: [(tool, version, pass, fail, skip)];
+    `gone`: [(tool, why)], words in place of a bar, for a tool not run did not fail."""
     w, left, bar, right, top, step = 760, 150, 430, 180, 64, 34
-    h = top + step * max(len(rows), 1) + 16
+    h = top + step * max(len(rows) + len(gone), 1) + 16
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
            f'role="img" aria-labelledby="t"><title id="t">{html.escape(title)} conformance</title>',
            '<style>text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#0b0b0b}'
@@ -66,8 +77,11 @@ def svg(title, rows):
         out.append(f'<rect class="{cls}" x="{lx}" y="38" width="12" height="12" rx="3"/>'
                    f'<text class="m" x="{lx + 18}" y="48">{label}</text>')
         lx += 30 + 8 * len(label)
-    if not rows:
+    if not rows and not gone:
         out.append(f'<text class="m" x="16" y="{top + 16}">No tool has run these tests yet.</text>')
+    for i, (tool, why) in enumerate(gone, len(rows)):
+        out.append(f'<text x="16" y="{top + i * step + 13}">{html.escape(NAMES.get(tool, tool))}</text>'
+                   f'<text class="m" x="{left}" y="{top + i * step + 13}">{html.escape(why.partition(": ")[0])}</text>')
     for i, (tool, version, p, f, s) in enumerate(rows):
         y, total = top + i * step, p + f + s
         out.append(f'<text x="16" y="{y + 13}">{html.escape(NAMES.get(tool, tool))}</text>')
@@ -140,6 +154,7 @@ def main():
                 counts.setdefault((cat, tool), Counter())[status] += 1
                 if status == "PASS":
                     passed.setdefault((cat, tool), {})[name] = round(float(ms))
+    gone = absent(results)
     out_dir = ROOT / "docs/conformance"
     out_dir.mkdir(parents=True, exist_ok=True)
     table = ["| Language | Tool | Version | Passed | Failed | Not supported | Conformance | Time on common tests |",
@@ -152,7 +167,7 @@ def main():
                 continue  # the tool runs nothing in this language
             rows.append((tool, versions[tool], c["PASS"], c["FAIL"], c["SKIP"]))
         rows.sort(key=lambda r: -r[2] / (r[2] + r[3] + r[4]))
-        (out_dir / f"{cat}.svg").write_text(svg(title, rows))
+        (out_dir / f"{cat}.svg").write_text(svg(title, rows, gone.get(cat, ())))
         # Speed on the tests every charted tool passes.
         sets = [passed.get((cat, r[0]), {}) for r in rows]
         common = set.intersection(*(set(t) for t in sets)) if sets else set()
@@ -168,6 +183,8 @@ def main():
         for tool, version, p, f, s in rows:
             t = f"{fmt_time(times[tool][0])} ({len(common)})" if tool in times else "-"
             table.append(f"| {title} | {NAMES[tool]} | {version} | {p} | {f} | {s} | {100 * p / (p + f + s):.1f}% | {t} |")
+        for tool, why in gone.get(cat, ()):
+            table.append(f"| {title} | {NAMES[tool]} | {why.replace('|', '/')} | - | - | - | - | - |")
     stamp = datetime.date.today().isoformat()
     block = "\n".join(
         [f"Measured {stamp} by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/fetch.sh` says which).", ""]

@@ -165,7 +165,7 @@ def main():
     today, found = datetime.date.today().isoformat(), measured(results)
     missing = {NAMES.get(p.stem, p.stem): " ".join(p.read_text().split())[:200] or "no reason told" for p in results.glob("*.missing")}
     if not found:
-        why = "; ".join(f"{name}: `{w}`" for name, w in missing.items()) or "the job ended before its first program"
+        why = "; ".join(f"{name} {w}" for name, w in missing.items()) or "the job ended before its first program"
         return section(None, f"**The run of {today} measured nothing ({why}). What follows is an older run's, of the day it names.**")
     programs = {p: (list(NAMES).index(p), NAMES[p]) for p in found}
     decks = {n: count(ROOT / "tests" / n) for n in sorted(set().union(*found.values())) if n.startswith("netlist/")}
@@ -210,7 +210,7 @@ def main():
         f"Measured {today} on {machine}: every program on the same machine, one after another, one run at a time"
         + (f", the median of {rounds} runs" if rounds > 1 else ", one run each") + ".", "",
         *[f"- {name}: {version(p)}" for p, (_, name) in programs.items()],
-        *[f"- **{name} is missing: it was not measured in the run of {today}**, for it could not be fetched, built or run: `{why}`" for name, why in missing.items()], "",
+        *[f"- **{name} is missing in the run of {today}**: {why}" for name, why in missing.items()], "",
         "Seconds are the whole process, the reading of the deck too. A start alone costs, by the median `.op` of under 10 devices, "
         + ", ".join(f"{name} {1000 * statistics.median(v):.0f} ms" for name, v in start.items() if v) + ": to the left of 100 devices that is what one sees. "
         "Memory is the peak resident set. A full mark is a right answer, a hollow one a wrong answer, which is no speed; a deck without an answer has no mark and is counted under each picture. "

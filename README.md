@@ -303,7 +303,9 @@ Each language gets two charts. Conformance is the tests a tool passes over
 every test in the language: a test it cannot express counts against it, as
 "not supported". Speed is the tool's own wall time per test (compile and run,
 without the adapter that judges a netlist or writes it for Xyce and VACASK), summed over the tests every charted tool passes, so each tool is
-timed on the same work. Each tool runs on its own GitHub-hosted runner of the
+timed on the same work. A tool first has to pass the smallest test of its kind:
+one that could not be fetched or does not start has no row of 0%, but words that
+say so, with its release. Each tool runs on its own GitHub-hosted runner of the
 same class, with as many tests in parallel as it has CPUs; treat differences
 under about 20% as noise.
 

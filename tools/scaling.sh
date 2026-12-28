@@ -6,7 +6,7 @@
 #   tools/scaling.sh && python3 tools/scaling.py results/scaling
 #
 # ROUNDS (1) of all, PROGRAMS (all five), LIMIT (120) seconds a deck. A program
-# that cannot be fetched or built stops no other; <program>.missing says why.
+# that cannot be fetched or does not start stops no other; <program>.missing says why.
 set -uo pipefail
 out=results/scaling
 rm -rf "$out"
@@ -18,7 +18,8 @@ echo "$(sed -n 's/^model name[^:]*: *//p' /proc/cpuinfo | head -1), $(nproc) pro
 measure() { # RESULTS PATH...: one program over decks, by the config and the shell its caller has set
   local tsv=$1
   shift
-  "${in_shell[@]}" -c conform -t "$conf" -j 1 -T "${LIMIT:-120}" -M 12000 -o "$out/$tsv.tsv" "$@" > "$out/$tsv.log" || true
+  "${in_shell[@]}" -c conform -t "$conf" -j 1 -T "${LIMIT:-120}" -M 12000 -o "$out/$tsv.tsv" "$@" > "$out/$tsv.log" || [ $? = 1 ] # a FAIL; 2 is the harness's own end
+  [ -s "$out/$tsv.tsv" ]
   echo "$tsv: $(grep ' tests: ' "$out/$tsv.log")"
 }
 
@@ -31,13 +32,11 @@ for round in $(seq "${ROUNDS:-1}"); do
       echo "$version" > "$out/$program.version"
       conf=tools/$program-axis.conf
       [ -f "$conf" ] || conf=tools/$program.conf
+      starts "$conf"
       measure "$program.$round" tests/netlist
       # ngspice's other solver, where size makes the choice matter; the faster right answer counts.
       if [ "$program" = ngspice ]; then KLU=1 measure "$program.$round-klu" tests/netlist/sized tests/netlist/stress; fi
     ) 2>&1 | tee "$out/$program.fetch.log"
-    if [ "${PIPESTATUS[0]}" != 0 ]; then # a set -e before `||` would hold for nothing
-      grep -i -m1 'error' "$out/$program.fetch.log" > "$out/$program.missing" || tail -1 "$out/$program.fetch.log" > "$out/$program.missing"
-      echo "$program: not measured: $(cat "$out/$program.missing")"
-    fi
+    [ "${PIPESTATUS[0]}" = 0 ] || tools/missing.sh "$out/$program" # a set -e before `||` would hold for nothing
   done
 done

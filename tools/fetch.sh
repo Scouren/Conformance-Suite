@@ -6,12 +6,30 @@
 # "Latest" means: VerA, ESPice, VACASK and circuit-spice at their default
 # branch's HEAD, OpenVAF-Reloaded and SPRack at their newest GitHub release,
 # ngspice at its newest release on SourceForge, the rest at nixpkgs-unstable.
+# After it `starts CONFIG` runs the smallest test of the tool's kind, and fails
+# where that does not pass: a tool that does not start is no tool that fails
+# every test, and gets no row of 0% but a word that says so (missing.sh).
 tool=${1:?which tool}
 unstable=github:NixOS/nixpkgs/nixpkgs-unstable
 in_shell=(nix shell "$unstable#python3")
 
 newest() { # the tag of the newest GitHub release of a repository
   curl -sSfL ${GITHUB_TOKEN:+-H "Authorization: Bearer $GITHUB_TOKEN"} "https://api.github.com/repos/$1/releases/latest" | sed -n 's/^ *"tag_name": *"\(.*\)".*/\1/p'
+}
+
+told() { # COMMAND: the first line a tool of nixpkgs tells of its version, nixpkgs' word where it does not run
+  "${in_shell[@]}" -c "$@" 2>/dev/null | sed -n 1p
+  [ "${PIPESTATUS[0]}" = 0 ] || echo "$tool $(nix eval --raw "$unstable#$tool.version")"
+}
+
+starts() {
+  local small=tests/netlist/op/series_sources.sp said
+  case $tool in
+  vera | openvaf) small=tests/verilog-a/ch04_expressions/add.va ;;
+  iverilog | verilator) small=tests/verilog/03_lexical_conventions/unsized_signed_32bit_constant.v ;;
+  esac
+  said=$("${in_shell[@]}" -c conform -t "$1" -T 120 "$small" 2>&1) || true
+  grep -q ' 1 passed' <<< "$said" || { echo "$said"; return 1; }
 }
 
 openvaf() { # the flake's openvaf-r, with its source swapped for the newest release
@@ -34,12 +52,12 @@ vera)
   export VERA=$PWD/result-vera/bin/vera
   # vera drives Zig at run time: run inside VerA's own dev shell.
   in_shell=(nix develop github:OpenFAT/VerA)
-  version=$("$VERA" --version)
+  version=$("$VERA" --version) || version="vera, which tells no version"
   ;;
 espice)
   nix build github:OpenFAT/EGSpice -o result-espice
   export ESPICE=$PWD/result-espice/bin/espice
-  version="espice $("$ESPICE" --version 2>&1 | head -1)"
+  version="espice $("$ESPICE" --version 2>&1 | sed -n 1p)" || version="espice, which tells no version"
   ;;
 openvaf)
   openvaf
@@ -65,7 +83,7 @@ ngspice)
   release=$(basename "$file" .tar.gz)
   nix build --impure -o result-ngspice --expr "(builtins.getFlake \"$unstable\").legacyPackages.x86_64-linux.ngspice.overrideAttrs (_: { version = \"${release#ngspice-}\"; src = builtins.fetchurl \"https://downloads.sourceforge.net/project/ngspice$file\"; patches = [ ]; })"
   in_shell=(nix shell "$unstable#python3" "$PWD/result-ngspice")
-  version=$("${in_shell[@]}" -c ngspice --version | sed -n 's/^\** *\(ngspice-[^ ]*\).*/\1/p' | head -1)
+  version=$release
   ;;
 circuit-spice)
   # Its own workflow's build: a Zig from pip, the CPU pinned to x86-64-v3, the
@@ -88,9 +106,9 @@ circuit-spice)
 iverilog | verilator | xyce)
   in_shell=(nix shell "$unstable#python3" "$unstable#$tool")
   case $tool in
-  iverilog) version=$("${in_shell[@]}" -c iverilog -V 2>/dev/null | head -1) ;;
-  verilator) version=$("${in_shell[@]}" -c verilator --version) ;;
-  xyce) version=$("${in_shell[@]}" -c Xyce -v | head -1) && sprack ;;
+  iverilog) version=$(told iverilog -V) ;;
+  verilator) version=$(told verilator --version) ;;
+  xyce) version=$(told Xyce -v) && sprack ;;
   esac
   ;;
 *)

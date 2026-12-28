@@ -42,8 +42,7 @@ jobs:
             result-circuit-spice-source/zig-pkg
             ~/.cache/zig
           key: circuit-spice-${{ steps.month.outputs.now }}
-      - run: mkdir -p results && tools/ci.sh ${{ matrix.tool }} 2>&1 | tee results/${{ matrix.tool }}.fetch.log
-        shell: bash # with pipefail
+      - run: tools/ci.sh ${{ matrix.tool }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-artifact@v4
