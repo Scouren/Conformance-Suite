@@ -33,7 +33,9 @@ XPASS verilog/09_behavioral_modeling/case_default.v: expected to fail, passed
 ```
 
 `conform` exits 1 on any FAIL or XPASS. `-o results.tsv` writes every
-verdict with its wall time in milliseconds; `-x tools/<tool>.xfail` turns known failures into XFAIL, so a CI gate
+verdict, a line `STATUS name ms detail tool-ms tool-KiB`: the whole test's wall
+time, then the tool's own and the peak resident memory of its processes (its
+stages', or the command an adapter ran behind `conform -u`); `-x tools/<tool>.xfail` turns known failures into XFAIL, so a CI gate
 fails only when something changes. A stage gets `-T` seconds (default 120),
 and its process group `-M` MiB resident (default 4096, sampled every
 100 ms; address space reserved and never touched does not count); a stage
@@ -165,6 +167,7 @@ run.verilog     = vvp -n "$CONFORM_WORK/sim.vvp"
 | `CONFORM_INCLUDE` | `tests/include` (for a manifest test, the suite's root) |
 | `CONFORM_TOOLDIR` | the config's directory, for adapters beside it |
 | `CONFORM_FILES`, `CONFORM_LIBMAP`, `CONFORM_LIBLIST`, `CONFORM_STD`, `CONFORM_PROTECT_KEYS`, `CONFORM_NEGATIVE_TIMING` | from `//@` lines |
+| `CONFORM_EXE` | `conform` itself. An adapter that translates or judges around the tool runs it as `"$CONFORM_EXE" -u COMMAND`: in the adapter's directory, on its streams, its exit status kept, and its time and memory alone counted |
 | `CONFORM_COMPILE_ONLY` | `1` when only compiling is judged (see Stages) |
 | `CONFORM_<KEY>` | from a manifest row's `KEY=VALUE` columns (a row sets these, not `//@` lines: `STD`, `INCDIR`, `DIRS` the directories its runner makes in the cwd, `DEFINES`, `SHIM` an include directory under `external/`). The harness reads `FILTER`, `RTOL`, `ATOL` and `DIFF=OUT:GOLD` (the file the run writes must equal GOLD, compared as `//! expect vcd`) |
 
@@ -177,6 +180,9 @@ run.verilog     = vvp -n "$CONFORM_WORK/sim.vvp"
 | `ngspice.conf` | `netlist` | `tests/netlist/` through `rawcheck.py`, and the external decks |
 | `ngspice-converged.conf` | `netlist` | as `ngspice.conf` at `reltol=1e-9`, `vntol=1e-15`, `abstol=1e-18`: a golden that passes `ngspice.conf` and fails here was recorded at a tolerance looser than its `rtol`. Decks without an `.expected.json` SKIP |
 | `espice.conf` | `netlist` | as `ngspice.conf`; `ESPICE=` overrides the executable |
+| `circuit-spice.conf` | `netlist` | [circuit-spice](https://github.com/OmarSiwy/SPICE_Research), the deck as it stands, judged by `axischeck.py`; `CIRCUIT_SPICE=` overrides the executable |
+| `xyce.conf`, `vacask.conf` | `netlist` | SPRack (`import sprack`) writes the netlist, `axischeck.py` judges; a deck SPRack cannot write SKIPs |
+| `ngspice-axis.conf`, `espice-axis.conf` | `netlist` | the same judge for these two, for `tools/scaling.sh`; `KLU=1` takes ngspice's other solver |
 
 ### SPICE decks
 
@@ -199,6 +205,16 @@ deck without RAW when its oracle reads stdout (`.meas` lines, `.four`
 tables), which ngspice prints only without `-r`.
 A deck in another dialect names it in its
 oracle (`tokenizer: hspice`), passed on as `TOKENIZER`.
+
+`tools/axischeck.py` is the judge for a program that takes steps of its own:
+each stored value is compared at its point of the axis, by a straight line
+between the program's points, not row by row. In a transient the tolerance is of
+the wave's highest value, and a value may stand within a hundredth of the run
+beside its time. Its docstring says what it leaves out.
+
+`tests/netlist/sized/` holds the decks of size, from 10 to 100,000 devices, one
+circuit an analysis; its README says how they were chosen. The conformance run
+leaves out those of 100,000 (`conform -X`): they are for the charts of cost.
 
 ## Manifests
 
@@ -280,19 +296,19 @@ python3 tools/coverage.py --results results verilog-a
 ## Results
 
 Every Monday `.github/workflows/conformance.yml` fetches each tool at its
-latest version (`tools/ci.sh`: VerA and ESPice at their default branch,
-OpenVAF-Reloaded at its newest release, the rest at nixpkgs-unstable), runs it
+latest version (`tools/fetch.sh`: VerA, ESPice, VACASK and circuit-spice at their default branch,
+OpenVAF-Reloaded and ngspice at their newest release, the rest at nixpkgs-unstable), runs it
 over every test and manifest, and redraws these charts with `tools/report.py`.
 Each language gets two charts. Conformance is the tests a tool passes over
 every test in the language: a test it cannot express counts against it, as
-"not supported". Speed is the wall time `conform` measured per test (compile
-and run), summed over the tests every charted tool passes, so each tool is
+"not supported". Speed is the tool's own wall time per test (compile and run,
+without the adapter that judges a netlist or writes it for Xyce and VACASK), summed over the tests every charted tool passes, so each tool is
 timed on the same work. Each tool runs on its own GitHub-hosted runner of the
 same class, with as many tests in parallel as it has CPUs; treat differences
 under about 20% as noise.
 
 <!-- conformance:start -->
-Measured 2026-12-28 by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/ci.sh` says which).
+Measured 2026-12-28 by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/fetch.sh` says which).
 
 ![Verilog (IEEE 1364-2005) conformance](docs/conformance/verilog.svg)
 ![Verilog (IEEE 1364-2005) speed](docs/conformance/verilog-time.svg)
@@ -323,6 +339,30 @@ Measured 2026-12-28 by `.github/workflows/conformance.yml`, each tool at its lat
 
 </details>
 <!-- conformance:end -->
+
+## Cost against size
+
+What a netlist costs in ESPice, ngspice, Xyce, VACASK and circuit-spice, by
+analysis and by the number of devices: every deck of `tests/netlist/`, measured
+every Monday on one machine by `tools/scaling.sh` and drawn by `tools/scaling.py`.
+circuit-spice comes from the authors of this suite, and so does ESPice. Each
+program is as it comes from its makers, with its own choice of threads; ngspice
+runs the large decks with both its solvers and counts with the faster right
+answer. circuit-spice and VACASK's models are compiled for the processor's vector
+units, the others for any x86-64. All run at the deck's own tolerances (`reltol=1e-3` in the decks of size). One `reltol` is not one accuracy:
+two right answers may still differ by the deck's tolerance, and a program may be
+faster for being nearer to it. Times on a shared runner move by some 20%. The
+small decks that cost ESPice ten seconds and more hold Verilog-A, which it
+compiles at each run; the others do not take them.
+To measure again, with Nix and nothing else running:
+
+```sh
+tools/scaling.sh && python3 tools/scaling.py results/scaling
+```
+
+<!-- scaling:start -->
+Not measured yet: the next run of `.github/workflows/conformance.yml` writes this.
+<!-- scaling:end -->
 
 ## License
 

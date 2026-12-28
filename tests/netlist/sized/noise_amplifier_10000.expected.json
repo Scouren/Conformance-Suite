@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "analysis": "noise",
+ "purpose": "amplifier, about 10,000 devices",
+ "oracle": {
+  "kind": "ngspice-converged",
+  "tool": "ngspice 47 at reltol=1e-6 abstol=1e-15 vntol=1e-9",
+  "command": "python3 sized.py answers noise_amplifier_10000",
+  "confirmed": {
+   "tool": "Xyce 7.10 at the same, its netlist by SPRack",
+   "max_tolerance_ratio": 0.0094
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Noise Spectral Density Curves",
+    "match": "selected_rows",
+    "columns": {
+     "onoise_spectrum": {
+      "values": [6.0689600409108825e-09,1.9725545451308505e-09,7.72554838703603e-10,5.171343412085417e-10,4.842377037372427e-10,4.807775072463852e-10,4.760646640039258e-10,4.1775479209085654e-10],
+      "rtol": 0.001,
+      "atol": 0
+     },
+     "inoise_spectrum": {
+      "values": [8.398115940150113e-09,2.729584913509461e-09,1.0690472609974896e-09,7.156010823190849e-10,6.700826708184714e-10,6.656276979458195e-10,6.919149051865327e-10,3.154376766732295e-09],
+      "rtol": 0.001,
+      "atol": 0
+     }
+    },
+    "axis": {
+     "name": "frequency",
+     "values": [1000.0,10000.000000000002,100000.00000000006,1000000.0000000009,10000000.000000011,100000000.00000013,1000000000.0000015,10000000000.000021],
+     "rtol": 1e-06,
+     "atol": 1e-15
+    },
+    "row_indices": [0,5,10,15,20,25,30,35]
+   }]
+ }
+}

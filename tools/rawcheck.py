@@ -104,6 +104,11 @@ def close(got, want, rtol, atol):
     return abs(got - want) <= atol + rtol * abs(want)
 
 
+def paired(got, want):
+    """Both lists sorted on the complex plane, pair by pair: as good a match as any other where every pair is close, at n log n."""
+    return list(zip(*(sorted(v, key=lambda z: (z.real, z.imag)) for v in (got, want))))
+
+
 def scalar(v):
     return complex(v[0], v[1]) if isinstance(v, list) else complex(v, 0)
 
@@ -160,7 +165,9 @@ def judge_plot(want, plot):
                     return True
             return False
 
-        ok = all(assign(r, set()) for r in range(plot[2]))
+        only = next(iter(cols.items())) if len(cols) == 1 and not axis else None  # thousands of poles
+        ok = bool(only) and all(close(g, w, only[1]["rtol"], only[1]["atol"]) for g, w in paired([row[idx[only[0]]] for row in plot[4]], map(scalar, only[1]["values"])))
+        ok = ok or all(assign(r, set()) for r in range(plot[2]))
         return [(f"{want['name']} rows (unordered)", ok, "")]
     rows = want.get("row_indices") if mode == "selected_rows" else None
     if axis and mode != "samples":
@@ -518,14 +525,15 @@ def main():
         oracle = json.load(open(expected))
         env.update(RAW=os.path.join(work, "result.raw"), TOKENIZER=oracle.get("tokenizer") or "ngspice")
 
-    def run(command, env):
-        r = subprocess.run(["sh", "-c", command], cwd=os.path.dirname(src), env=env, capture_output=True, text=True, errors="replace")
+    def run(command, env, clocked=()):
+        r = subprocess.run([*(clocked or ("sh", "-c")), command], cwd=os.path.dirname(src), env=env, capture_output=True, text=True, errors="replace")
         sys.stderr.write(r.stderr)
         return r
 
     def read(path):
         return open(path, "rb").read() if os.path.exists(path) else b""
-    p = run(cmd, env)
+    # The first run alone behind `conform -u`: its time and memory are the simulator's, not this script's.
+    p = run(cmd, env, [os.environ["CONFORM_EXE"], "-u"] if "CONFORM_EXE" in os.environ else ())
     if oracle is None:
         sys.stdout.write(p.stdout)
         sys.exit(p.returncode)

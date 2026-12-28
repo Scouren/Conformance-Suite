@@ -8,11 +8,13 @@
  * POSIX C99, no dependencies: cc -O2 -o conform conform.c
  */
 #define _XOPEN_SOURCE 700
+#define _DEFAULT_SOURCE /* wait4 */
 #include <assert.h>
 #include <ctype.h>
 #include <errno.h>
 #include <fcntl.h>
 #include <dirent.h>
+#include <fnmatch.h>
 #include <ftw.h>
 #include <limits.h>
 #include <math.h>
@@ -23,6 +25,7 @@
 #include <string.h>
 #include <strings.h>
 #include <sys/resource.h>
+#include <sys/select.h>
 #include <sys/stat.h>
 #include <sys/wait.h>
 #include <time.h>
@@ -40,6 +43,7 @@ static int mem_mib = 4096; /* resident set of each stage's process group */
 static int jobs = 1;
 static int verbose;
 static int keep_work;
+static const char *left_out; /* -X: a pattern of test names that do not run */
 
 /* A file test reads its expectations from its own `//!` lines; a manifest
  * test from its row (`row`, with `mroot` the directory its paths start at). */
@@ -177,6 +181,7 @@ static int is_test(const char *path) {
 static int locate(const char *abs, char *root, char *lang, const char **rel);
 
 static void add_test(char *name, char *path, char *row, char *mroot) {
+    if (left_out && !fnmatch(left_out, name, 0)) return;
     if (ntests == captests) {
         captests = captests ? captests * 2 : 1024;
         tests = realloc(tests, captests * sizeof *tests);
@@ -463,13 +468,13 @@ static void link_inputs(const char *src, const char *dir, const char *work) {
     free(text);
 }
 
-/* The resident set of process group `pgrp`, in MiB: field 24 of each
+/* The resident set of process group `pgrp`, in KiB: field 24 of each
  * /proc/<pid>/stat, in pages, summed over the processes in the group (a
  * library two of them map counts twice). Threads are not listed in /proc.
  * ponytail: one read per process on the machine per sample, 2 ms for 600
  * processes; walk the group's children instead if a busy machine makes the
  * scan show. */
-static long group_rss_mib(pid_t pgrp) {
+static long group_rss_kib(pid_t pgrp) {
     assert(pgrp > 0);
     DIR *d = opendir("/proc");
     if (!d) return 0;
@@ -497,22 +502,45 @@ static long group_rss_mib(pid_t pgrp) {
     }
     closedir(d);
     assert(pages >= 0);
-    return pages * (sysconf(_SC_PAGESIZE) >> 10) >> 10;
+    return pages * (sysconf(_SC_PAGESIZE) >> 10);
 }
 
 enum { CRASHED = -1, TIMED_OUT = -2, OUT_OF_MEMORY = -3 }; /* Stage.status below 0 */
 typedef struct {
     int status; /* exit code, or CRASHED, TIMED_OUT, OUT_OF_MEMORY */
+    double ms;  /* from the fork to the exit */
+    long kib;   /* the peak resident set of its processes */
     char *out, *err;
 } Stage;
 
+static double now_ms(void) {
+    struct timespec t;
+    clock_gettime(CLOCK_MONOTONIC, &t);
+    return t.tv_sec * 1e3 + t.tv_nsec / 1e6;
+}
+
+static void woken(int sig) { (void)sig; } /* a child's exit ends the pselect that waits for it */
+
+/* `name` NULL: the command keeps our directory and streams (`conform -u`). */
 static Stage run_stage(const char *cmd, const char *work, const char *name) {
     Stage s = {0};
     char out[PATH_MAX], err[PATH_MAX];
-    snprintf(out, sizeof out, "%s/%s.stdout", work, name);
-    snprintf(err, sizeof err, "%s/%s.stderr", work, name);
+    snprintf(out, sizeof out, "%s/%s.stdout", work, name ? name : "");
+    snprintf(err, sizeof err, "%s/%s.stderr", work, name ? name : "");
+    struct sigaction wake = {.sa_handler = woken};
+    sigset_t held, before; /* SIGCHLD arrives in pselect alone, so no exit is missed between the look and the wait */
+    sigaction(SIGCHLD, &wake, NULL);
+    sigemptyset(&held);
+    sigaddset(&held, SIGCHLD);
+    sigprocmask(SIG_BLOCK, &held, &before);
+    double began = now_ms();
     pid_t pid = fork();
     if (pid < 0) die("fork: %s", strerror(errno));
+    if (pid == 0) sigprocmask(SIG_SETMASK, &before, NULL);
+    if (pid == 0 && !name) {
+        execl("/bin/sh", "sh", "-c", cmd, (char *)NULL);
+        _exit(127);
+    }
     if (pid == 0) {
         setpgid(0, 0);
         /* A runaway tool (iverilog on an instance array whose width
@@ -528,14 +556,16 @@ static Stage run_stage(const char *cmd, const char *work, const char *name) {
         execl("/bin/sh", "sh", "-c", cmd, (char *)NULL);
         _exit(127);
     }
-    setpgid(pid, pid);
+    if (name) setpgid(pid, pid);
     int st;
-    struct timespec tick = {0, 5000000};
+    struct rusage used = {0};
+    struct timespec tick = {0, 100000000};
     time_t deadline = time(NULL) + timeout_s;
     for (int t = 1;; t++) {
-        pid_t r = waitpid(pid, &st, WNOHANG);
+        pid_t r = wait4(pid, &st, name ? WNOHANG : 0, &used);
         if (r == pid) break;
-        if (r < 0 && errno != EINTR) die("waitpid: %s", strerror(errno));
+        if (r < 0 && errno != EINTR) die("wait4: %s", strerror(errno));
+        if (!name) continue; /* the stage around us keeps the limits */
         int late = time(NULL) >= deadline;
         /* A runaway tool (ivlpp expanding two macros that name each other)
          * takes every byte the machine has, so the group dies when its
@@ -543,20 +573,29 @@ static Stage run_stage(const char *cmd, const char *work, const char *name) {
          * rlimit: RLIMIT_DATA and RLIMIT_AS count what Zig and LLVM reserve
          * and never touch, and openvaf-r fails under 4096 MiB of either at
          * 2540 MiB resident. */
-        int fat = !late && t % 20 == 0 && group_rss_mib(pid) > mem_mib;
+        long kib = t > 1 ? group_rss_kib(pid) : 0;
+        if (kib > s.kib) s.kib = kib;
+        int fat = !late && s.kib >> 10 > mem_mib;
         if (late || fat) {
             kill(-pid, SIGKILL);
-            waitpid(pid, &st, 0);
+            wait4(pid, &st, 0, &used);
+            s.ms = now_ms() - began;
             s.status = late ? TIMED_OUT : OUT_OF_MEMORY;
             goto done;
         }
-        nanosleep(&tick, NULL);
+        pselect(0, NULL, NULL, NULL, &tick, &before);
     }
+    s.ms = now_ms() - began;
     s.status = WIFEXITED(st) ? WEXITSTATUS(st) : CRASHED;
     assert(s.status >= CRASHED);
     assert(s.status <= 255);
-    kill(-pid, SIGKILL); /* stray background children */
+    if (name) kill(-pid, SIGKILL); /* stray background children */
 done:
+    sigprocmask(SIG_SETMASK, &before, NULL);
+    /* The kernel's own peak of the largest process misses no short one; the
+     * samples above see several at once. */
+    if (used.ru_maxrss > s.kib) s.kib = used.ru_maxrss;
+    if (!name) return s;
     s.out = slurp(out, NULL);
     s.err = slurp(err, NULL);
     if (!s.out) s.out = xstrdup("");
@@ -876,8 +915,10 @@ static void app_of(char *abs) {
     if (named) snprintf(abs, PATH_MAX, "%s", c);
 }
 
-/* Runs one test; `why` explains a FAIL or SKIP. */
-static int run_test(const Test *t, size_t index, char *why) {
+/* Runs one test; `why` explains a FAIL or SKIP. `ms` and `kib` are the
+ * tool's own: its stages', or what `conform -u` wrote to CONFORM_WORK/usage
+ * for the command an adapter ran between its own work. */
+static int run_test(const Test *t, size_t index, char *why, double *ms, long *kib) {
     char abs[PATH_MAX], root[PATH_MAX], lang[64], dir[PATH_MAX], work[PATH_MAX + 32], inc[PATH_MAX + 16];
     const char *rel = t->name;
     Spec sp;
@@ -971,6 +1012,12 @@ static int run_test(const Test *t, size_t index, char *why) {
         verdict = FAIL;
     } else if (!judge_output(dir, work, &sp, &r, why)) verdict = FAIL;
 out:
+    *ms = c.ms + r.ms, *kib = c.kib > r.kib ? c.kib : r.kib;
+    char own[PATH_MAX + 64];
+    snprintf(own, sizeof own, "%s/usage", work);
+    char *usage = slurp(own, NULL);
+    if (usage) sscanf(usage, "%lf %ld", ms, kib);
+    free(usage);
     free(c.out), free(c.err), free(r.out), free(r.err);
     if (verdict != FAIL && !keep_work) nftw(work, rm_entry, 16, FTW_DEPTH | FTW_PHYS);
     return verdict;
@@ -999,16 +1046,21 @@ static int expected_fail(const char *name) {
 }
 
 static void usage(void) {
-    fputs("usage: conform -t TOOL.conf [-j N] [-x XFAIL] [-T SECONDS] [-M MIB] [-o RESULTS.tsv] [-k] [-v] PATH...\n"
+    fputs("usage: conform -t TOOL.conf [-j N] [-x XFAIL] [-X PATTERN] [-T SECONDS] [-M MIB] [-o RESULTS.tsv] [-k] [-v] PATH...\n"
           "  PATH      test files, directories under a suite root (tests/), or .manifest files\n"
           "  -t        the tool config: `stage.language = shell command` lines\n"
           "  -j        tests run in parallel (default 1)\n"
           "  -x        expected failures: one test name (as printed) per line\n"
+          "  -X        leave out the tests whose name, as printed, matches this shell pattern\n"
           "  -T        per-stage timeout (default 120)\n"
           "  -M        resident memory limit of each stage's process group, in MiB (default 4096)\n"
-          "  -o        write every verdict as `STATUS<TAB>name<TAB>milliseconds<TAB>detail`\n"
+          "  -o        write every verdict as `STATUS<TAB>name<TAB>milliseconds<TAB>detail<TAB>tool ms<TAB>tool KiB`:\n"
+          "            the whole test's time, then the tool's own, and the peak resident memory of its processes\n"
           "  -k        keep every work directory (failures always keep theirs)\n"
-          "  -v        print passing tests too\n",
+          "  -v        print passing tests too\n"
+          "       conform -u COMMAND\n"
+          "            for an adapter in a stage: run COMMAND here and write its ms and KiB to $CONFORM_WORK/usage,\n"
+          "            which stand for the tool's own in place of the stage's\n",
           stderr);
     exit(2);
 }
@@ -1016,11 +1068,24 @@ static void usage(void) {
 int main(int argc, char **argv) {
     const char *tool = NULL, *results = NULL;
     int opt;
-    while ((opt = getopt(argc, argv, "t:j:x:T:M:o:kv")) != -1) {
+    if (argc == 3 && !strcmp(argv[1], "-u")) {
+        const char *work = getenv("CONFORM_WORK");
+        if (!work) die("-u: no CONFORM_WORK: it runs inside a stage");
+        Stage s = run_stage(argv[2], work, NULL);
+        char own[PATH_MAX];
+        snprintf(own, sizeof own, "%s/usage", work);
+        FILE *f = fopen(own, "w");
+        if (!f) die("cannot write %s", own);
+        fprintf(f, "%.1f %ld\n", s.ms, s.kib);
+        fclose(f);
+        return s.status < 0 ? 128 + SIGSEGV : s.status;
+    }
+    while ((opt = getopt(argc, argv, "t:j:x:X:T:M:o:kv")) != -1) {
         switch (opt) {
         case 't': tool = optarg; break;
         case 'j': jobs = atoi(optarg) > 0 ? atoi(optarg) : 1; break;
         case 'x': load_xfails(optarg); break;
+        case 'X': left_out = optarg; break;
         case 'T': timeout_s = atoi(optarg) > 0 ? atoi(optarg) : 1; break;
         case 'M': mem_mib = atoi(optarg) > 0 ? atoi(optarg) : 1; break;
         case 'o': results = optarg; break;
@@ -1031,6 +1096,9 @@ int main(int argc, char **argv) {
     }
     if (!tool || optind == argc) usage();
     load_conf(tool);
+    char self[PATH_MAX];
+    ssize_t len = readlink("/proc/self/exe", self, sizeof self - 1);
+    if (len > 0) self[len] = 0, setenv("CONFORM_EXE", self, 1);
     for (int i = optind; i < argc; i++) {
         struct stat st;
         if (stat(argv[i], &st)) die("%s: %s", argv[i], strerror(errno));
@@ -1064,12 +1132,12 @@ int main(int argc, char **argv) {
             if (pid == 0) {
                 close(p[0]);
                 char why[MSG] = "";
-                struct timespec t0, t1;
-                clock_gettime(CLOCK_MONOTONIC, &t0);
-                int v = run_test(&tests[next], next, why);
-                clock_gettime(CLOCK_MONOTONIC, &t1);
-                long ms = (t1.tv_sec - t0.tv_sec) * 1000 + (t1.tv_nsec - t0.tv_nsec) / 1000000;
-                dprintf(p[1], "%d\t%ld\t%s", v, ms, why);
+                double t0 = now_ms(), tool_ms = 0;
+                long kib = 0;
+                int v = run_test(&tests[next], next, why, &tool_ms, &kib);
+                for (char *c = why; *c; c++)
+                    if (*c == '\t') *c = ' ';
+                dprintf(p[1], "%d\t%ld\t%.1f\t%ld\t%s", v, (long)(now_ms() - t0), tool_ms, kib, why);
                 _exit(0);
             }
             close(p[1]);
@@ -1081,26 +1149,26 @@ int main(int argc, char **argv) {
         int slot = 0;
         while (slot < jobs && pids[slot] != pid) slot++;
         if (slot == jobs) continue;
-        char buf[MSG + 16] = "";
+        char buf[MSG + 64] = "", why[MSG] = "";
         ssize_t n = read(fds[slot], buf, sizeof buf - 1);
         close(fds[slot]);
         pids[slot] = 0;
         done++;
         const char *path = tests[which[slot]].name;
-        int v = n > 0 ? atoi(buf) : FAIL;
-        /* `verdict<TAB>milliseconds<TAB>why` */
-        char *tab = n > 0 ? strchr(buf, '\t') : NULL;
-        long ms = tab ? atol(tab + 1) : 0;
-        const char *why = tab && strchr(tab + 1, '\t') ? strchr(tab + 1, '\t') + 1 : "harness child died";
+        int v = FAIL;
+        long ms = 0, kib = 0;
+        double tool_ms = 0;
+        if (n <= 0 || sscanf(buf, "%d %ld %lf %ld%*1[\t]%511[^\n]", &v, &ms, &tool_ms, &kib, why) < 4)
+            snprintf(why, sizeof why, "harness child died");
         const char *status = names[v];
         int xf = expected_fail(path);
         if (xf && v == FAIL) status = "XFAIL", tally[3]++;
-        else if (xf && (v == PASS || v == ACCEPT)) status = "XPASS", why = "expected to fail, passed", tally[4]++;
+        else if (xf && (v == PASS || v == ACCEPT)) status = "XPASS", strcpy(why, "expected to fail, passed"), tally[4]++;
         else tally[v == ACCEPT ? 5 : v]++;
-        if (v == ACCEPT && !xf) why = "compile-only: the tool has no run command";
+        if (v == ACCEPT && !xf) strcpy(why, "compile-only: the tool has no run command");
         if (verbose || (strcmp(status, "PASS") && strcmp(status, "SKIP") && strcmp(status, "XFAIL")))
             printf("%-5s %s%s%s\n", status, path, *why ? ": " : "", why);
-        if (tsv) fprintf(tsv, "%s\t%s\t%ld\t%s\n", status, path, ms, why);
+        if (tsv) fprintf(tsv, "%s\t%s\t%ld\t%s\t%.1f\t%ld\n", status, path, ms, why, tool_ms, kib);
     }
     if (tsv) fclose(tsv);
     if (!keep_work) rmdir(work_root); /* only empty when nothing failed */

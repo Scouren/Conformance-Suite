@@ -1,5 +1,8 @@
 # Every tool at its latest version over every test; redraws the README's
-# conformance charts (tools/ci.sh fetches and runs, tools/report.py draws).
+# conformance charts (tools/ci.sh fetches and runs, tools/report.py draws), and
+# the charts of cost against size (tools/scaling.sh measures the five simulators
+# one after another on one machine, tools/scaling.py draws). The last job writes
+# both into README.md and commits it, every Monday and after each push of tests.
 name: conformance
 
 on:
@@ -21,13 +24,26 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tool: [vera, openvaf, iverilog, verilator, ngspice, espice]
+        tool: [vera, openvaf, iverilog, verilator, ngspice, espice, xyce, vacask, circuit-spice]
     steps:
       - uses: actions/checkout@v4
         with:
           submodules: true # not recursive: sv-tests nests LLVM, Yosys, ... and fills the disk
       - uses: DeterminateSystems/nix-installer-action@main
-      - run: tools/ci.sh ${{ matrix.tool }}
+      # circuit-spice compiles its models for the better part of an hour. The cache of a month
+      # is made by its first run, and a new month begins without one, so that it never grows.
+      - id: month
+        run: echo "now=$(date +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - if: matrix.tool == 'circuit-spice'
+        uses: actions/cache@v4
+        with:
+          path: |
+            result-circuit-spice-source/.zig-cache
+            result-circuit-spice-source/zig-pkg
+            ~/.cache/zig
+          key: circuit-spice-${{ steps.month.outputs.now }}
+      - run: mkdir -p results && tools/ci.sh ${{ matrix.tool }} 2>&1 | tee results/${{ matrix.tool }}.fetch.log
+        shell: bash # with pipefail
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-artifact@v4
@@ -35,9 +51,51 @@ jobs:
         with:
           name: results-${{ matrix.tool }}
           path: results/
+      # The two that take long to build go on to the scaling job as they are.
+      - if: matrix.tool == 'espice'
+        run: mkdir -p built && nix copy --to "file://$PWD/built?compression=zstd" ./result-espice && readlink -f result-espice > built/path
+      - if: matrix.tool == 'circuit-spice'
+        run: mkdir -p built/bin && cp result-circuit-spice/bin/circuit-spice built/bin/ && cp result-circuit-spice/commit built/
+      - if: matrix.tool == 'espice' || matrix.tool == 'circuit-spice'
+        uses: actions/upload-artifact@v4
+        with:
+          name: built-${{ matrix.tool }}
+          path: built/
+          retention-days: 1
+
+  scaling:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 340 # half of it is what it should take; the rest is for building again what was not handed over
+    steps:
+      - uses: actions/checkout@v4 # no submodules: tests/netlist alone
+      - uses: DeterminateSystems/nix-installer-action@main
+      # Without a build handed over tools/fetch.sh makes its own.
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: built-espice
+          path: built
+      - run: nix copy --no-check-sigs --from "file://$PWD/built" "$(cat built/path)"
+        continue-on-error: true
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: built-circuit-spice
+          path: result-circuit-spice
+      - run: tools/scaling.sh
+        timeout-minutes: 320 # so that what was measured is still handed on
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-scaling
+          path: results/
 
   report:
-    needs: run
+    needs: [run, scaling]
     if: always()
     runs-on: ubuntu-latest
     permissions:
@@ -45,15 +103,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           pattern: results-*
           path: results
           merge-multiple: true
       - run: python3 tools/report.py results
+      - run: python3 tools/scaling.py results/scaling # says so in the README when there is nothing to draw
+        if: always()
       - name: Commit the charts
+        if: always()
         run: |
-          git add README.md docs/conformance
+          git add README.md docs # not docs/scaling by name: it is not there before the first run that measured
           git diff --cached --quiet && exit 0
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -m "conformance: results of run ${{ github.run_id }}"
-          git push
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "conformance: results of run ${{ github.run_id }}"
+          for attempt in 1 2 3; do # somebody may have pushed during the hours of the run
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

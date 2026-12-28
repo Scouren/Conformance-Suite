@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "analysis": "op",
+ "purpose": "power grid, about 100,000 devices",
+ "oracle": {
+  "kind": "ngspice-converged",
+  "tool": "ngspice 47 at reltol=1e-6 abstol=1e-15 vntol=1e-9",
+  "command": "python3 sized.py answers op_power_grid_100000",
+  "confirmed": {
+   "tool": "Xyce 7.10 at the same, its netlist by SPRack",
+   "max_tolerance_ratio": 1e-07
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Operating Point",
+    "match": "exact",
+    "columns": {
+     "v(a256)": {
+      "values": [1.0859175119985303],
+      "rtol": 0.001,
+      "atol": 1e-06
+     },
+     "v(c256)": {
+      "values": [1.0858987525027608],
+      "rtol": 0.001,
+      "atol": 1e-06
+     },
+     "i(vdd)": {
+      "values": [-0.019734061378755108],
+      "rtol": 0.001,
+      "atol": 1e-09
+     }
+    },
+    "row_count": 1
+   }]
+ }
+}

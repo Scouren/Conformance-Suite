@@ -1,0 +1,29 @@
+{
+ "schema_version": 1,
+ "analysis": "tf",
+ "purpose": "amplifier, about 100 devices",
+ "oracle": {
+  "kind": "ngspice-converged",
+  "tool": "ngspice 47 at reltol=1e-6 abstol=1e-15 vntol=1e-9",
+  "command": "python3 sized.py answers tf_amplifier_100",
+  "confirmed": {
+   "tool": "VACASK b2c1551 at the same, its netlist by SPRack",
+   "max_tolerance_ratio": 2.3e-08
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Transfer Function",
+    "match": "exact",
+    "columns": {
+     "v(transfer_function)": {
+      "values": [-0.7226573298299339],
+      "rtol": 0.001,
+      "atol": 0
+     }
+    },
+    "row_count": 1
+   }]
+ }
+}

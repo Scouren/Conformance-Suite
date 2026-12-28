@@ -10,7 +10,7 @@ trap 'rm -rf "$T"' EXIT
 mkdir -p "$T/s/include" "$T/s/verilog-a" "$T/s/verilog" "$T/s/spice"
 
 cat > "$T/tool.conf" <<'EOF'
-run.verilog-a = cat "$CONFORM_DIR/$CONFORM_STEM.out" 2>/dev/null; s=$(cat "$CONFORM_DIR/$CONFORM_STEM.exit" 2>/dev/null || echo 0); [ "$s" = segv ] && kill -SEGV $$; [ "$s" = hang ] && sleep 30; [ "$s" = hog ] && exec "$CONFORM_DIR/../../mem" 512 512 30000; [ "$s" = reserve ] && exec "$CONFORM_DIR/../../mem" 2048 16 300; exit $s
+run.verilog-a = cat "$CONFORM_DIR/$CONFORM_STEM.out" 2>/dev/null; s=$(cat "$CONFORM_DIR/$CONFORM_STEM.exit" 2>/dev/null || echo 0); [ "$s" = segv ] && kill -SEGV $$; [ "$s" = hang ] && sleep 30; [ "$s" = hog ] && exec "$CONFORM_DIR/../../mem" 512 512 30000; [ "$s" = reserve ] && exec "$CONFORM_DIR/../../mem" 2048 16 300; [ "$s" = adapter ] && { "$CONFORM_DIR/../../mem" 64 64 400 > /dev/null; exec "$CONFORM_EXE" -u "'$CONFORM_DIR/../../mem' 16 16 100; exit 3"; }; [ "$s" = pair ] && { "$CONFORM_DIR/../../mem" 32 32 400 & exec "$CONFORM_DIR/../../mem" 32 32 400; }; exit $s
 run.verilog = [ -z "$CONFORM_COMPILE_ONLY" ] || exit 0; cp "$CONFORM_DIR/$CONFORM_STEM.file" out.txt 2>/dev/null; cat "$CONFORM_DIR/$CONFORM_STEM.out" 2>/dev/null; cat "$CONFORM_DIR/$CONFORM_STEM.err" >&2 2>/dev/null; ${CONFORM_STD:+echo std=$CONFORM_STD}; ${CONFORM_PROTECT_KEYS:+echo keys=${CONFORM_PROTECT_KEYS##*/}}; ${CONFORM_NEGATIVE_TIMING:+echo negative-timing=$CONFORM_NEGATIVE_TIMING}; exit $(cat "$CONFORM_DIR/$CONFORM_STEM.exit" 2>/dev/null || echo 0)
 run.vpi = echo "$CONFORM_LANG $(basename "$CONFORM_SRC")"
 EOF
@@ -67,6 +67,11 @@ case_ verilog-a tool_cannot '//! bias V(p) = 1' '' 77
 # "reject" when killed; one that reserves 2048 MiB and touches 16 passes.
 case_ verilog-a reject_out_of_memory '//! reject E0001' '' hog
 case_ verilog-a big_reservation '//! stdout held' '' reserve
+# The tool's own time and memory: of the command behind `conform -u`, whose
+# exit status the adapter gets, and of two processes at once.
+case_ verilog-a adapter '//! exit 3\n//! stdout held' '' adapter
+case_ verilog-a pair '//! stdout held' '' pair
+case_ verilog-a left_out_100000 '//! stdout held' '' 0
 case_ spice no_command '//! bias V(p) = 1' '' 0
 printf 'module g; endmodule\n' > "$T/s/verilog/golden.v"
 printf 'hi\n' > "$T/s/verilog/golden.expected.txt"
@@ -158,7 +163,7 @@ verilog	reject-run	t/k.v	-	STDERR=error: other
 EOF2
 printf 'verilog-a/xfail.va  # a known bug\nverilog-a/xpass.va\n' > "$T/xfail"
 
-"$CONFORM" -t "$T/tool.conf" -x "$T/xfail" -T 2 -M 128 -j 4 -o "$T/got.tsv" "$T/s" > /dev/null && exit_status=0 || exit_status=$?
+"$CONFORM" -t "$T/tool.conf" -x "$T/xfail" -T 2 -M 128 -j 4 -X 'verilog-a/*_100000.va' -o "$T/got.tsv" "$T/s" > /dev/null && exit_status=0 || exit_status=$?
 "$CONFORM" -t "$T/compile-only.conf" -o "$T/compile.tsv" "$T/s/verilog-a/pass.va" "$T/s/verilog-a/reject_ok.va" > /dev/null || true
 
 cut -f1,2 "$T/got.tsv" "$T/compile.tsv" | cat | sort > "$T/got"
@@ -185,6 +190,8 @@ XPASS	verilog-a/xpass.va
 SKIP	verilog-a/tool_cannot.va
 FAIL	verilog-a/reject_out_of_memory.va
 PASS	verilog-a/big_reservation.va
+PASS	verilog-a/adapter.va
+PASS	verilog-a/pair.va
 SKIP	spice/no_command.va
 PASS	verilog/golden.v
 PASS	verilog/app.v
@@ -216,5 +223,14 @@ EOF
 diff "$T/want" "$T/got"
 [ "$exit_status" = 1 ] || { echo "conform exited $exit_status, want 1"; exit 1; }
 grep -q 'reject_out_of_memory.va	[0-9]*	run exceeded 128 MiB resident' "$T/got.tsv" || { echo "out of memory not reported"; exit 1; }
+# usage NAME LEAST_MS MOST_MS LEAST_MIB MOST_MIB: columns 5 and 6 of its row.
+usage() {
+    awk -F'\t' -v n="verilog-a/$1.va" -v a="$2" -v b="$3" -v c="$4" -v d="$5" '
+        $2 == n { ok = $5 >= a && $5 <= b && $6 >= c * 1024 && $6 <= d * 1024; print n ": " $5 " ms, " $6 " KiB" > "/dev/stderr" }
+        END { exit !ok }' "$T/got.tsv" 2> "$T/usage" || { echo "want $2 to $3 ms and $4 to $5 MiB:"; cat "$T/usage"; exit 1; }
+}
+usage big_reservation 300 1500 16 32
+usage adapter 100 390 16 32
+usage pair 400 1500 64 80
 grep -q 'compile-only' "$T/compile.tsv" || { echo "compile-only pass not labelled"; exit 1; }
 echo "selftest: ok"

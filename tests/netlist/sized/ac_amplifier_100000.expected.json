@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "analysis": "ac",
+ "purpose": "amplifier, about 100,000 devices",
+ "oracle": {
+  "kind": "ngspice-converged",
+  "tool": "ngspice 47 at reltol=1e-6 abstol=1e-15 vntol=1e-9",
+  "command": "python3 sized.py answers ac_amplifier_100000",
+  "confirmed": {
+   "tool": "Xyce 7.10 at the same, its netlist by SPRack",
+   "max_tolerance_ratio": 1.7e-08
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "AC Analysis",
+    "match": "selected_rows",
+    "columns": {
+     "v(out)": {
+      "values": [[-0.722657110778862,0.0004790808102635912],
+       [-0.7226354250508713,0.0047907211545017096],
+       [-0.7204701373544343,0.04782038421203887],
+       [-0.532915252646075,0.40206214164762905],
+       [0.08236303929231187,-0.025707160042663282],
+       [7.940804149286528e-05,0.0003182223050093416]],
+      "rtol": 0.001,
+      "atol": 1e-06
+     }
+    },
+    "axis": {
+     "name": "frequency",
+     "values": [1000000.0,10000000.000000004,100000000.00000007,1000000000.0000011,10000000000.000015,100000000000.0002],
+     "rtol": 1e-06,
+     "atol": 1e-15
+    },
+    "row_indices": [0,5,10,15,20,25]
+   }]
+ }
+}

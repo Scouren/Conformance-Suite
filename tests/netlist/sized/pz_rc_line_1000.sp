@@ -1,0 +1,39 @@
+* pz_rc_line, about 1,000 devices: .pz in 0 out 0 vol pol
+* Written by sized.py; expected results: pz_rc_line_1000.expected.json
+.subckt s1 a b
+r a b 1k
+c b 0 1p
+.ends
+.subckt s10 a b
+x1 a n1 s1
+x2 n1 n2 s1
+x3 n2 n3 s1
+x4 n3 n4 s1
+x5 n4 n5 s1
+x6 n5 n6 s1
+x7 n6 n7 s1
+x8 n7 n8 s1
+x9 n8 n9 s1
+x10 n9 b s1
+.ends
+.subckt s100 a b
+x1 a n1 s10
+x2 n1 n2 s10
+x3 n2 n3 s10
+x4 n3 n4 s10
+x5 n4 n5 s10
+x6 n5 n6 s10
+x7 n6 n7 s10
+x8 n7 n8 s10
+x9 n8 n9 s10
+x10 n9 b s10
+.ends
+vin in 0 0 ac 1
+x1 in n1 s100
+x2 n1 n2 s100
+x3 n2 n3 s100
+x4 n3 n4 s100
+x5 n4 out s100
+.options reltol=1e-3 abstol=1e-12 vntol=1e-6
+.pz in 0 out 0 vol pol
+.end

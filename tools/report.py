@@ -10,7 +10,7 @@ A test's category comes from its language: the directory under tests/, or a
 manifest row's first column. A tool's conformance in a category is the
 tests it passes over every test in that category, so a test it cannot run
 counts against it; "not supported" is the share it skipped. Speed is the
-wall time conform measured per test, summed over the tests every charted tool
+wall time of the tool itself per test, summed over the tests every charted tool
 in the language passes, so each tool is timed on the same work.
 """
 import datetime, html, re, sys
@@ -18,9 +18,9 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TOOLS = ["vera", "openvaf", "iverilog", "verilator", "ngspice", "espice"]
+TOOLS = ["vera", "openvaf", "iverilog", "verilator", "ngspice", "espice", "xyce", "vacask", "circuit-spice"]
 NAMES = {"vera": "VerA", "openvaf": "OpenVAF-Reloaded", "iverilog": "Icarus Verilog", "verilator": "Verilator",
-         "ngspice": "ngspice", "espice": "ESPice"}
+         "ngspice": "ngspice", "espice": "ESPice", "xyce": "Xyce", "vacask": "VACASK", "circuit-spice": "circuit-spice"}
 CATEGORIES = [("verilog", "Verilog (IEEE 1364-2005)"), ("verilog-a", "Verilog-A"), ("verilog-ams", "Verilog-AMS"),
               ("spice", "SPICE")]
 # language -> category. Annex E (tests/spice/) is Verilog-AMS's SPICE
@@ -133,13 +133,13 @@ def main():
         v = results / f"{tool}.version"
         versions[tool] = v.read_text().strip() if v.is_file() else ""
         for line in tsv.read_text().splitlines():
-            status, name, ms = line.split("\t")[:3]
+            status, name, _, _, ms, _ = line.split("\t")
             cat = category(name, langs)
             if cat:
                 status = {"XFAIL": "FAIL", "XPASS": "PASS"}.get(status, status)
                 counts.setdefault((cat, tool), Counter())[status] += 1
                 if status == "PASS":
-                    passed.setdefault((cat, tool), {})[name] = int(ms)
+                    passed.setdefault((cat, tool), {})[name] = round(float(ms))
     out_dir = ROOT / "docs/conformance"
     out_dir.mkdir(parents=True, exist_ok=True)
     table = ["| Language | Tool | Version | Passed | Failed | Not supported | Conformance | Time on common tests |",
@@ -170,7 +170,7 @@ def main():
             table.append(f"| {title} | {NAMES[tool]} | {version} | {p} | {f} | {s} | {100 * p / (p + f + s):.1f}% | {t} |")
     stamp = datetime.date.today().isoformat()
     block = "\n".join(
-        [f"Measured {stamp} by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/ci.sh` says which).", ""]
+        [f"Measured {stamp} by `.github/workflows/conformance.yml`, each tool at its latest version (`tools/fetch.sh` says which).", ""]
         + [line for cat, title in CATEGORIES for line in
            (f"![{title} conformance](docs/conformance/{cat}.svg)", f"![{title} speed](docs/conformance/{cat}-time.svg)", "")]
         + ["", "<details><summary>The numbers</summary>", "", *table, "", "</details>"])

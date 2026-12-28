@@ -47,9 +47,17 @@
             llvmPackages_18.libllvm
             stdenv.cc.cc.lib
           ];
+          # From 24.0.3mob on the release registers two experimental targets that
+          # nixpkgs' LLVM is built without, and stops at its start. It compiles
+          # for neither, so functions that do nothing stand in for them.
           installPhase = ''
             install -Dm755 bin/openvaf-r $out/bin/openvaf-r
             ln -s openvaf-r $out/bin/openvaf
+            mkdir -p $out/lib
+            for t in M68k Xtensa; do for f in TargetInfo Target TargetMC AsmPrinter AsmParser; do
+              echo "void LLVMInitialize$t$f(void) {}"
+            done; done | $CC -shared -fPIC -x c - -o $out/lib/libllvm-experimental.so
+            patchelf --add-needed libllvm-experimental.so $out/bin/openvaf-r
           '';
           meta = {
             homepage = "https://github.com/OpenVAF/OpenVAF-Reloaded";
@@ -58,14 +66,14 @@
           };
         };
 
-      # VACASK: a Verilog-A circuit simulator, not in nixpkgs, built from source
-      # with its OSDI device models compiled by OpenVAF-Reloaded. The SPICE
-      # decks under tests/netlist/ are benchmarked against it.
+      # VACASK: a Verilog-A circuit simulator, not in nixpkgs, built from
+      # source with its OSDI device models compiled by OpenVAF-Reloaded, for the
+      # CPU it is built on. tools/fetch.sh swaps the source for the newest.
       vacask =
         {
           stdenv,
           lib,
-          fetchFromGitHub,
+          fetchgit,
           cmake,
           ninja,
           pkg-config,
@@ -76,16 +84,16 @@
           openblas,
           boost,
           tomlplusplus,
+          fftw,
           openvaf-r,
         }:
         stdenv.mkDerivation {
           pname = "vacask";
-          version = "unstable-2026";
-          src = fetchFromGitHub {
-            owner = "robtaylor";
-            repo = "VACASK";
-            rev = "bcd48e2dd25182f5aaa3392c4e27b4e198372744";
-            hash = "sha256-/x6yJ+fklipvYbtI5rHx4d5YIpC9IJ5uhHCtWC5eJJg=";
+          version = "b2c1551";
+          src = fetchgit {
+            url = "https://codeberg.org/arpadbuermen/VACASK";
+            rev = "b2c15511a1a7c6246cca6bcfd8d38bfb3c750d7a";
+            hash = "sha256-Y1ApTXMwgv4z664q7YaM1xIDIiRH5DiLwp6FKR6UPlI=";
           };
           nativeBuildInputs = [
             cmake
@@ -97,18 +105,18 @@
           ];
           buildInputs = [
             suitesparse
-            openblas
             boost
             tomlplusplus
+            fftw
+            # include/blaslapack.h declares BLAS with 32-bit ints.
+            (openblas.override { blas64 = false; })
           ];
-          # nixpkgs' boost (>= 1.87) has no libboost_system and no stage/ dir,
-          # and its suitesparse puts klu.h directly in include/.
+          # nixpkgs ships boost shared only, and suitesparse's klu.h directly
+          # in include/; the source has no .git for the version banner.
           postPatch = ''
-            sed -i 's/set(Boost_NO_SYSTEM_PATHS TRUE)//' CMakeLists.txt
-            sed -i 's/find_package(Boost 1.88 REQUIRED COMPONENTS filesystem process system)/find_package(Boost REQUIRED COMPONENTS filesystem process)/' CMakeLists.txt
-            sed -i 's|set(Boost_EXTRA_LINK_DIR "''${Boost_INCLUDE_DIRS}/stage/lib")|set(Boost_EXTRA_LINK_DIR "''${Boost_LIBRARY_DIRS}")|' CMakeLists.txt
-            sed -i 's/boost_system boost_filesystem boost_process/boost_filesystem boost_process/' CMakeLists.txt
-            sed -i 's|suitesparse/klu.h|klu.h|g' include/klumatrix.h
+            sed -i -e 's/set(Boost_USE_STATIC_LIBS ON)//' -e 's/set(Boost_NO_SYSTEM_PATHS TRUE)//' \
+              -e "s/set(PROGRAM_VERSION \"unknown\")/set(PROGRAM_VERSION \"$version\")/" CMakeLists.txt
+            sed -i 's|<suitesparse/klu.h>|<klu.h>|' include/*.h
           '';
           # Upstream's install() stages the OSDI models in lib/vacask/mod, the
           # only place `load "spice/resistor.osdi"` resolves from.
@@ -120,8 +128,8 @@
           ];
           meta = {
             description = "VACASK, the Verilog-A Circuit Analysis Kernel";
-            homepage = "https://github.com/robtaylor/VACASK";
-            license = lib.licenses.gpl2Plus;
+            homepage = "https://codeberg.org/arpadbuermen/VACASK";
+            license = lib.licenses.agpl3Plus;
             platforms = [ "x86_64-linux" ];
             mainProgram = "vacask";
           };

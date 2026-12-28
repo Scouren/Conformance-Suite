@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "analysis": "pz",
+ "purpose": "rc line, about 10 devices",
+ "oracle": {
+  "kind": "analytic",
+  "derivation": "n = 5 equal sections driven by a source, the far end open: p_k = -(4/RC) sin^2((2k - 1) pi / (2 (2n + 1))), k = 1..n, the eigenvalues of the second difference matrix with one end held and one free"
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Pole-Zero Analysis",
+    "match": "unordered",
+    "columns": {
+     "pole": {
+      "values": [-81014052.77100521,-690278532.1094296,-1715370323.4534297,-2830830026.003772,-3682507065.6623616],
+      "rtol": 0.001,
+      "atol": 0
+     }
+    },
+    "row_count": 5
+   }]
+ }
+}

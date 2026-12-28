@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "analysis": "sens",
+ "purpose": "divider, about 100 devices",
+ "oracle": {
+  "kind": "analytic",
+  "derivation": "v(tap) = S/(U + S), U the 31 resistors above the tap and S the 71 below: -S/(U + S)^2 by one above, U/(U + S)^2 by one below, S/(U + S) by the source"
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Sensitivity Analysis",
+    "match": "exact",
+    "columns": {
+     "v(r1)": {
+      "values": [-6.824298346789696e-06],
+      "rtol": 0.001,
+      "atol": 0
+     },
+     "v(r2)": {
+      "values": [2.9796232218377546e-06],
+      "rtol": 0.001,
+      "atol": 0
+     },
+     "v(vin)": {
+      "values": [0.696078431372549],
+      "rtol": 0.001,
+      "atol": 0
+     }
+    },
+    "row_count": 1
+   }]
+ }
+}
