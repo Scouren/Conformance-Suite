@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "analysis": "tran",
+ "purpose": "clock tree, about 100,000 devices",
+ "oracle": {
+  "kind": "ngspice-converged",
+  "tool": "ngspice 47 at reltol=1e-5 abstol=1e-9 vntol=1e-7, a step of at most 1 ps",
+  "command": "python3 sized.py answers tran_clock_tree_100000",
+  "confirmed": {
+   "tool": "Xyce 7.10 at the same, its netlist by SPRack",
+   "max_tolerance_ratio": 1.7e-06
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Transient Analysis",
+    "match": "samples",
+    "columns": {
+     "v(out1)": {
+      "values": [1.0999999983807267,1.100000491260436,1.09998869419806,1.099876154656989,1.1136385946262441,0.000547190101762975,-6.887334057509138e-05,-0.009127143015398215],
+      "rtol": 0,
+      "atol": 0.022
+     },
+     "v(out3)": {
+      "values": [1.099999998380728,1.1000004912604355,1.0999886941980563,1.0998761546569877,1.1136385946262446,0.0005471901017618787,-6.887334057488321e-05,-0.009127143015399436],
+      "rtol": 0,
+      "atol": 0.022
+     }
+    },
+    "axis": {
+     "name": "time",
+     "values": [1e-10,3e-10,6e-10,8e-10,1.1e-09,1.6e-09,1.9e-09,2.1e-09],
+     "rtol": 1e-06,
+     "atol": 1e-15
+    }
+   }]
+ }
+}

@@ -64,7 +64,7 @@ jobs:
 
   scaling:
     needs: run
-    if: always()
+    if: ${{ !cancelled() }} # with always() a cancelled run goes on for hours, and the next one waits for it
     runs-on: ubuntu-latest
     timeout-minutes: 340 # half of it is what it should take; the rest is for building again what was not handed over
     steps:
@@ -95,7 +95,7 @@ jobs:
 
   report:
     needs: [run, scaling]
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

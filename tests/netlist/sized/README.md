@@ -26,7 +26,7 @@ holds the round number. The leaves of a tree are equal, as the cells of a librar
 **Where a family ends below 100,000.** `.pz` at 1,000: the deck asks for every pole, and at 10,000 no program tried gives them all (ESPice the
 20 slowest, ngspice none in 200 s). A few of the poles asked for count as a wrong answer. `.sens` at 10,000: no program tried ends at 100,000 within a minute.
 
-`.tran`, `.hb` and `.four` at 10,000: their answers at 100,000 are still being worked out, and the three decks follow with them.
+`.four` at 10,000: its answer at 100,000 is still being worked out, and the deck follows with it.
 
 **The stored answers.** `sized.py answers` writes them, and each `.expected.json` says from what:
 
