@@ -97,7 +97,7 @@ FAMILIES = {  # deck: (the family, its cards, the sizes)
     "sp_amplifier": (lambda n: amplifier(n, PORTS), ".sp dec 5 1meg 100g", TEN),
     "tf_amplifier": (amplifier, ".tf v(out) vin", TEN),
     "hb_amplifier": (amplifier, ".hb tones=100meg nharms=7", TEN),
-    "four_amplifier": (amplifier, ".tran 50p 50n 0 50p\n.four 100meg v(out)", TEN[:4]),
+    "four_amplifier": (amplifier, ".tran 50p 50n 0 50p\n.four 100meg v(out)", TEN),
     "pz_rc_line": (rc_line, ".pz in 0 out 0 vol pol", TEN[:3]),
     "sens_divider": (divider, ".sens v(tap)", TEN[:4]),
 }
