@@ -37,7 +37,7 @@ openvaf() { # the flake's openvaf-r, with its source swapped for the newest rele
   openvaf="((builtins.getFlake \"path:$PWD\").packages.x86_64-linux.openvaf-r.overrideAttrs (_: { version = \"$tag\"; src = builtins.fetchurl \"https://github.com/OpenVAF/OpenVAF-Reloaded/releases/download/$tag/openvaf-r-$tag-linux-x86_64.tar.gz\"; }))"
 }
 
-sprack() { # writes the netlists of Xyce and VACASK: a wheel, unpacked
+sprack() { # writes the netlists of Xyce and VACASK, and ngspice's of a deck in another dialect: a wheel, unpacked
   local tag
   tag=$(newest Scouren/SPRack)
   [ -d "result-sprack/$tag" ] || { curl -sSfL -o result-sprack.whl "https://github.com/Scouren/SPRack/releases/download/$tag/sprack-${tag#v}-cp310-abi3-manylinux_2_28_x86_64.whl" &&
@@ -57,7 +57,7 @@ vera)
 espice)
   nix build github:OpenFAT/EGSpice -o result-espice
   export ESPICE=$PWD/result-espice/bin/espice
-  version="espice $("$ESPICE" --version 2>&1 | sed -n 1p)" || version="espice, which tells no version"
+  version=$("$ESPICE" --version 2>&1 | sed -n 1p) || version="espice, which tells no version"
   ;;
 openvaf)
   openvaf
@@ -84,6 +84,7 @@ ngspice)
   nix build --impure -o result-ngspice --expr "(builtins.getFlake \"$unstable\").legacyPackages.x86_64-linux.ngspice.overrideAttrs (_: { version = \"${release#ngspice-}\"; src = builtins.fetchurl \"https://downloads.sourceforge.net/project/ngspice$file\"; patches = [ ]; })"
   in_shell=(nix shell "$unstable#python3" "$PWD/result-ngspice")
   version=$release
+  sprack # for the decks in HSPICE's words
   ;;
 circuit-spice)
   # Its own workflow's build: a Zig from pip, the CPU pinned to x86-64-v3, the

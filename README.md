@@ -154,6 +154,12 @@ run.verilog     = vvp -n "$CONFORM_WORK/sim.vvp"
   no command is skipped.
 - **Exit 77** from a stage means the tool cannot express this test (an adapter
   without transient support, say): SKIP, not FAIL.
+- **`unsupported.language`** is no command but an extended regular expression. A
+  run that ends with an error and says a line on stderr that matches is SKIP too,
+  with that line as its reason. One rule for all: the tool must name what the test
+  holds (a card, an element, a model, a parameter, a function, an option) and say
+  that it has no such thing. One that only says where it stopped, that a value is
+  wrong, or that it did not converge, has failed.
 - Each test runs in its own scratch directory, `CONFORM_WORK`. Files the test
   names that sit beside it are linked in, so a test that reads `x.hex` finds
   it and a test that writes `x.log` writes into scratch, not the tree.

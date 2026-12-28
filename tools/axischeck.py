@@ -363,6 +363,8 @@ def answer(program, command, plain, text, folder, env):
 
 def main():
     program, command, plain = sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None
+    if program in ("ngspice", "xyce", "vacask"):
+        import sprack  # noqa: F401  here and not where it is first needed: without it the smallest test fails, and not some decks in silence
     src, work = os.environ["CONFORM_SRC"], os.environ["CONFORM_WORK"]
     expected = os.path.splitext(src)[0] + ".expected.json"
     deck = open(src, encoding="utf-8", errors="replace").read()
@@ -388,7 +390,7 @@ def main():
         sys.exit(1)
     if rc:
         told = [l.strip() for l in said.splitlines() if re.search(r"rror\b(?! Test)|abort|NOT COMPLETE|refused|not supported|not found|not defined|ingular|failed", l)]
-        print(" | ".join(told[:2] or said.splitlines()[-1:])[:300], file=sys.stderr)
+        print(" | ".join(told[:2] or said.splitlines()[-1:])[:300] + "\n" + said, file=sys.stderr)  # the first line is conform's reason, the rest its pattern's
         sys.exit(rc if rc != 77 else 1)
     checks = judge(oracle, plots, said, deck)
     if not checks:

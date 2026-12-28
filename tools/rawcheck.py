@@ -537,6 +537,8 @@ def main():
     if oracle is None:
         sys.stdout.write(p.stdout)
         sys.exit(p.returncode)
+    if p.returncode and oracle["expect"]["status"] != "error":
+        sys.exit(p.returncode if 1 <= p.returncode <= 125 and p.returncode != 77 else 1)  # no answer to judge: its status and its words are the verdict
     raw, stdout, again = read(env["RAW"]), p.stdout, b""
     kinds = {c["kind"] for c in oracle["expect"].get("checks", [])}
     if "repeatability" in kinds:

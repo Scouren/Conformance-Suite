@@ -18,6 +18,7 @@
 #include <ftw.h>
 #include <limits.h>
 #include <math.h>
+#include <regex.h>
 #include <signal.h>
 #include <stdarg.h>
 #include <stdio.h>
@@ -622,6 +623,22 @@ static int count(const char *hay, const char *needle) {
     return n;
 }
 
+/* The first line of `text` that the extended regular expression matches, into
+ * `line`; 0 when none does. */
+static int matching(const char *pattern, const char *text, char line[MSG]) {
+    regex_t re;
+    if (regcomp(&re, pattern, REG_EXTENDED | REG_NEWLINE)) die("no regular expression: %s", pattern);
+    regmatch_t m;
+    int found = !regexec(&re, text, 1, &m, 0);
+    regfree(&re);
+    if (!found) return 0;
+    const char *start = text + m.rm_so;
+    while (start > text && start[-1] != '\n') start--;
+    while (*start == ' ' || *start == '\t') start++;
+    snprintf(line, MSG, "%.*s", (int)strcspn(start, "\n"), start);
+    return 1;
+}
+
 typedef struct {
     char **at;
     size_t n, cap;
@@ -1010,6 +1027,8 @@ static int run_test(const Test *t, size_t index, char *why, double *ms, long *ki
             snprintf(why + strlen(why), MSG - strlen(why), ": %.*s", (int)(n > 200 ? 200 : n), e);
         }
         verdict = FAIL;
+        const char *unknown = command("unsupported", lang);
+        if (diagnosed(&r) && unknown && matching(unknown, r.err, d)) snprintf(why, MSG, "not supported: %.400s", d), verdict = SKIP;
     } else if (!judge_output(dir, work, &sp, &r, why)) verdict = FAIL;
 out:
     *ms = c.ms + r.ms, *kib = c.kib > r.kib ? c.kib : r.kib;

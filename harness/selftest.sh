@@ -14,6 +14,7 @@ run.verilog-a = cat "$CONFORM_DIR/$CONFORM_STEM.out" 2>/dev/null; s=$(cat "$CONF
 run.verilog = [ -z "$CONFORM_COMPILE_ONLY" ] || exit 0; cp "$CONFORM_DIR/$CONFORM_STEM.file" out.txt 2>/dev/null; cat "$CONFORM_DIR/$CONFORM_STEM.out" 2>/dev/null; cat "$CONFORM_DIR/$CONFORM_STEM.err" >&2 2>/dev/null; ${CONFORM_STD:+echo std=$CONFORM_STD}; ${CONFORM_PROTECT_KEYS:+echo keys=${CONFORM_PROTECT_KEYS##*/}}; ${CONFORM_NEGATIVE_TIMING:+echo negative-timing=$CONFORM_NEGATIVE_TIMING}; exit $(cat "$CONFORM_DIR/$CONFORM_STEM.exit" 2>/dev/null || echo 0)
 run.vpi = echo "$CONFORM_LANG $(basename "$CONFORM_SRC")"
 EOF
+printf "unsupported.verilog = no such (card|element) '\n" >> "$T/tool.conf"
 printf 'compile.verilog-a = exit 0\n' > "$T/compile-only.conf"
 # mem R T MS: reserve R MiB, touch T of them, hold them MS ms, print "held".
 ${CC:-cc} -o "$T/mem" -x c - <<'EOF'
@@ -79,6 +80,14 @@ printf 'hi\n' > "$T/s/verilog/golden.out"
 printf 'module h; endmodule\n' > "$T/s/verilog/golden_diff.v"
 printf 'hi\n' > "$T/s/verilog/golden_diff.expected.txt"
 printf 'ho\n' > "$T/s/verilog/golden_diff.out"
+# `unsupported.LANG`: a run that ends with an error whose words match is a tool
+# without what the test needs; other words, a wrong answer and a crash fail.
+for c in names_a_card:1 other_words:1 wrong_answer:0 crash_with_words:139; do
+    n=${c%:*}
+    printf 'module %s; endmodule\n' $n > "$T/s/verilog/$n.v"; printf 'hi\n' > "$T/s/verilog/$n.expected.txt"; echo ${c#*:} > "$T/s/verilog/$n.exit"
+    printf "line 3\nt.v:3: there is no such card '.x'\n" > "$T/s/verilog/$n.err"
+done
+printf "line 3\nno such card in the pack\n" > "$T/s/verilog/other_words.err"
 printf 'module support; endmodule\n' > "$T/s/verilog/support_only.v"
 # A design its same-stem VPI application names runs as that application.
 printf 'module app; endmodule\n' > "$T/s/verilog/app.v"
@@ -209,6 +218,10 @@ FAIL	up/t/i.v
 PASS	up/t/j.v
 FAIL	up/t/k.v
 PASS	verilog/named_gold.v
+SKIP	verilog/names_a_card.v
+FAIL	verilog/other_words.v
+FAIL	verilog/wrong_answer.v
+FAIL	verilog/crash_with_words.v
 PASS	verilog/keys.v
 PASS	verilog/negative_timing.v
 FAIL	verilog/negative_timing_argument.v
@@ -229,6 +242,7 @@ usage() {
         $2 == n { ok = $5 >= a && $5 <= b && $6 >= c * 1024 && $6 <= d * 1024; print n ": " $5 " ms, " $6 " KiB" > "/dev/stderr" }
         END { exit !ok }' "$T/got.tsv" 2> "$T/usage" || { echo "want $2 to $3 ms and $4 to $5 MiB:"; cat "$T/usage"; exit 1; }
 }
+grep -q "names_a_card.v	[0-9]*	not supported: t.v:3: there is no such card '.x'	" "$T/got.tsv" || { echo "the words that say so are not told"; exit 1; }
 usage big_reservation 300 1500 16 32
 usage adapter 100 390 16 32
 usage pair 400 1500 64 80
