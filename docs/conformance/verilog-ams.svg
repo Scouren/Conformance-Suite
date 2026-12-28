@@ -10,8 +10,7 @@
 <rect class="p" x="150.0" y="64" width="428.0" height="18" rx="4"><title>753 passed (100.0%)</title></rect>
 <text x="592" y="77"><tspan font-weight="600">100.0%</tspan><tspan class="m"> 753 / 753</tspan></text>
 <text x="16" y="111">OpenVAF-Reloaded</text>
-<rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>669 not supported</title></rect>
-<rect class="p" x="150.0" y="98" width="9.4" height="18" rx="4"><title>20 passed (2.7%)</title></rect>
-<rect class="f" x="161.4" y="98" width="34.5" height="18" rx="4"><title>64 failed (8.5%)</title></rect>
-<text x="592" y="111"><tspan font-weight="600">2.7%</tspan><tspan class="m"> 20 / 753</tspan></text>
+<rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>662 not supported</title></rect>
+<rect class="f" x="150.0" y="98" width="50.0" height="18" rx="4"><title>91 failed (12.1%)</title></rect>
+<text x="592" y="111"><tspan font-weight="600">0.0%</tspan><tspan class="m"> 0 / 753</tspan></text>
 </svg>
