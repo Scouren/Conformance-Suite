@@ -13,7 +13,7 @@ tests and are judged by the same rules.
 ## Quick start
 
 ```sh
-git clone --recurse-submodules --shallow-submodules https://github.com/OpenFAT/VAMS-Conformance-Suite
+git clone --recurse-submodules --shallow-submodules https://github.com/Scouren/Conformance-Suite
 cd VAMS-Conformance-Suite
 nix develop                       # conform, openvaf-r, ngspice, iverilog, verilator
 conform -t tools/iverilog.conf -j 16 tests/verilog external/ivtest.manifest

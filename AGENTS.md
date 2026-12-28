@@ -10,7 +10,7 @@ config file of shell commands. `README.md` is the contract: the `//!` and
 
 Load each with the Skill tool (other agents: read
 `~/.claude/skills/<name>/SKILL.md` and the companion files it names). Source:
-https://github.com/OpenFAT/NixOSConfig/tree/main/skills
+https://github.com/OmarSiwy/NixOSConfig/tree/main/skills
 
 | Skill | Use it for here |
 |---|---|

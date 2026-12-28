@@ -48,14 +48,14 @@ sprack() { # writes the netlists of Xyce and VACASK, and ngspice's of a deck in 
 
 case $tool in
 vera)
-  nix build github:OpenFAT/VerA -o result-vera
+  nix build github:Scouren/VerA -o result-vera
   export VERA=$PWD/result-vera/bin/vera
   # vera drives Zig at run time: run inside VerA's own dev shell.
-  in_shell=(nix develop github:OpenFAT/VerA)
+  in_shell=(nix develop github:Scouren/VerA)
   version=$("$VERA" --version) || version="vera, which tells no version"
   ;;
 espice)
-  nix build github:OpenFAT/EGSpice -o result-espice
+  nix build github:Scouren/ESpice -o result-espice
   export ESPICE=$PWD/result-espice/bin/espice
   version=$("$ESPICE" --version 2>&1 | sed -n 1p) || version="espice, which tells no version"
   ;;
