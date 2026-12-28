@@ -20,6 +20,12 @@ subcircuits keep each file small. `tools/scaling.py` draws what they cost.
 | `rc_line` | `.pz` | a wire as a ladder of equal sections, whose poles have a formula |
 | `divider` | `.sens` | a chain of equal resistors with a tap |
 
+**Unlike twins.** Each family with transistors has a second line, `<name>_unlike_<size>`: the same circuit written out flat, the width of every transistor
+and the value of every capacitor off by up to 2%, from one stream of random numbers with one seed. The cells of the first line are equal, and a program that
+computes equal ones together gains there what it will not gain on an extracted netlist. The rule was added on 28 December 2026, after the first measured run and
+because of it: circuit-spice, by the authors of this suite, ran the equal circuits of 10,000 devices many times faster than their unlike twins, where the other
+programs took about as long for both. The twins stand at 1,000 and 10,000 devices.
+
 The device counts are those the families' own steps give: 12, 108, 1,068, 10,668 and 106,668 for the amplifier. The name of a deck
 holds the round number. The leaves of a tree are equal, as the cells of a library are; no wire, node or branch is.
 

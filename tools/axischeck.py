@@ -311,7 +311,7 @@ def fewer(text, oracle):
     names = [m for p in oracle["expect"].get("plots") or [] for c in p["columns"] if (m := re.fullmatch(r"([vi])\((.+)\)", spelt(c)))]
     where = {"i": r"(?im)^(%s) \(", "v": r"(?im)^\S+ \((?:[^()\n]* )?(%s)(?: [^()\n]*)?\)"}  # as it is written there: a source Vdd may stand on a node vdd
     said = [f"{m[1]}({s[1]})" for m in names if (s := re.search(where[m[1]] % re.escape(m[2]), text))]
-    return re.sub(r"(?m)^control$", "control\nsave " + " ".join(dict.fromkeys(said)), text, count=1)
+    return re.sub(r"(?m)^control$", "control\nsave " + " ".join(dict.fromkeys(said)), text, count=1) if said else text  # a spectrum is no node
 
 
 def skip(why):
@@ -426,6 +426,10 @@ def selftest():
     deck = "t\n.tf v(o) va\n.tf v(o) vb\n"
     assert [ok for _, ok, _ in judge({"expect": {"plots": want}}, folded(two[::-1]), "", deck)] == [True, True]
     assert [ok for _, ok, _ in judge({"expect": {"plots": want[::-1]}}, folded(two), "", deck)] == [False, False]
+    # What VACASK saves of a large deck: the stored nodes as they are written there; no empty line where a spectrum is stored.
+    sim = "r1 (In out) resistor r=1\ncontrol\nanalysis op1 op\n"
+    one = lambda column: fewer(sim, {"expect": {"plots": [{"columns": {column: {}}}]}})
+    assert "control\nsave v(In)\nanalysis" in one("v(in)") and one("onoise_spectrum") == sim
     # Poles in any order.
     pz = ("Pole-Zero Analysis", ["pole(1)", "pole(2)"], 1, True, [c(-1, -5)])
     for poles, ok in (([-5, -1], True), ([-5, -2], False)):

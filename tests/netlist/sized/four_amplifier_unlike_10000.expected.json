@@ -1,0 +1,35 @@
+{
+ "schema_version": 1,
+ "analysis": "four",
+ "purpose": "amplifier unlike, about 10,000 devices",
+ "oracle": {
+  "kind": "ngspice-converged",
+  "tool": "ngspice 47 at reltol=1e-5 abstol=1e-9 vntol=1e-7, a step of at most 10 ps",
+  "command": "python3 sized.py answers four_amplifier_unlike_10000",
+  "confirmed": {
+   "tool": "Xyce 7.10 at the same, its netlist by SPRack",
+   "max_tolerance_ratio": 0.0039
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Fourier Analysis",
+    "match": "selected_rows",
+    "columns": {
+     "magnitude": {
+      "values": [1.03519,0.0915306,0.0343999,0.00579329],
+      "rtol": 0.001,
+      "atol": 0.0001
+     }
+    },
+    "axis": {
+     "name": "harmonic",
+     "values": [0.0,1.0,2.0,3.0],
+     "rtol": 1e-06,
+     "atol": 1e-15
+    },
+    "row_indices": [0,1,2,3]
+   }]
+ }
+}

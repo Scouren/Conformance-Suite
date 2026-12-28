@@ -364,7 +364,9 @@ units, the others for any x86-64. All run at the deck's own tolerances (`reltol=
 two right answers may still differ by the deck's tolerance, and a program may be
 faster for being nearer to it. Times on a shared runner move by some 20%. The
 small decks that cost ESPice ten seconds and more hold Verilog-A, which it
-compiles at each run; the others do not take them.
+compiles at each run; the others do not take them. A program that names a word
+of a deck as unknown to it does not support that deck, and one that takes a deck
+and does not end it is without an answer: one rule for all five, in their configs.
 To measure again, with Nix and nothing else running:
 
 ```sh

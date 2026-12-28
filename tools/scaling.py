@@ -146,13 +146,14 @@ def chart(title, unit, programs, points, column, span):
             x, y, sized = X(devices), Y(cost[column - 3]), deck.startswith(SIZED)
             tip = f"<title>{html.escape(name)}, {html.escape(deck[8:-3])}: {devices:,} devices, {cost[0]:.3g} s, {cost[1]:.0f} MiB{'' if state == 'right' else ', wrong answer'}</title>"
             kind = f"f{i} r" if state == "right" else f"s{i}"
-            shape = f'd="{mark(i, x, y, 5.5)}" stroke-width="2"' if sized else f'd="{mark(i, x + aside, y, 1.8)}" stroke-width="1"'
+            shape = f'd="{mark(i, x, y, 4 if "_unlike_" in deck else 5.5)}" stroke-width="2"' if sized else f'd="{mark(i, x + aside, y, 1.8)}" stroke-width="1"'
             (front if sized else out).append(f'<path class="{kind if sized else kind.replace(" r", "") + " d"}" {shape}>{tip}</path>')
             if sized and state == "right":
                 families[re.sub(r"_\d+\.sp$", "", deck)].append((x, y))
-        for line in families.values():
+        for family, line in families.items():
             if len(line) > 1:
-                middle.append(f'<path class="s{i}" stroke-width="2.5" stroke-linejoin="round" d="M{"L".join(f"{x:.1f} {y:.1f}" for x, y in sorted(line))}"/>')
+                dash = ' stroke-dasharray="5 4"' if family.endswith("_unlike") else ""  # the circuit without equal cells
+                middle.append(f'<path class="s{i}" stroke-width="2.5" stroke-linejoin="round"{dash} d="M{"L".join(f"{x:.1f} {y:.1f}" for x, y in sorted(line))}"/>')
     return "\n".join(out + middle + front) + "\n</svg>\n"
 
 
@@ -161,6 +162,8 @@ def told(seconds):
 
 
 def main():
+    if len(sys.argv) < 2 or sys.argv[1].startswith("-"):
+        sys.exit(__doc__)
     results, target = Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 2 else None
     today, found = datetime.date.today().isoformat(), measured(results)
     missing = {NAMES.get(p.stem, p.stem): " ".join(p.read_text().split())[:200] or "no reason told" for p in results.glob("*.missing")}
@@ -214,7 +217,8 @@ def main():
         "Seconds are the whole process, the reading of the deck too. A start alone costs, by the median `.op` of under 10 devices, "
         + ", ".join(f"{name} {1000 * statistics.median(v):.0f} ms" for name, v in start.items() if v) + ": to the left of 100 devices that is what one sees. "
         "Memory is the peak resident set. A full mark is a right answer, a hollow one a wrong answer, which is no speed; a deck without an answer has no mark and is counted under each picture. "
-        "The large marks on a line are one circuit in several sizes (`tests/netlist/sized/`), the faint ones the rest of the suite.", "",
+        "The large marks on a line are one circuit in several sizes (`tests/netlist/sized/`), the faint ones the rest of the suite. "
+        "The dashed line is the same circuit with no two transistors alike: equal cells flatter whoever computes them together, and a real netlist has few.", "",
         *sections, *([f"No chart, for fewer than two of these programs have a right answer there: {', '.join(left_out)}."] if left_out else [])])
     if target:
         (folder / "scaling.md").write_text(block + "\n")

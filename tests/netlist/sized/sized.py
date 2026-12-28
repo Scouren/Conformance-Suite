@@ -8,7 +8,7 @@
 where FAMILIES names one, else that of the first program of ORACLES, run far past the deck's own tolerances, and it is written only
 where the second, run as tightly, agrees to a tenth of the tolerance. No deck's own tolerance follows from what a program made of it:
 0.1% for what has no steps in time, 2% of the swing for a wave, at instants when it stands still."""
-import json, math, os, re, sys, tempfile
+import json, math, os, random, re, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "../../../tools"))
@@ -86,6 +86,37 @@ def divider(size):
     return text + "vin in 0 1\nr1 in n0 1k\n" + "".join(f"x{j} {node(j - 1)} {node(j)} s{k}\n" for j in range(1, 11)) + "r2 n10 0 1k\n", ["v(tap)"], None
 
 
+def unlike(text):
+    """The same circuit written out flat, every transistor's width and every capacitor off by up to 2%: no two devices are alike, so nobody is helped by equal ones.
+    One stream of random numbers from one seed, depth first, so that the deck is the same every time."""
+    draw, bodies, top, at = random.Random(1), {}, [], None
+    off = lambda value: re.sub(r"^([\d.]+)(\w*)$", lambda m: f"{float(m[1]) * (1 + 0.02 * draw.uniform(-1, 1)):.6g}{m[2]}", value)
+    for line in text.replace("\n+ ", " ").splitlines():
+        words = line.split()
+        if words[0] == ".subckt":
+            at = bodies[words[1]] = (words[2:], [])
+        elif words[0] == ".ends":
+            at = None
+        else:
+            (at[1] if at else top).append(words if at or words[0][0] == "x" else line)
+    out = []
+
+    def write(body, path, nodes):
+        node = lambda n: n if n == "0" else nodes.get(n) or n + path
+        for words in body:
+            if isinstance(words, str):
+                out.append(words)
+            elif words[0][0] == "x":
+                ports, inner = bodies[words[-1]]
+                write(inner, f"{path}_{words[0][1:]}", dict(zip(ports, map(node, words[1:-1]))))
+            else:
+                pins = 4 if words[0][0] == "m" else 2
+                values = [off(w) if words[0][0] == "c" else "w=" + off(w[2:]) if w.startswith("w=") else w for w in words[1 + pins:]]
+                out.append(" ".join([words[0] + path, *map(node, words[1:1 + pins]), *values]))
+    write(top, "", {})
+    return "\n".join(out) + "\n"
+
+
 TEN = (10, 100, 1000, 10_000, 100_000)
 PORTS = "vp1 in 0 0.5 ac 1 portnum 1 z0 50\ncout out p2 1\nvp2 p2 0 0 ac 0 portnum 2 z0 50\n"
 FAMILIES = {  # deck: (the family, its cards, the sizes)
@@ -101,10 +132,13 @@ FAMILIES = {  # deck: (the family, its cards, the sizes)
     "pz_rc_line": (rc_line, ".pz in 0 out 0 vol pol", TEN[:3]),
     "sens_divider": (divider, ".sens v(tap)", TEN[:4]),
 }
+FAMILIES.update({name + "_unlike": (family, cards, (1000, 10_000)) for name, (family, cards, _) in FAMILIES.items() if family not in (rc_line, divider)})
 
 
 def deck(name, size):
-    """(the text, the names it saves, the HSPICE words it needs)."""
+    if name.endswith("_unlike"):
+        same = deck(name.removesuffix("_unlike"), size).replace(f"{name.removesuffix('_unlike')}_{size}.", f"{name}_{size}.")
+        return unlike(same.replace(f", about {size:,} devices", f", about {size:,} devices, no two transistors alike", 1))
     family, cards, _ = FAMILIES[name]
     body, saved, level = family(size)
     hspice = name.startswith("hb")
@@ -174,7 +208,7 @@ def answers(name, size):
     else:
         first, second = ORACLES.get(kind, ("ngspice", "xyce"))
         a = solved(first, name, size)
-        b = solved(second, name, size) if kind != "hb" else {"v(out)": solved(second, "four_amplifier", size)["v(magnitude)"]}
+        b = solved(second, name, size) if kind != "hb" else {"v(out)": solved(second, name.replace("hb", "four"), size)["v(magnitude)"]}
         saved = FAMILIES[name][0](size)[1]
         wanted = {"noise": ["onoise_spectrum", "inoise_spectrum"], "sp": [f"v(s_{i}_{j})" for i in (1, 2) for j in (1, 2)], "tf": ["v(transfer_function)"], "four": ["magnitude"]}.get(kind, saved)
         a = {c: a.get(axischeck.spelt(c)) or a["tf(vin)"] for c in wanted}

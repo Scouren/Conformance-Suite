@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "analysis": "hb",
+ "tokenizer": "hspice",
+ "purpose": "amplifier unlike, about 10,000 devices",
+ "oracle": {
+  "kind": "vacask-converged",
+  "tool": "VACASK b2c1551 at reltol=1e-6 abstol=1e-15 vntol=1e-9, 15 harmonics",
+  "command": "python3 sized.py answers hb_amplifier_unlike_10000",
+  "confirmed": {
+   "tool": "ngspice 47 in time, .tran and .four of four_amplifier",
+   "max_tolerance_ratio": 0.0039
+  }
+ },
+ "expect": {
+  "status": "success",
+  "plots": [{
+    "name": "Harmonic Balance",
+    "match": "selected_rows",
+    "columns": {
+     "v(out)": {
+      "values": [1.035186860773185,0.09153095216033295,0.034400424872827406,0.005793495224372583],
+      "rtol": 0.001,
+      "atol": 0.0001,
+      "magnitude": true
+     }
+    },
+    "axis": {
+     "name": "frequency",
+     "values": [0.0,100000000.0,200000000.0,300000000.0],
+     "rtol": 1e-06,
+     "atol": 1e-15
+    },
+    "row_indices": [0,1,2,3]
+   }]
+ }
+}
