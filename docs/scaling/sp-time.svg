@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="330" viewBox="0 0 390 330" role="img" aria-labelledby="t"><title id="t">.sp, seconds against devices</title>
+<style>text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#0b0b0b}.m{fill:#52514e}.h{font-size:15px;font-weight:600}.bg{fill:#fcfcfb}.g{stroke:#e4e3df}.f0{fill:#257de0}.s0{stroke:#257de0}.f1{fill:#00b894}.s1{stroke:#00b894}.f2{fill:#f2a600}.s2{stroke:#f2a600}.f3{fill:#ec4647}.s3{stroke:#ec4647}.f4{fill:#191919}.s4{stroke:#191919}.s0,.s1,.s2,.s3,.s4{fill:none}.r{stroke:#fcfcfb;stroke-width:1.5}.d{opacity:.28}@media (prefers-color-scheme:dark){text{fill:#fff}.m{fill:#c3c2b7}.bg{fill:#1a1a19}.g{stroke:#33332f}.r{stroke:#1a1a19}.f0{fill:#338ced}.s0{stroke:#338ced}.f1{fill:#00a888}.s1{stroke:#00a888}.f2{fill:#d28e05}.s2{stroke:#d28e05}.f3{fill:#d9434f}.s3{stroke:#d9434f}.f4{fill:#efefef}.s4{stroke:#efefef}.s0,.s1,.s2,.s3,.s4{fill:none}}</style>
+<rect class="bg" width="390" height="330" rx="8"/><text class="h" x="14" y="24">.sp: seconds</text>
+<path class="f0" d="M14.5 42.0a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0z"/><text class="m" x="29" y="47">ESPice</text>
+<path class="f1" d="M82.8 38.0h8.1v8.1h-8.1z"/><text class="m" x="96.89999999999999" y="47">ngspice</text>
+<path class="f2" d="M156.5 37.0l5.0 9.0h-9.9z"/><text class="m" x="166.5" y="47">Xyce</text>
+<path class="f3" d="M207.4 36.4l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/><text class="m" x="217.4" y="47">VACASK</text>
+<path class="f4" d="M278.7 37.0h3.4v3.2h3.2v3.4h-3.2v3.2h-3.4v-3.2h-3.2v-3.4h3.2z"/><text class="m" x="290.4" y="47">circuit-spice</text>
+<path class="g" d="M46 234.6H378"/><text class="m" x="40" y="238.6" text-anchor="end">0.01</text>
+<path class="g" d="M46 163.3H378"/><text class="m" x="40" y="167.3" text-anchor="end">0.1</text>
+<path class="g" d="M46 92.1H378"/><text class="m" x="40" y="96.1" text-anchor="end">1</text>
+<path class="g" d="M52.1 62V290"/><text class="m" x="52.1" y="307" text-anchor="middle">1</text>
+<path class="g" d="M115.5 62V290"/><text class="m" x="115.5" y="307" text-anchor="middle">10</text>
+<path class="g" d="M178.9 62V290"/><text class="m" x="178.9" y="307" text-anchor="middle">100</text>
+<path class="g" d="M242.3 62V290"/><text class="m" x="242.3" y="307" text-anchor="middle">1k</text>
+<path class="g" d="M305.6 62V290"/><text class="m" x="305.6" y="307" text-anchor="middle">10k</text>
+<path class="g" d="M369.0 62V290"/><text class="m" x="369.0" y="307" text-anchor="middle">100k</text>
+<text class="m" x="212.0" y="323" text-anchor="middle">devices</text>
+<path class="f0 d" d="M77.8 250.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_line: 3 devices, 0.006 s, 15 MiB</title></path>
+<path class="f0 d" d="M77.8 252.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_line_ngspice: 3 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M108.0 252.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_mixed_mode: 9 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M91.8 253.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_pad: 5 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M91.8 252.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_pad_ngspice: 5 devices, 0.0056 s, 14 MiB</title></path>
+<path class="f0 d" d="M96.9 251.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_rc_noise: 6 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M96.9 252.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/lin_rc_noise_ngspice: 6 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M91.8 253.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/bench_sp_lc_lowpass: 5 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M85.7 252.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/bench_sp_rc_twoport: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.6 254.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/capacitor: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/inductor: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/linear_grid_1: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/linear_grid_17: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 254.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/linear_grid_3: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 254.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/linear_grid_8: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M91.8 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/matched_pi_attenuator: 5 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 254.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/one_port_0p001: 2 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/one_port_100: 2 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/one_port_1e+09: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/one_port_25: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/one_port_50: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/one_port_75: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M77.8 253.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/parallel_rc: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M77.8 253.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/series_0p001_z_50_50: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M77.8 252.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/series_1000_z_50_50: 3 devices, 0.0056 s, 14 MiB</title></path>
+<path class="f0 d" d="M77.8 253.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/series_100_z_50_50: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M77.8 253.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/series_25_z_25_100: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M77.8 254.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/series_50_z_50_50: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M96.9 254.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sp/two_port_yz: 6 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f1 d" d="M93.4 241.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/bench_sp_lc_lowpass: 5 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.3 242.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/bench_sp_rc_twoport: 4 devices, 0.0074 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.4 243.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/matched_pi_attenuator: 5 devices, 0.0072 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.4 241.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/pi_donoise: 5 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 242.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/series_0p001_z_50_50: 3 devices, 0.0073 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 241.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/series_1000_z_50_50: 3 devices, 0.0075 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 242.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/series_100_z_50_50: 3 devices, 0.0073 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 241.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/series_25_z_25_100: 3 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 242.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/series_50_z_50_50: 3 devices, 0.0074 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.4 242.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/two_port_columns: 6 devices, 0.0073 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.4 244.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sp/two_port_yz: 6 devices, 0.007 s, 14 MiB</title></path>
+<path class="f2 d" d="M96.4 179.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/bench_sp_lc_lowpass: 5 devices, 0.0557 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.3 179.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/bench_sp_rc_twoport: 4 devices, 0.0558 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 179.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/capacitor: 2 devices, 0.055 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 179.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/inductor: 2 devices, 0.0556 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 179.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/linear_grid_1: 2 devices, 0.055 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 178.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/linear_grid_17: 2 devices, 0.0583 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 177.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/linear_grid_3: 2 devices, 0.059 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 180.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/linear_grid_8: 2 devices, 0.0547 s, 61 MiB</title></path>
+<path class="f2 d" d="M96.4 179.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/matched_pi_attenuator: 5 devices, 0.0553 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 179.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/one_port_0p001: 2 devices, 0.055 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 180.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/one_port_100: 2 devices, 0.0547 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 180.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/one_port_1e+09: 2 devices, 0.0535 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 179.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/one_port_25: 2 devices, 0.0549 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 180.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/one_port_50: 2 devices, 0.0541 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 179.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/one_port_75: 2 devices, 0.0554 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.4 180.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/parallel_rc: 3 devices, 0.0548 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.4 179.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/series_0p001_z_50_50: 3 devices, 0.0552 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.4 179.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/series_1000_z_50_50: 3 devices, 0.0551 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.4 179.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/series_100_z_50_50: 3 devices, 0.0563 s, 62 MiB</title></path>
+<path class="f2 d" d="M82.4 180.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/series_25_z_25_100: 3 devices, 0.0545 s, 62 MiB</title></path>
+<path class="f2 d" d="M82.4 179.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/series_50_z_50_50: 3 devices, 0.056 s, 61 MiB</title></path>
+<path class="s2 d" d="M101.5 178.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, sp/two_port_yz: 6 devices, 0.058 s, 61 MiB, wrong answer</title></path>
+<path class="f4 d" d="M98.6 272.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/bench_sp_lc_lowpass: 5 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.4 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/bench_sp_rc_twoport: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 275.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/capacitor: 2 devices, 0.0025 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/inductor: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 270.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/linear_grid_1: 2 devices, 0.0029 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/linear_grid_17: 2 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M73.3 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/linear_grid_3: 2 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/linear_grid_8: 2 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.6 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/matched_pi_attenuator: 5 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/one_port_0p001: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 272.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/one_port_100: 2 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/one_port_1e+09: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/one_port_25: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/one_port_50: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.3 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/one_port_75: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.5 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/parallel_rc: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.5 272.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/series_0p001_z_50_50: 3 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.5 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/series_1000_z_50_50: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.5 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/series_100_z_50_50: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.5 273.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/series_25_z_25_100: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.5 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/series_50_z_50_50: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M103.6 274.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sp/two_port_yz: 6 devices, 0.0026 s, 9 MiB</title></path>
+<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M124.8 249.4L181.5 245.6L244.1 227.9L307.4 169.4L370.8 108.3"/>
+<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M124.8 238.5L181.5 237.8L244.1 221.0L307.4 167.0L370.8 74.5"/>
+<path class="s2" stroke-width="2.5" stroke-linejoin="round" d="M124.8 175.9L181.5 177.2L244.1 163.9L307.4 103.7"/>
+<path class="s4" stroke-width="2.5" stroke-linejoin="round" d="M124.8 269.8L181.5 267.0L244.1 249.9L307.4 214.7L370.8 149.3"/>
+<path class="f0 r" d="M119.3 249.4a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sp_amplifier_10: 14 devices, 0.0062 s, 16 MiB</title></path>
+<path class="f0 r" d="M176.0 245.6a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sp_amplifier_100: 110 devices, 0.007 s, 17 MiB</title></path>
+<path class="f0 r" d="M238.6 227.9a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sp_amplifier_1000: 1,070 devices, 0.0124 s, 19 MiB</title></path>
+<path class="f0 r" d="M301.9 169.4a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sp_amplifier_10000: 10,670 devices, 0.0821 s, 45 MiB</title></path>
+<path class="f0 r" d="M365.3 108.3a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sp_amplifier_100000: 106,670 devices, 0.593 s, 288 MiB</title></path>
+<path class="f1 r" d="M119.8 233.6h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sp_amplifier_10: 14 devices, 0.0088 s, 14 MiB</title></path>
+<path class="f1 r" d="M176.6 232.9h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sp_amplifier_100: 110 devices, 0.009 s, 15 MiB</title></path>
+<path class="f1 r" d="M239.2 216.1h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sp_amplifier_1000: 1,070 devices, 0.0155 s, 16 MiB</title></path>
+<path class="f1 r" d="M302.5 162.0h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sp_amplifier_10000: 10,670 devices, 0.0889 s, 31 MiB</title></path>
+<path class="f1 r" d="M365.8 69.6h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sp_amplifier_100000: 106,670 devices, 1.76 s, 210 MiB</title></path>
+<path class="f2 r" d="M124.8 169.8l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/sp_amplifier_10: 14 devices, 0.0667 s, 62 MiB</title></path>
+<path class="f2 r" d="M181.5 171.1l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/sp_amplifier_100: 110 devices, 0.0639 s, 62 MiB</title></path>
+<path class="f2 r" d="M244.1 157.9l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/sp_amplifier_1000: 1,070 devices, 0.0981 s, 67 MiB</title></path>
+<path class="f2 r" d="M307.4 97.6l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/sp_amplifier_10000: 10,670 devices, 0.688 s, 250 MiB</title></path>
+<path class="f4 r" d="M122.7 263.8h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sp_amplifier_10: 14 devices, 0.0032 s, 10 MiB</title></path>
+<path class="f4 r" d="M179.4 261.0h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sp_amplifier_100: 110 devices, 0.0035 s, 10 MiB</title></path>
+<path class="f4 r" d="M242.0 243.8h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sp_amplifier_1000: 1,070 devices, 0.0061 s, 18 MiB</title></path>
+<path class="f4 r" d="M305.3 208.7h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sp_amplifier_10000: 10,670 devices, 0.019 s, 75 MiB</title></path>
+<path class="f4 r" d="M368.7 143.3h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sp_amplifier_100000: 106,670 devices, 0.157 s, 474 MiB</title></path>
+</svg>

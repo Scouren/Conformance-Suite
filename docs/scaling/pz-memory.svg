@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="330" viewBox="0 0 390 330" role="img" aria-labelledby="t"><title id="t">.pz, peak of memory, MiB against devices</title>
+<style>text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#0b0b0b}.m{fill:#52514e}.h{font-size:15px;font-weight:600}.bg{fill:#fcfcfb}.g{stroke:#e4e3df}.f0{fill:#257de0}.s0{stroke:#257de0}.f1{fill:#00b894}.s1{stroke:#00b894}.f2{fill:#f2a600}.s2{stroke:#f2a600}.f3{fill:#ec4647}.s3{stroke:#ec4647}.f4{fill:#191919}.s4{stroke:#191919}.s0,.s1,.s2,.s3,.s4{fill:none}.r{stroke:#fcfcfb;stroke-width:1.5}.d{opacity:.28}@media (prefers-color-scheme:dark){text{fill:#fff}.m{fill:#c3c2b7}.bg{fill:#1a1a19}.g{stroke:#33332f}.r{stroke:#1a1a19}.f0{fill:#338ced}.s0{stroke:#338ced}.f1{fill:#00a888}.s1{stroke:#00a888}.f2{fill:#d28e05}.s2{stroke:#d28e05}.f3{fill:#d9434f}.s3{stroke:#d9434f}.f4{fill:#efefef}.s4{stroke:#efefef}.s0,.s1,.s2,.s3,.s4{fill:none}}</style>
+<rect class="bg" width="390" height="330" rx="8"/><text class="h" x="14" y="24">.pz: peak of memory, MiB</text>
+<path class="f0" d="M14.5 42.0a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0z"/><text class="m" x="29" y="47">ESPice</text>
+<path class="f1" d="M82.8 38.0h8.1v8.1h-8.1z"/><text class="m" x="96.89999999999999" y="47">ngspice</text>
+<path class="f2" d="M156.5 37.0l5.0 9.0h-9.9z"/><text class="m" x="166.5" y="47">Xyce</text>
+<path class="f3" d="M207.4 36.4l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/><text class="m" x="217.4" y="47">VACASK</text>
+<path class="f4" d="M278.7 37.0h3.4v3.2h3.2v3.4h-3.2v3.2h-3.4v-3.2h-3.2v-3.4h3.2z"/><text class="m" x="290.4" y="47">circuit-spice</text>
+<path class="g" d="M46 254.7H378"/><text class="m" x="40" y="258.7" text-anchor="end">10</text>
+<path class="g" d="M46 116.8H378"/><text class="m" x="40" y="120.8" text-anchor="end">100</text>
+<path class="g" d="M56.0 62V290"/><text class="m" x="56.0" y="307" text-anchor="middle">1</text>
+<path class="g" d="M159.4 62V290"/><text class="m" x="159.4" y="307" text-anchor="middle">10</text>
+<path class="g" d="M262.8 62V290"/><text class="m" x="262.8" y="307" text-anchor="middle">100</text>
+<path class="g" d="M366.2 62V290"/><text class="m" x="366.2" y="307" text-anchor="middle">1k</text>
+<text class="m" x="212.0" y="323" text-anchor="middle">devices</text>
+<path class="f0 d" d="M131.9 232.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/pz_source: 6 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M123.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, multi_analysis/bench_pz_filt_bridge_t: 5 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M138.8 225.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, multi_analysis/device_vbic_ce_amp: 7 devices, 0.0068 s, 16 MiB</title></path>
+<path class="f0 d" d="M150.1 230.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/bench_pz_filt_multistage: 9 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M163.0 230.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/bench_pz_pz2: 12 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M150.1 231.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/bench_pz_pzt: 9 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M100.7 234.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/bench_pz_simplepz: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M123.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/bench_pz_two_pole: 5 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M100.7 233.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/purely_resistive: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M100.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_highpass_zero: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M100.7 232.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_lowpass_ports: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M100.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_tau_0p001: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M100.7 232.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_tau_1: 3 devices, 0.0056 s, 14 MiB</title></path>
+<path class="f0 d" d="M100.7 232.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_tau_1000: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M100.7 232.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_tau_1e-06: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M100.7 232.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rc_tau_1e-09: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M113.7 231.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rlc_notch_zeros: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M113.7 231.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rlc_r_1: 4 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M113.7 232.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rlc_r_10: 4 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M113.7 231.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rlc_r_100: 4 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M113.7 231.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rlc_r_1000: 4 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M113.7 231.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/rlc_r_63p2456: 4 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M123.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/two_equal_uncoupled: 5 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M123.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/unbuffered_ladder: 5 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M100.7 232.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/unstable_negative_conductance: 3 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M123.7 232.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, pz/widely_separated_modes: 5 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f1 d" d="M125.3 233.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, multi_analysis/bench_pz_filt_bridge_t: 5 devices, 0.0079 s, 14 MiB</title></path>
+<path class="s1 d" d="M140.4 233.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, multi_analysis/device_vbic_ce_amp: 7 devices, 0.0096 s, 14 MiB, wrong answer</title></path>
+<path class="f1 d" d="M151.7 232.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, pz/bench_pz_filt_multistage: 9 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M164.6 232.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, pz/bench_pz_pz2: 12 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M151.7 233.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, pz/bench_pz_pzt: 9 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M102.3 233.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, pz/bench_pz_simplepz: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M125.3 233.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, pz/bench_pz_two_pole: 5 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f4 d" d="M138.6 263.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/pz_source: 6 devices, 0.0028 s, 8 MiB</title></path>
+<path class="f4 d" d="M130.4 263.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, multi_analysis/bench_pz_filt_bridge_t: 5 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M156.8 261.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/bench_pz_filt_multistage: 9 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M130.4 263.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/bench_pz_two_pole: 5 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 262.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/purely_resistive: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_highpass_zero: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_lowpass_ports: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_tau_0p001: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_tau_1: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_tau_1000: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_tau_1e-06: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M107.5 263.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rc_tau_1e-09: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M120.4 262.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rlc_notch_zeros: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M120.4 262.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rlc_r_1: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M120.4 263.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rlc_r_10: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M120.4 262.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rlc_r_100: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M120.4 263.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rlc_r_1000: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M120.4 263.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/rlc_r_63p2456: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M130.4 263.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/two_equal_uncoupled: 5 devices, 0.003 s, 8 MiB</title></path>
+<path class="f4 d" d="M130.4 263.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/unbuffered_ladder: 5 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M130.4 263.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, pz/widely_separated_modes: 5 devices, 0.0025 s, 8 MiB</title></path>
+<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M163.7 232.2L263.2 231.2L366.2 205.4"/>
+<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M163.7 234.7L263.2 234.5"/>
+<path class="s4" stroke-width="2.5" stroke-linejoin="round" d="M163.7 262.8L263.2 262.6"/>
+<path class="f0 r" d="M158.2 232.2a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/pz_rc_line_10: 11 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 r" d="M257.7 231.2a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/pz_rc_line_100: 101 devices, 0.0061 s, 15 MiB</title></path>
+<path class="f0 r" d="M360.7 205.4a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/pz_rc_line_1000: 1,001 devices, 0.143 s, 23 MiB</title></path>
+<path class="f1 r" d="M158.7 229.7h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/pz_rc_line_10: 11 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 r" d="M258.3 229.6h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/pz_rc_line_100: 101 devices, 0.0113 s, 14 MiB</title></path>
+<path class="s1" d="M361.3 225.6h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/pz_rc_line_1000: 1,001 devices, 0.085 s, 15 MiB, wrong answer</title></path>
+<path class="f4 r" d="M161.6 256.7h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/pz_rc_line_10: 11 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 r" d="M261.1 256.6h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/pz_rc_line_100: 101 devices, 0.0033 s, 9 MiB</title></path>
+<path class="s4" d="M364.1 224.7h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/pz_rc_line_1000: 1,001 devices, 0.0125 s, 15 MiB, wrong answer</title></path>
+</svg>

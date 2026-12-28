@@ -1,0 +1,802 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="330" viewBox="0 0 390 330" role="img" aria-labelledby="t"><title id="t">.op, peak of memory, MiB against devices</title>
+<style>text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#0b0b0b}.m{fill:#52514e}.h{font-size:15px;font-weight:600}.bg{fill:#fcfcfb}.g{stroke:#e4e3df}.f0{fill:#257de0}.s0{stroke:#257de0}.f1{fill:#00b894}.s1{stroke:#00b894}.f2{fill:#f2a600}.s2{stroke:#f2a600}.f3{fill:#ec4647}.s3{stroke:#ec4647}.f4{fill:#191919}.s4{stroke:#191919}.s0,.s1,.s2,.s3,.s4{fill:none}.r{stroke:#fcfcfb;stroke-width:1.5}.d{opacity:.28}@media (prefers-color-scheme:dark){text{fill:#fff}.m{fill:#c3c2b7}.bg{fill:#1a1a19}.g{stroke:#33332f}.r{stroke:#1a1a19}.f0{fill:#338ced}.s0{stroke:#338ced}.f1{fill:#00a888}.s1{stroke:#00a888}.f2{fill:#d28e05}.s2{stroke:#d28e05}.f3{fill:#d9434f}.s3{stroke:#d9434f}.f4{fill:#efefef}.s4{stroke:#efefef}.s0,.s1,.s2,.s3,.s4{fill:none}}</style>
+<rect class="bg" width="390" height="330" rx="8"/><text class="h" x="14" y="24">.op: peak of memory, MiB</text>
+<path class="f0" d="M14.5 42.0a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0z"/><text class="m" x="29" y="47">ESPice</text>
+<path class="f1" d="M82.8 38.0h8.1v8.1h-8.1z"/><text class="m" x="96.89999999999999" y="47">ngspice</text>
+<path class="f2" d="M156.5 37.0l5.0 9.0h-9.9z"/><text class="m" x="166.5" y="47">Xyce</text>
+<path class="f3" d="M207.4 36.4l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/><text class="m" x="217.4" y="47">VACASK</text>
+<path class="f4" d="M278.7 37.0h3.4v3.2h3.2v3.4h-3.2v3.2h-3.4v-3.2h-3.2v-3.4h3.2z"/><text class="m" x="290.4" y="47">circuit-spice</text>
+<path class="g" d="M46 263.1H378"/><text class="m" x="40" y="267.1" text-anchor="end">10</text>
+<path class="g" d="M46 165.7H378"/><text class="m" x="40" y="169.7" text-anchor="end">100</text>
+<path class="g" d="M46 68.3H378"/><text class="m" x="40" y="72.3" text-anchor="end">1k</text>
+<path class="g" d="M52.2 62V290"/><text class="m" x="52.2" y="307" text-anchor="middle">1</text>
+<path class="g" d="M116.0 62V290"/><text class="m" x="116.0" y="307" text-anchor="middle">10</text>
+<path class="g" d="M179.8 62V290"/><text class="m" x="179.8" y="307" text-anchor="middle">100</text>
+<path class="g" d="M243.6 62V290"/><text class="m" x="243.6" y="307" text-anchor="middle">1k</text>
+<path class="g" d="M307.4 62V290"/><text class="m" x="307.4" y="307" text-anchor="middle">10k</text>
+<path class="g" d="M371.2 62V290"/><text class="m" x="371.2" y="307" text-anchor="middle">100k</text>
+<text class="m" x="212.0" y="323" text-anchor="middle">devices</text>
+<path class="f0 d" d="M97.2 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/bench_diode_bridge: 6 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/bench_high_gain_fb: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M92.2 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/bench_schmitt: 5 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_bad_nodeset_negative: 3 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_bad_nodeset_positive: 3 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_emission_two: 3 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_forward: 3 devices, 0.0061 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_high_current: 3 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_knee: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_large_is: 3 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_reverse: 3 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_small_is: 3 devices, 0.0059 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_stack_2: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M145.3 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_stack_32: 34 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M111.4 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_stack_8: 10 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_weak_current: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/diode_zero: 3 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/monotonic_cubic_0p001: 3 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/monotonic_cubic_1: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/monotonic_cubic_1000: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/monotonic_cubic_1e-09: 3 devices, 0.129 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 247.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/negative_feedback_1000: 3 devices, 0.076 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/negative_feedback_1000000: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/negative_feedback_1000000000: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M201.5 248.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/resistor_chain_257: 258 devices, 0.0061 s, 14 MiB</title></path>
+<path class="f0 d" d="M143.6 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/resistor_chain_31: 32 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M163.3 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/resistor_chain_64: 65 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M108.5 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, convergence/resistor_chain_8: 9 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M97.2 97.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/verilog_adder_op: 6 devices, 16 s, 498 MiB</title></path>
+<path class="f0 d" d="M78.0 97.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/verilog_inverter: 3 devices, 15.2 s, 496 MiB</title></path>
+<path class="f0 d" d="M78.0 103.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_diode_clamp: 3 devices, 12 s, 434 MiB</title></path>
+<path class="f0 d" d="M66.8 102.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_internal_node: 2 devices, 12 s, 445 MiB</title></path>
+<path class="f0 d" d="M47.6 99.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_limit: 1 devices, 11.4 s, 480 MiB</title></path>
+<path class="f0 d" d="M97.2 104.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_parallel: 6 devices, 11.8 s, 428 MiB</title></path>
+<path class="f0 d" d="M78.0 103.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_res_divider: 3 devices, 11.8 s, 433 MiB</title></path>
+<path class="f0 d" d="M78.0 104.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_simparam: 3 devices, 11.2 s, 426 MiB</title></path>
+<path class="f0 d" d="M97.2 103.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_simparam_homotopy: 6 devices, 12.1 s, 432 MiB</title></path>
+<path class="f0 d" d="M78.0 102.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_strobe: 3 devices, 12.6 s, 445 MiB</title></path>
+<path class="f0 d" d="M78.0 103.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_systf_task: 3 devices, 11.7 s, 440 MiB</title></path>
+<path class="f0 d" d="M78.0 102.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_trailing_port_floats: 3 devices, 12.3 s, 446 MiB</title></path>
+<path class="f0 d" d="M66.8 91.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hdl/veriloga_wide_ladder: 2 devices, 15.6 s, 582 MiB</title></path>
+<path class="f0 d" d="M105.2 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/behavioural_sources: 8 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.8 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/connect: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 249.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/connect_ngspice: 2 devices, 0.0051 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 247.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/gmindc: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 249.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/gshunt: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/gshunt_ngspice: 2 devices, 0.0051 s, 14 MiB</title></path>
+<path class="f0 d" d="M105.2 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/hspice_expressions: 8 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M92.2 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/param_distributions: 5 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M92.2 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/param_distributions_ngspice: 5 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 249.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/resistor_default_tnom: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M47.6 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/search_lib: 1 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 247.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/temp_list: 2 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 247.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, hspice/tnom_default: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M193.4 247.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, layout/mesh_op: 193 devices, 0.006 s, 14 MiB</title></path>
+<path class="f0 d" d="M97.2 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/balanced_bridge: 6 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_adversarial_near_singular: 4 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_adversarial_tiny_resistor: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M92.2 244.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_analog_current_mirror: 5 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M108.5 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_analog_diff_pair: 9 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_analog_opamp_inverting: 4 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M97.2 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_bjt_cascode: 6 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_ensemble_corner_pathological: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M191.8 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_medium_resistor_mesh: 182 devices, 0.0059 s, 14 MiB</title></path>
+<path class="f0 d" d="M101.5 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bench_mosfet_nand2: 7 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M108.5 246.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bjt_instance_area: 9 devices, 0.0056 s, 15 MiB</title></path>
+<path class="s0 d" d="M161.0 243.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bsim4_rsh_nrd: 60 devices, 0.007 s, 16 MiB, wrong answer</title></path>
+<path class="f0 d" d="M105.2 246.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bsource_brace_expr: 8 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/bsource_ln_zero_start: 3 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 248.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/capacitor_open_dc: 3 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M92.2 247.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/cccs_sign: 5 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M92.2 247.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/ccvs_gain: 5 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M297.3 208.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/controlled_source_scaling: 8,192 devices, 0.0371 s, 36 MiB</title></path>
+<path class="f0 d" d="M120.7 243.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/cpl_op_dc_decoupled: 14 devices, 0.0066 s, 16 MiB</title></path>
+<path class="f0 d" d="M66.8 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/current_injection: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/current_withdrawal: 2 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M92.2 245.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_b3soidd: 5 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M92.2 245.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_b3soifd: 5 devices, 0.0056 s, 15 MiB</title></path>
+<path class="s0 d" d="M92.2 241.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_b3soipd: 5 devices, 0.0061 s, 17 MiB, wrong answer</title></path>
+<path class="s0 d" d="M92.2 241.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_b4soi: 5 devices, 0.0061 s, 17 MiB, wrong answer</title></path>
+<path class="f0 d" d="M92.2 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_bjt_pnp: 5 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_bsim3: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 244.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_bsim4: 4 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_hfet1: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_hfet2: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 245.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_hicum2: 4 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_jfet: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_lossy_tline_rg: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_mesa: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_mesfet: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 245.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_vbic: 4 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/device_vdmos: 4 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/divider_balanced: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/divider_default: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M105.2 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/expr_power_ngspice: 8 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/floating_voltage_source: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/gigaohm_load: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 249.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/huge_source: 2 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/inductor_short_dc: 3 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/jfet_pjf: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/kilovolt_supply: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M105.2 241.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/ltra_op_series_resistance: 8 devices, 0.0065 s, 17 MiB</title></path>
+<path class="f0 d" d="M124.4 240.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/mfactor_parallel_copies: 16 devices, 0.0065 s, 17 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/milliohm_load: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/millivolt_supply: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="s0 d" d="M149.8 228.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/model_card_m: 40 devices, 0.0082 s, 22 MiB, wrong answer</title></path>
+<path class="f0 d" d="M97.2 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/mos6_default_kc: 6 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M144.5 241.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/mos_level_card_spellings: 33 devices, 0.0065 s, 17 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/negative_supply: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M101.5 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/nodeset_latch: 7 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 245.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/option_gmin_ngspice: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/option_rshunt_ngspice: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/parallel_resistors: 4 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 248.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/param_chain_100: 2 devices, 0.0056 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/ratio_million_to_one: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/ratio_one_to_million: 3 devices, 0.0052 s, 14 MiB</title></path>
+<path class="s0 d" d="M130.6 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/resistor_model_geometry: 20 devices, 0.0055 s, 14 MiB, wrong answer</title></path>
+<path class="f0 d" d="M86.0 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/resistor_negative_ngspice: 4 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/save_forms: 4 devices, 0.0056 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/series_sources: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="s0 d" d="M122.6 246.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/switch_s_none: 15 devices, 0.0056 s, 15 MiB, wrong answer</title></path>
+<path class="s0 d" d="M122.6 246.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/switch_s_off: 15 devices, 0.0056 s, 15 MiB, wrong answer</title></path>
+<path class="s0 d" d="M122.6 246.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/switch_s_on: 15 devices, 0.0054 s, 15 MiB, wrong answer</title></path>
+<path class="s0 d" d="M132.0 246.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/switch_w_none: 21 devices, 0.0057 s, 15 MiB, wrong answer</title></path>
+<path class="s0 d" d="M132.0 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/switch_w_off: 21 devices, 0.0057 s, 15 MiB, wrong answer</title></path>
+<path class="s0 d" d="M132.0 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/switch_w_on: 21 devices, 0.0059 s, 15 MiB, wrong answer</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/tiny_output: 3 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/tiny_resistors: 4 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M105.2 247.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/two_sources_each_kind: 8 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/unequal_nondecimal: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/vccs_sign: 3 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/vcvs_negative_gain: 3 devices, 0.0056 s, 15 MiB</title></path>
+<path class="s0 d" d="M116.4 246.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/vdmos_breakdown_m: 12 devices, 0.0056 s, 15 MiB, wrong answer</title></path>
+<path class="s0 d" d="M92.2 246.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/vdmos_model_m: 5 devices, 0.0055 s, 15 MiB, wrong answer</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, op/zero_supply: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.0 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_active: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_cutoff: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M108.5 245.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_diffpair_-0p1: 9 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M108.5 244.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_diffpair_0: 9 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M108.5 244.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_diffpair_0p1: 9 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M97.2 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_emitter_degenerated_op: 6 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_reverse_active: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bjt_saturation: 4 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M101.5 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bridge_op_-10: 7 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M101.5 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bridge_op_1: 7 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M101.5 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bridge_op_10: 7 devices, 0.0053 s, 15 MiB</title></path>
+<path class="f0 d" d="M101.5 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/bridge_op_100: 7 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/diode_high_injection: 3 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/diode_reverse_breakdown: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/diode_series_resistance: 3 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/mos_body_effect: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/mos_cutoff: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/mos_linear: 4 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/mos_saturation: 4 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, reference/mos_threshold: 4 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M97.2 245.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, regression/bsim4_tnoimod1: 6 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, regression/jfet_inverse_mode: 4 devices, 0.0054 s, 15 MiB</title></path>
+<path class="f0 d" d="M105.2 245.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, regression/mos1_bulk_forward_series_r: 8 devices, 0.0067 s, 15 MiB</title></path>
+<path class="f0 d" d="M111.4 243.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, regression/options_tnom: 10 devices, 0.0063 s, 16 MiB</title></path>
+<path class="f0 d" d="M224.9 247.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, stress/scaling_divider_chain: 601 devices, 0.0068 s, 15 MiB</title></path>
+<path class="f0 d" d="M241.8 246.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, stress/scaling_resistor_grid: 1,106 devices, 0.0081 s, 15 MiB</title></path>
+<path class="f0 d" d="M321.8 221.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, stress/scaling_resistor_grid_100x100: 19,802 devices, 0.0554 s, 27 MiB</title></path>
+<path class="f0 d" d="M258.0 245.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, stress/scaling_resistor_grid_32x32: 1,986 devices, 0.01 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, syntax/global_net: 3 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M120.7 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, syntax/ngspice_expressions: 14 devices, 0.0055 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, syntax/ngspice_lines: 4 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f0 d" d="M116.4 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, syntax/ngspice_mod_idiv: 12 devices, 0.0055 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.0 248.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, temp/resistor_model_tc: 4 devices, 0.0053 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 248.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, temp/resistor_tnom: 2 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f0 d" d="M97.2 248.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/alter_cumulative: 6 devices, 0.0059 s, 14 MiB</title></path>
+<path class="f0 d" d="M97.2 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/alter_cumulative_ngspice: 6 devices, 0.006 s, 14 MiB</title></path>
+<path class="s0 d" d="M108.5 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/alter_if_block: 9 devices, 0.006 s, 14 MiB, wrong answer</title></path>
+<path class="s0 d" d="M108.5 246.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/alter_if_block_ngspice: 9 devices, 0.0061 s, 15 MiB, wrong answer</title></path>
+<path class="f0 d" d="M66.8 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/monte_list: 2 devices, 0.0062 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.8 247.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/monte_list_ngspice: 2 devices, 0.0063 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_alter_keeps_steps: 3 devices, 0.006 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 247.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_alter_keeps_steps_ngspice: 3 devices, 0.0061 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_param_bsource_all_rebuilt: 3 devices, 0.0059 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_param_bsource_bare: 3 devices, 0.0056 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.0 247.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_param_divider: 4 devices, 0.0059 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.8 246.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_param_model_value: 2 devices, 0.0058 s, 15 MiB</title></path>
+<path class="f0 d" d="M78.0 246.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, variants/step_temp_source: 3 devices, 0.0063 s, 15 MiB</title></path>
+<path class="f1 d" d="M98.8 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/bench_diode_bridge: 6 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/bench_high_gain_fb: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/bench_schmitt: 5 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_bad_nodeset_negative: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_bad_nodeset_positive: 3 devices, 0.0091 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_emission_two: 3 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_forward: 3 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_high_current: 3 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_knee: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 246.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_large_is: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_reverse: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_small_is: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 248.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_stack_2: 4 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M146.9 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_stack_32: 34 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M113.0 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_stack_8: 10 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_weak_current: 3 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/diode_zero: 3 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/monotonic_cubic_0p001: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/monotonic_cubic_1: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/monotonic_cubic_1000: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/monotonic_cubic_1e-09: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/negative_feedback_1000: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/negative_feedback_1000000: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/negative_feedback_1000000000: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M203.1 246.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/resistor_chain_257: 258 devices, 0.0085 s, 14 MiB</title></path>
+<path class="f1 d" d="M145.2 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/resistor_chain_31: 32 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M164.8 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/resistor_chain_64: 65 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M110.1 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, convergence/resistor_chain_8: 9 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M106.8 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, hspice/behavioural_sources: 8 devices, 0.0078 s, 14 MiB</title></path>
+<path class="s1 d" d="M68.4 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, hspice/gshunt_ngspice: 2 devices, 0.0077 s, 14 MiB, wrong answer</title></path>
+<path class="f1 d" d="M195.0 245.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, layout/mesh_op: 193 devices, 0.0084 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.8 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/balanced_bridge: 6 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_adversarial_near_singular: 4 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_adversarial_tiny_resistor: 3 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_analog_current_mirror: 5 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M110.1 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_analog_diff_pair: 9 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_analog_opamp_inverting: 4 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.8 248.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_bjt_cascode: 6 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_ensemble_corner_pathological: 3 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M193.4 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_medium_resistor_mesh: 182 devices, 0.0087 s, 14 MiB</title></path>
+<path class="f1 d" d="M103.1 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bench_mosfet_nand2: 7 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M110.1 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bjt_instance_area: 9 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M162.6 245.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bsim4_rsh_nrd: 60 devices, 0.0094 s, 15 MiB</title></path>
+<path class="f1 d" d="M106.8 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bsource_brace_expr: 8 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/bsource_ln_zero_start: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/capacitor_open_dc: 3 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 246.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/cccs_sign: 5 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/ccvs_gain: 5 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M298.9 226.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/controlled_source_scaling: 8,192 devices, 0.038 s, 23 MiB</title></path>
+<path class="f1 d" d="M122.3 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/cpl_op_dc_decoupled: 14 devices, 0.0083 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.4 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/current_injection: 2 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.4 246.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/current_withdrawal: 2 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 246.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_b3soidd: 5 devices, 0.0082 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 246.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_b3soifd: 5 devices, 0.0082 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_b3soipd: 5 devices, 0.0094 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 246.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_b4soi: 5 devices, 0.0088 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_bjt_pnp: 5 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_bsim3: 4 devices, 0.0086 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_bsim4: 4 devices, 0.0086 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_hfet1: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 246.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_hfet2: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_hicum2: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_jfet: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_lossy_tline_rg: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_mesa: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 248.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_mesfet: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_vbic: 4 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_vdmos: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_vdmos_pchan: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M93.8 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/device_vdmos_pchan_temp: 5 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/divider_balanced: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/divider_default: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M106.8 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/expr_power_ngspice: 8 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/floating_voltage_source: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/gigaohm_load: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.4 247.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/huge_source: 2 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/inductor_short_dc: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/jfet_pjf: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/kilovolt_supply: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M106.8 248.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/ltra_op_series_resistance: 8 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M126.0 246.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/mfactor_parallel_copies: 16 devices, 0.0087 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/milliohm_load: 3 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/millivolt_supply: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M151.4 246.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/model_card_m: 40 devices, 0.0093 s, 14 MiB</title></path>
+<path class="f1 d" d="M124.2 246.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/model_name_digit: 15 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.8 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/mos6_default_kc: 6 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M146.1 246.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/mos_level_card_spellings: 33 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/negative_supply: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M103.1 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/nodeset_latch: 7 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/option_gmin_ngspice: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/option_rshunt_ngspice: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/parallel_resistors: 4 devices, 0.0075 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.4 248.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/param_chain_100: 2 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/ratio_million_to_one: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/ratio_one_to_million: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M132.2 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/resistor_model_geometry: 20 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/resistor_negative_ngspice: 4 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/save_forms: 4 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/series_sources: 3 devices, 0.0074 s, 14 MiB</title></path>
+<path class="f1 d" d="M124.2 247.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/switch_s_none: 15 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M124.2 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/switch_s_off: 15 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M124.2 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/switch_s_on: 15 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M133.5 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/switch_w_none: 21 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M133.5 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/switch_w_off: 21 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M133.5 246.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/switch_w_on: 21 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/tiny_output: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/tiny_resistors: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M106.8 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/two_sources_each_kind: 8 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/unequal_nondecimal: 3 devices, 0.0075 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/vccs_sign: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/vcvs_negative_gain: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="s1 d" d="M118.0 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/vdmos_breakdown_m: 12 devices, 0.008 s, 14 MiB, wrong answer</title></path>
+<path class="f1 d" d="M93.8 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/vdmos_model_m: 5 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/vdmos_pchan_saturation: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, op/zero_supply: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_active: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_cutoff: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M110.1 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_diffpair_-0p1: 9 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M110.1 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_diffpair_0: 9 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M110.1 247.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_diffpair_0p1: 9 devices, 0.008 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.8 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_emitter_degenerated_op: 6 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 246.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_reverse_active: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bjt_saturation: 4 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M103.1 247.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bridge_op_-10: 7 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M103.1 248.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bridge_op_1: 7 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M103.1 247.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bridge_op_10: 7 devices, 0.0075 s, 14 MiB</title></path>
+<path class="f1 d" d="M103.1 247.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/bridge_op_100: 7 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 246.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/diode_high_injection: 3 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/diode_reverse_breakdown: 3 devices, 0.0075 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/diode_series_resistance: 3 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/mos_body_effect: 4 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/mos_cutoff: 4 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/mos_linear: 4 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 248.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/mos_saturation: 4 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, reference/mos_threshold: 4 devices, 0.0074 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.8 246.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, regression/bsim4_tnoimod1: 6 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, regression/jfet_inverse_mode: 4 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M106.8 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, regression/mos1_bulk_forward_series_r: 8 devices, 0.009 s, 14 MiB</title></path>
+<path class="f1 d" d="M113.0 247.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, regression/options_tnom: 10 devices, 0.0075 s, 14 MiB</title></path>
+<path class="f1 d" d="M226.5 244.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, stress/scaling_divider_chain: 601 devices, 0.009 s, 15 MiB</title></path>
+<path class="f1 d" d="M243.4 243.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, stress/scaling_resistor_grid: 1,106 devices, 0.0134 s, 15 MiB</title></path>
+<path class="f1 d" d="M323.3 199.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, stress/scaling_resistor_grid_100x100: 19,802 devices, 0.141 s, 44 MiB</title></path>
+<path class="f1 d" d="M259.6 239.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, stress/scaling_resistor_grid_32x32: 1,986 devices, 0.0177 s, 17 MiB</title></path>
+<path class="f1 d" d="M79.6 248.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, syntax/global_net: 3 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M122.3 247.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, syntax/ngspice_expressions: 14 devices, 0.0078 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, syntax/ngspice_lines: 4 devices, 0.0079 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.6 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, temp/resistor_model_tc: 4 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.4 247.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, temp/resistor_tnom: 2 devices, 0.0076 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.4 247.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, temp/temper_model_is: 2 devices, 0.0077 s, 14 MiB</title></path>
+<path class="f2 d" d="M101.8 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/bench_diode_bridge: 6 devices, 0.0569 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/bench_high_gain_fb: 4 devices, 0.0556 s, 60 MiB</title></path>
+<path class="f2 d" d="M96.8 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/bench_schmitt: 5 devices, 0.0565 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_bad_nodeset_negative: 3 devices, 0.058 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_bad_nodeset_positive: 3 devices, 0.0622 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_emission_two: 3 devices, 0.0573 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_forward: 3 devices, 0.0581 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_high_current: 3 devices, 0.0573 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_knee: 3 devices, 0.057 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_large_is: 3 devices, 0.0576 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_reverse: 3 devices, 0.0577 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_small_is: 3 devices, 0.0566 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_stack_2: 4 devices, 0.0569 s, 60 MiB</title></path>
+<path class="s2 d" d="M149.9 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_stack_32: 34 devices, 0.0576 s, 60 MiB, wrong answer</title></path>
+<path class="f2 d" d="M116.0 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_stack_8: 10 devices, 0.0568 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_weak_current: 3 devices, 0.056 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/diode_zero: 3 devices, 0.0562 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/monotonic_cubic_0p001: 3 devices, 0.0563 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/monotonic_cubic_1: 3 devices, 0.0566 s, 59 MiB</title></path>
+<path class="f2 d" d="M82.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/monotonic_cubic_1000: 3 devices, 0.0559 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/monotonic_cubic_1e-09: 3 devices, 0.0556 s, 59 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/negative_feedback_1000: 3 devices, 0.0557 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/negative_feedback_1000000: 3 devices, 0.0559 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/negative_feedback_1000000000: 3 devices, 0.0556 s, 60 MiB</title></path>
+<path class="f2 d" d="M206.1 184.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/resistor_chain_257: 258 devices, 0.0624 s, 61 MiB</title></path>
+<path class="f2 d" d="M148.2 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/resistor_chain_31: 32 devices, 0.0573 s, 60 MiB</title></path>
+<path class="f2 d" d="M167.9 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/resistor_chain_64: 65 devices, 0.0585 s, 60 MiB</title></path>
+<path class="f2 d" d="M113.1 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, convergence/resistor_chain_8: 9 devices, 0.0579 s, 60 MiB</title></path>
+<path class="f2 d" d="M109.8 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/behavioural_sources: 8 devices, 0.0571 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.4 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/gmindc: 2 devices, 0.0557 s, 60 MiB</title></path>
+<path class="f2 d" d="M109.8 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/hspice_expressions: 8 devices, 0.0561 s, 61 MiB</title></path>
+<path class="f2 d" d="M96.8 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/param_distributions: 5 devices, 0.0568 s, 61 MiB</title></path>
+<path class="f2 d" d="M96.8 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/param_distributions_ngspice: 5 devices, 0.0548 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.4 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/resistor_default_tnom: 2 devices, 0.0551 s, 61 MiB</title></path>
+<path class="s2 d" d="M71.4 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/temp_list: 2 devices, 0.0553 s, 60 MiB, wrong answer</title></path>
+<path class="s2 d" d="M71.4 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, hspice/tnom_default: 2 devices, 0.0569 s, 60 MiB, wrong answer</title></path>
+<path class="f2 d" d="M71.4 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, invalid/hspice_unary_not: 2 devices, 0.0572 s, 61 MiB</title></path>
+<path class="f2 d" d="M198.0 184.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, layout/mesh_op: 193 devices, 0.058 s, 61 MiB</title></path>
+<path class="f2 d" d="M101.8 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/balanced_bridge: 6 devices, 0.0573 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_adversarial_near_singular: 4 devices, 0.0575 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_adversarial_tiny_resistor: 3 devices, 0.0568 s, 60 MiB</title></path>
+<path class="f2 d" d="M96.8 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_analog_current_mirror: 5 devices, 0.0588 s, 60 MiB</title></path>
+<path class="f2 d" d="M113.1 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_analog_diff_pair: 9 devices, 0.0593 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_analog_opamp_inverting: 4 devices, 0.0585 s, 60 MiB</title></path>
+<path class="f2 d" d="M101.8 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_bjt_cascode: 6 devices, 0.0588 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_ensemble_corner_pathological: 3 devices, 0.0578 s, 60 MiB</title></path>
+<path class="f2 d" d="M196.4 184.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_medium_resistor_mesh: 182 devices, 0.0597 s, 61 MiB</title></path>
+<path class="f2 d" d="M106.1 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bench_mosfet_nand2: 7 devices, 0.0564 s, 60 MiB</title></path>
+<path class="s2 d" d="M113.1 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bjt_instance_area: 9 devices, 0.0558 s, 60 MiB, wrong answer</title></path>
+<path class="s2 d" d="M165.6 184.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bsim4_rsh_nrd: 60 devices, 0.0637 s, 62 MiB, wrong answer</title></path>
+<path class="f2 d" d="M109.8 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bsource_brace_expr: 8 devices, 0.055 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/bsource_ln_zero_start: 3 devices, 0.056 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/capacitor_open_dc: 3 devices, 0.0559 s, 60 MiB</title></path>
+<path class="f2 d" d="M96.8 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/cccs_sign: 5 devices, 0.0551 s, 60 MiB</title></path>
+<path class="f2 d" d="M96.8 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/ccvs_gain: 5 devices, 0.0547 s, 60 MiB</title></path>
+<path class="f2 d" d="M301.9 162.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/controlled_source_scaling: 8,192 devices, 0.301 s, 103 MiB</title></path>
+<path class="f2 d" d="M71.4 185.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/current_injection: 2 devices, 0.0558 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.4 185.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/current_withdrawal: 2 devices, 0.0557 s, 60 MiB</title></path>
+<path class="f2 d" d="M96.8 183.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_b3soipd: 5 devices, 0.062 s, 62 MiB</title></path>
+<path class="f2 d" d="M96.8 183.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_b4soi: 5 devices, 0.0595 s, 62 MiB</title></path>
+<path class="f2 d" d="M96.8 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_bjt_pnp: 5 devices, 0.0568 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_bsim3: 4 devices, 0.0575 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_bsim4: 4 devices, 0.06 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_hicum2: 4 devices, 0.0576 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_jfet: 4 devices, 0.0542 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_lossy_tline_rg: 3 devices, 0.0544 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_mesfet: 4 devices, 0.0562 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/device_vbic: 4 devices, 0.0552 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/divider_balanced: 3 devices, 0.0544 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/divider_default: 3 devices, 0.0556 s, 60 MiB</title></path>
+<path class="f2 d" d="M109.8 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/expr_power_ngspice: 8 devices, 0.0544 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/floating_voltage_source: 3 devices, 0.0564 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/gigaohm_load: 3 devices, 0.0557 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.4 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/huge_source: 2 devices, 0.0561 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/inductor_short_dc: 3 devices, 0.0558 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/jfet_pjf: 3 devices, 0.0562 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/kilovolt_supply: 3 devices, 0.056 s, 60 MiB</title></path>
+<path class="f2 d" d="M109.8 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/ltra_op_series_resistance: 8 devices, 0.0562 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/milliohm_load: 3 devices, 0.056 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/millivolt_supply: 3 devices, 0.057 s, 60 MiB</title></path>
+<path class="f2 d" d="M127.2 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/model_name_digit: 15 devices, 0.0582 s, 61 MiB</title></path>
+<path class="f2 d" d="M101.8 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/mos6_default_kc: 6 devices, 0.0592 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/negative_supply: 3 devices, 0.0573 s, 60 MiB</title></path>
+<path class="s2 d" d="M106.1 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/nodeset_latch: 7 devices, 0.0582 s, 61 MiB, wrong answer</title></path>
+<path class="s2 d" d="M90.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/option_gmin_ngspice: 4 devices, 0.0582 s, 60 MiB, wrong answer</title></path>
+<path class="f2 d" d="M90.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/parallel_resistors: 4 devices, 0.058 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.4 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/param_chain_100: 2 devices, 0.0607 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/ratio_million_to_one: 3 devices, 0.0562 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/ratio_one_to_million: 3 devices, 0.0591 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/series_sources: 3 devices, 0.0579 s, 60 MiB</title></path>
+<path class="s2 d" d="M127.2 184.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/switch_s_none: 15 devices, 0.0603 s, 61 MiB, wrong answer</title></path>
+<path class="s2 d" d="M127.2 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/switch_s_off: 15 devices, 0.0585 s, 60 MiB, wrong answer</title></path>
+<path class="s2 d" d="M127.2 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/switch_s_on: 15 devices, 0.0588 s, 61 MiB, wrong answer</title></path>
+<path class="s2 d" d="M136.6 184.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/switch_w_none: 21 devices, 0.057 s, 61 MiB, wrong answer</title></path>
+<path class="s2 d" d="M136.6 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/switch_w_off: 21 devices, 0.058 s, 61 MiB, wrong answer</title></path>
+<path class="s2 d" d="M136.6 184.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/switch_w_on: 21 devices, 0.058 s, 61 MiB, wrong answer</title></path>
+<path class="f2 d" d="M82.6 185.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/tiny_output: 3 devices, 0.0587 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/tiny_resistors: 4 devices, 0.0576 s, 60 MiB</title></path>
+<path class="f2 d" d="M109.8 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/two_sources_each_kind: 8 devices, 0.0595 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/unequal_nondecimal: 3 devices, 0.0579 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/vccs_sign: 3 devices, 0.0554 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/vcvs_negative_gain: 3 devices, 0.0552 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, op/zero_supply: 3 devices, 0.0556 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_active: 4 devices, 0.0587 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_cutoff: 4 devices, 0.0615 s, 61 MiB</title></path>
+<path class="f2 d" d="M113.1 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_diffpair_-0p1: 9 devices, 0.0589 s, 60 MiB</title></path>
+<path class="f2 d" d="M113.1 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_diffpair_0: 9 devices, 0.057 s, 61 MiB</title></path>
+<path class="f2 d" d="M113.1 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_diffpair_0p1: 9 devices, 0.0574 s, 60 MiB</title></path>
+<path class="f2 d" d="M101.8 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_emitter_degenerated_op: 6 devices, 0.0556 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_reverse_active: 4 devices, 0.0569 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bjt_saturation: 4 devices, 0.0577 s, 60 MiB</title></path>
+<path class="f2 d" d="M106.1 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bridge_op_-10: 7 devices, 0.0556 s, 60 MiB</title></path>
+<path class="f2 d" d="M106.1 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bridge_op_1: 7 devices, 0.0554 s, 61 MiB</title></path>
+<path class="f2 d" d="M106.1 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bridge_op_10: 7 devices, 0.0571 s, 60 MiB</title></path>
+<path class="f2 d" d="M106.1 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/bridge_op_100: 7 devices, 0.0565 s, 61 MiB</title></path>
+<path class="s2 d" d="M82.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/diode_high_injection: 3 devices, 0.0572 s, 60 MiB, wrong answer</title></path>
+<path class="f2 d" d="M82.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/diode_reverse_breakdown: 3 devices, 0.0559 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/diode_series_resistance: 3 devices, 0.0563 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 184.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/mos_body_effect: 4 devices, 0.0547 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/mos_cutoff: 4 devices, 0.056 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/mos_linear: 4 devices, 0.0556 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/mos_saturation: 4 devices, 0.057 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, reference/mos_threshold: 4 devices, 0.0575 s, 60 MiB</title></path>
+<path class="f2 d" d="M101.8 184.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, regression/bsim4_tnoimod1: 6 devices, 0.0593 s, 61 MiB</title></path>
+<path class="s2 d" d="M90.6 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, regression/jfet_inverse_mode: 4 devices, 0.0562 s, 60 MiB, wrong answer</title></path>
+<path class="s2 d" d="M109.8 184.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, regression/mos1_bulk_forward_series_r: 8 devices, 0.0687 s, 61 MiB, wrong answer</title></path>
+<path class="f2 d" d="M116.0 184.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, regression/options_tnom: 10 devices, 0.0572 s, 61 MiB</title></path>
+<path class="f2 d" d="M229.5 184.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, stress/scaling_divider_chain: 601 devices, 0.0682 s, 62 MiB</title></path>
+<path class="f2 d" d="M246.4 183.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, stress/scaling_resistor_grid: 1,106 devices, 0.0796 s, 63 MiB</title></path>
+<path class="f2 d" d="M326.4 150.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, stress/scaling_resistor_grid_100x100: 19,802 devices, 0.635 s, 138 MiB</title></path>
+<path class="f2 d" d="M262.6 181.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, stress/scaling_resistor_grid_32x32: 1,986 devices, 0.097 s, 66 MiB</title></path>
+<path class="f2 d" d="M82.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, syntax/global_net: 3 devices, 0.0543 s, 60 MiB</title></path>
+<path class="f2 d" d="M125.3 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, syntax/ngspice_expressions: 14 devices, 0.0582 s, 61 MiB</title></path>
+<path class="f2 d" d="M90.6 185.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, syntax/ngspice_lines: 4 devices, 0.0742 s, 61 MiB</title></path>
+<path class="s2 d" d="M121.0 185.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, syntax/ngspice_mod_idiv: 12 devices, 0.0591 s, 60 MiB, wrong answer</title></path>
+<path class="f2 d" d="M90.6 185.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, temp/resistor_model_tc: 4 devices, 0.0559 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.4 185.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, temp/resistor_tnom: 2 devices, 0.0554 s, 60 MiB</title></path>
+<path class="s2 d" d="M71.4 185.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, temp/temper_model_is: 2 devices, 0.0563 s, 60 MiB, wrong answer</title></path>
+<path class="f3 d" d="M103.2 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/bench_diode_bridge: 6 devices, 0.0148 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/bench_high_gain_fb: 4 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M98.2 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/bench_schmitt: 5 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_bad_nodeset_negative: 3 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_bad_nodeset_positive: 3 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_emission_two: 3 devices, 0.0153 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_forward: 3 devices, 0.015 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_high_current: 3 devices, 0.0152 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.2l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_knee: 3 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_large_is: 3 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_reverse: 3 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_small_is: 3 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_stack_2: 4 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M151.3 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_stack_32: 34 devices, 0.0152 s, 19 MiB</title></path>
+<path class="f3 d" d="M117.4 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_stack_8: 10 devices, 0.0152 s, 20 MiB</title></path>
+<path class="f3 d" d="M84.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_weak_current: 3 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/diode_zero: 3 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 162.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/monotonic_cubic_0p001: 3 devices, 0.269 s, 102 MiB</title></path>
+<path class="f3 d" d="M84.0 163.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/monotonic_cubic_1: 3 devices, 0.0662 s, 99 MiB</title></path>
+<path class="f3 d" d="M84.0 163.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/monotonic_cubic_1000: 3 devices, 0.0706 s, 100 MiB</title></path>
+<path class="f3 d" d="M84.0 163.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/monotonic_cubic_1e-09: 3 devices, 0.0739 s, 101 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/negative_feedback_1000: 3 devices, 0.0145 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/negative_feedback_1000000: 3 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/negative_feedback_1000000000: 3 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M207.5 231.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/resistor_chain_257: 258 devices, 0.0161 s, 20 MiB</title></path>
+<path class="f3 d" d="M149.6 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/resistor_chain_31: 32 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M169.3 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/resistor_chain_64: 65 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M114.5 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, convergence/resistor_chain_8: 9 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M111.2 160.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, hspice/behavioural_sources: 8 devices, 0.145 s, 106 MiB</title></path>
+<path class="f3 d" d="M72.8 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, hspice/gmindc: 2 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M72.8 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, hspice/gshunt: 2 devices, 0.0147 s, 20 MiB</title></path>
+<path class="f3 d" d="M111.2 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, hspice/hspice_expressions: 8 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M72.8 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, hspice/resistor_default_tnom: 2 devices, 0.0148 s, 19 MiB</title></path>
+<path class="s3 d" d="M72.8 233.4l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, hspice/tnom_default: 2 devices, 0.015 s, 19 MiB, wrong answer</title></path>
+<path class="f3 d" d="M72.8 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, invalid/hspice_unary_not: 2 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M199.4 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, layout/mesh_op: 193 devices, 0.0155 s, 20 MiB</title></path>
+<path class="f3 d" d="M103.2 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/balanced_bridge: 6 devices, 0.0148 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_adversarial_near_singular: 4 devices, 0.0148 s, 20 MiB</title></path>
+<path class="f3 d" d="M84.0 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_adversarial_tiny_resistor: 3 devices, 0.0151 s, 20 MiB</title></path>
+<path class="f3 d" d="M98.2 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_analog_current_mirror: 5 devices, 0.0153 s, 19 MiB</title></path>
+<path class="f3 d" d="M114.5 233.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_analog_diff_pair: 9 devices, 0.0153 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_analog_opamp_inverting: 4 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M103.2 233.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_bjt_cascode: 6 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_ensemble_corner_pathological: 3 devices, 0.0151 s, 20 MiB</title></path>
+<path class="f3 d" d="M197.8 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_medium_resistor_mesh: 182 devices, 0.0156 s, 20 MiB</title></path>
+<path class="f3 d" d="M107.5 232.4l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bench_mosfet_nand2: 7 devices, 0.015 s, 20 MiB</title></path>
+<path class="s3 d" d="M114.5 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bjt_instance_area: 9 devices, 0.0149 s, 20 MiB, wrong answer</title></path>
+<path class="f3 d" d="M111.2 161.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bsource_brace_expr: 8 devices, 0.112 s, 106 MiB</title></path>
+<path class="f3 d" d="M84.0 163.4l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/bsource_ln_zero_start: 3 devices, 0.0717 s, 100 MiB</title></path>
+<path class="f3 d" d="M84.0 233.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/capacitor_open_dc: 3 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M98.2 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/cccs_sign: 5 devices, 0.0145 s, 20 MiB</title></path>
+<path class="f3 d" d="M98.2 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/ccvs_gain: 5 devices, 0.0144 s, 20 MiB</title></path>
+<path class="f3 d" d="M303.3 215.4l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/controlled_source_scaling: 8,192 devices, 0.0509 s, 29 MiB</title></path>
+<path class="f3 d" d="M72.8 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/current_injection: 2 devices, 0.0144 s, 19 MiB</title></path>
+<path class="f3 d" d="M72.8 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/current_withdrawal: 2 devices, 0.0145 s, 19 MiB</title></path>
+<path class="f3 d" d="M98.2 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_bjt_pnp: 5 devices, 0.0147 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_bsim3: 4 devices, 0.0146 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_bsim4: 4 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_jfet: 4 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_mesfet: 4 devices, 0.0146 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_vbic: 4 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/device_vdmos: 4 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/divider_balanced: 3 devices, 0.0144 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/divider_default: 3 devices, 0.0172 s, 20 MiB</title></path>
+<path class="f3 d" d="M111.2 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/expr_power_ngspice: 8 devices, 0.0153 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/floating_voltage_source: 3 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/gigaohm_load: 3 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M72.8 233.2l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/huge_source: 2 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.2l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/inductor_short_dc: 3 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/jfet_pjf: 3 devices, 0.015 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/kilovolt_supply: 3 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/milliohm_load: 3 devices, 0.0143 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/millivolt_supply: 3 devices, 0.0144 s, 20 MiB</title></path>
+<path class="f3 d" d="M128.6 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/model_name_digit: 15 devices, 0.0166 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/negative_supply: 3 devices, 0.0142 s, 19 MiB</title></path>
+<path class="s3 d" d="M107.5 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/nodeset_latch: 7 devices, 0.0147 s, 20 MiB, wrong answer</title></path>
+<path class="f3 d" d="M92.0 233.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/option_gmin_ngspice: 4 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/option_rshunt_ngspice: 3 devices, 0.0145 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/parallel_resistors: 4 devices, 0.0143 s, 20 MiB</title></path>
+<path class="f3 d" d="M72.8 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/param_chain_100: 2 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/ratio_million_to_one: 3 devices, 0.0154 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/ratio_one_to_million: 3 devices, 0.0145 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/resistor_negative_ngspice: 4 devices, 0.0145 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/series_sources: 3 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/tiny_output: 3 devices, 0.0144 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/tiny_resistors: 4 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M111.2 233.1l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/two_sources_each_kind: 8 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/unequal_nondecimal: 3 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/vccs_sign: 3 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/vcvs_negative_gain: 3 devices, 0.0145 s, 19 MiB</title></path>
+<path class="f3 d" d="M122.4 232.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/vdmos_breakdown_m: 12 devices, 0.015 s, 20 MiB</title></path>
+<path class="f3 d" d="M98.2 233.2l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/vdmos_model_m: 5 devices, 0.0148 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, op/zero_supply: 3 devices, 0.0152 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 233.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_active: 4 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 233.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_cutoff: 4 devices, 0.0153 s, 19 MiB</title></path>
+<path class="f3 d" d="M114.5 233.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_diffpair_-0p1: 9 devices, 0.0152 s, 19 MiB</title></path>
+<path class="f3 d" d="M114.5 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_diffpair_0: 9 devices, 0.0152 s, 20 MiB</title></path>
+<path class="f3 d" d="M114.5 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_diffpair_0p1: 9 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M103.2 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_emitter_degenerated_op: 6 devices, 0.016 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.8l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_reverse_active: 4 devices, 0.0175 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bjt_saturation: 4 devices, 0.0154 s, 19 MiB</title></path>
+<path class="f3 d" d="M107.5 233.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bridge_op_-10: 7 devices, 0.0158 s, 19 MiB</title></path>
+<path class="f3 d" d="M107.5 233.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bridge_op_1: 7 devices, 0.015 s, 19 MiB</title></path>
+<path class="f3 d" d="M107.5 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bridge_op_10: 7 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M107.5 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/bridge_op_100: 7 devices, 0.0149 s, 20 MiB</title></path>
+<path class="f3 d" d="M84.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/diode_high_injection: 3 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M84.0 232.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/diode_reverse_breakdown: 3 devices, 0.0147 s, 20 MiB</title></path>
+<path class="f3 d" d="M84.0 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/diode_series_resistance: 3 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 233.4l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/mos_body_effect: 4 devices, 0.0146 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/mos_cutoff: 4 devices, 0.0147 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/mos_linear: 4 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/mos_saturation: 4 devices, 0.0149 s, 20 MiB</title></path>
+<path class="f3 d" d="M92.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, reference/mos_threshold: 4 devices, 0.015 s, 19 MiB</title></path>
+<path class="f3 d" d="M103.2 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, regression/bsim4_tnoimod1: 6 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.6l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, regression/jfet_inverse_mode: 4 devices, 0.0149 s, 19 MiB</title></path>
+<path class="f3 d" d="M111.2 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, regression/mos1_bulk_forward_series_r: 8 devices, 0.0152 s, 19 MiB</title></path>
+<path class="f3 d" d="M117.4 232.2l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, regression/options_tnom: 10 devices, 0.0153 s, 20 MiB</title></path>
+<path class="f3 d" d="M230.9 230.4l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, stress/scaling_divider_chain: 601 devices, 0.0174 s, 21 MiB</title></path>
+<path class="f3 d" d="M247.8 230.2l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, stress/scaling_resistor_grid: 1,106 devices, 0.0202 s, 21 MiB</title></path>
+<path class="f3 d" d="M327.8 194.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, stress/scaling_resistor_grid_100x100: 19,802 devices, 0.14 s, 48 MiB</title></path>
+<path class="f3 d" d="M264.0 228.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, stress/scaling_resistor_grid_32x32: 1,986 devices, 0.0248 s, 22 MiB</title></path>
+<path class="f3 d" d="M84.0 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, syntax/global_net: 3 devices, 0.0147 s, 19 MiB</title></path>
+<path class="f3 d" d="M126.7 233.3l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, syntax/ngspice_expressions: 14 devices, 0.0152 s, 19 MiB</title></path>
+<path class="f3 d" d="M92.0 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, syntax/ngspice_lines: 4 devices, 0.0152 s, 19 MiB</title></path>
+<path class="s3 d" d="M122.4 232.7l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, syntax/ngspice_mod_idiv: 12 devices, 0.0152 s, 19 MiB, wrong answer</title></path>
+<path class="f3 d" d="M92.0 233.0l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, temp/resistor_model_tc: 4 devices, 0.0151 s, 19 MiB</title></path>
+<path class="f3 d" d="M72.8 232.9l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, temp/resistor_tnom: 2 devices, 0.015 s, 19 MiB</title></path>
+<path class="s3 d" d="M72.8 232.5l2.2 2.2l-2.2 2.2l-2.2 -2.2z" stroke-width="1"><title>VACASK, temp/temper_model_is: 2 devices, 0.0147 s, 20 MiB, wrong answer</title></path>
+<path class="f4 d" d="M104.0 268.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/bench_diode_bridge: 6 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 269.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/bench_high_gain_fb: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 269.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/bench_schmitt: 5 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_bad_nodeset_negative: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_bad_nodeset_positive: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_emission_two: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_forward: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_high_current: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_knee: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_large_is: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_reverse: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_small_is: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_stack_2: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M152.0 267.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_stack_32: 34 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M118.1 267.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_stack_8: 10 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_weak_current: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/diode_zero: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/monotonic_cubic_0p001: 3 devices, 0.0034 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/monotonic_cubic_1: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/monotonic_cubic_1000: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/monotonic_cubic_1e-09: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 269.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/negative_feedback_1000: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 269.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/negative_feedback_1000000: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 269.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/negative_feedback_1000000000: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M208.2 270.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/resistor_chain_257: 258 devices, 0.0027 s, 8 MiB</title></path>
+<path class="f4 d" d="M150.3 270.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/resistor_chain_31: 32 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M170.0 270.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/resistor_chain_64: 65 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M115.2 270.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, convergence/resistor_chain_8: 9 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M111.9 266.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/behavioural_sources: 8 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.5 268.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/gmindc: 2 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M73.5 269.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/gshunt_ngspice: 2 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 270.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/param_distributions: 5 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 270.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/param_distributions_ngspice: 5 devices, 0.0025 s, 8 MiB</title></path>
+<path class="s4 d" d="M73.5 270.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/resistor_default_tnom: 2 devices, 0.0026 s, 8 MiB, wrong answer</title></path>
+<path class="s4 d" d="M73.5 248.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/temp_list: 2 devices, 0.004 s, 14 MiB, wrong answer</title></path>
+<path class="s4 d" d="M73.5 266.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, hspice/tnom_default: 2 devices, 0.0027 s, 9 MiB, wrong answer</title></path>
+<path class="f4 d" d="M73.5 270.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, invalid/hspice_unary_not: 2 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M200.1 269.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, layout/mesh_op: 193 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M104.0 269.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/balanced_bridge: 6 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_adversarial_near_singular: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_adversarial_tiny_resistor: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 264.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_analog_current_mirror: 5 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M115.2 265.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_analog_diff_pair: 9 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 269.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_analog_opamp_inverting: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M104.0 264.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_bjt_cascode: 6 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 267.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_ensemble_corner_pathological: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M198.5 269.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_medium_resistor_mesh: 182 devices, 0.003 s, 8 MiB</title></path>
+<path class="f4 d" d="M108.2 267.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bench_mosfet_nand2: 7 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M115.2 265.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bjt_instance_area: 9 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M167.8 258.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bsim4_rsh_nrd: 60 devices, 0.0045 s, 11 MiB</title></path>
+<path class="f4 d" d="M111.9 268.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bsource_brace_expr: 8 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 268.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/bsource_ln_zero_start: 3 devices, 0.0028 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/capacitor_open_dc: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 268.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/cccs_sign: 5 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 268.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/ccvs_gain: 5 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M304.0 232.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/controlled_source_scaling: 8,192 devices, 0.0787 s, 20 MiB</title></path>
+<path class="f4 d" d="M73.5 269.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/current_injection: 2 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M73.5 269.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/current_withdrawal: 2 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 265.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_b3soidd: 5 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M98.9 268.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_b3soifd: 5 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M98.9 265.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_bjt_pnp: 5 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_bsim3: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 263.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_bsim4: 4 devices, 0.0028 s, 10 MiB</title></path>
+<path class="f4 d" d="M92.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_hfet1: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 268.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_hfet2: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 266.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_hicum2: 4 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_jfet: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_mesa: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 268.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_mesfet: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 267.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_vbic: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_vdmos: 4 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 268.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_vdmos_pchan: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M98.9 267.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/device_vdmos_pchan_temp: 5 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/divider_balanced: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/divider_default: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M111.9 268.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/expr_power_ngspice: 8 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/floating_voltage_source: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/gigaohm_load: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M73.5 270.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/huge_source: 2 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 269.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/inductor_short_dc: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/jfet_pjf: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 270.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/kilovolt_supply: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M111.9 269.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/ltra_op_series_resistance: 8 devices, 0.003 s, 8 MiB</title></path>
+<path class="f4 d" d="M131.1 255.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/mfactor_parallel_copies: 16 devices, 0.0633 s, 11 MiB</title></path>
+<path class="f4 d" d="M84.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/milliohm_load: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/millivolt_supply: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M156.5 254.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/model_card_m: 40 devices, 0.0039 s, 12 MiB</title></path>
+<path class="f4 d" d="M129.3 261.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/model_name_digit: 15 devices, 0.003 s, 10 MiB</title></path>
+<path class="f4 d" d="M104.0 268.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/mos6_default_kc: 6 devices, 0.0027 s, 8 MiB</title></path>
+<path class="f4 d" d="M151.2 264.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/mos_level_card_spellings: 33 devices, 0.0031 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/negative_supply: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M108.2 264.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/nodeset_latch: 7 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 264.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/option_gmin_ngspice: 4 devices, 0.0029 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 268.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/option_rshunt_ngspice: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/parallel_resistors: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M73.5 267.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/param_chain_100: 2 devices, 0.0029 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/ratio_million_to_one: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/ratio_one_to_million: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M137.3 269.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/resistor_model_geometry: 20 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/save_forms: 4 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/series_sources: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M129.3 268.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/switch_s_none: 15 devices, 0.0027 s, 8 MiB</title></path>
+<path class="f4 d" d="M129.3 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/switch_s_off: 15 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M129.3 267.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/switch_s_on: 15 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M138.7 267.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/switch_w_none: 21 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M138.7 267.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/switch_w_off: 21 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M138.7 267.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/switch_w_on: 21 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 270.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/tiny_output: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/tiny_resistors: 4 devices, 0.0024 s, 8 MiB</title></path>
+<path class="f4 d" d="M111.9 269.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/two_sources_each_kind: 8 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 270.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/unequal_nondecimal: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 268.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/vccs_sign: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M84.7 269.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/vcvs_negative_gain: 3 devices, 0.0026 s, 8 MiB</title></path>
+<path class="f4 d" d="M123.2 267.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/vdmos_breakdown_m: 12 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M98.9 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/vdmos_model_m: 5 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 268.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/vdmos_pchan_saturation: 3 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 270.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, op/zero_supply: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 265.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_active: 4 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 265.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_cutoff: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M115.2 264.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_diffpair_-0p1: 9 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M115.2 264.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_diffpair_0: 9 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M115.2 264.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_diffpair_0p1: 9 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M104.0 264.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_emitter_degenerated_op: 6 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 265.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_reverse_active: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 265.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bjt_saturation: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M108.2 266.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bridge_op_-10: 7 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M108.2 266.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bridge_op_1: 7 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M108.2 266.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bridge_op_10: 7 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M108.2 266.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/bridge_op_100: 7 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 266.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/diode_high_injection: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 266.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/diode_reverse_breakdown: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 266.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/diode_series_resistance: 3 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/mos_body_effect: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/mos_cutoff: 4 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/mos_linear: 4 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/mos_saturation: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, reference/mos_threshold: 4 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M104.0 263.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, regression/bsim4_tnoimod1: 6 devices, 0.0028 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 267.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, regression/jfet_inverse_mode: 4 devices, 0.0027 s, 9 MiB</title></path>
+<path class="f4 d" d="M111.9 267.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, regression/mos1_bulk_forward_series_r: 8 devices, 0.0038 s, 9 MiB</title></path>
+<path class="f4 d" d="M118.1 262.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, regression/options_tnom: 10 devices, 0.003 s, 10 MiB</title></path>
+<path class="f4 d" d="M231.6 268.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, stress/scaling_divider_chain: 601 devices, 0.003 s, 8 MiB</title></path>
+<path class="f4 d" d="M248.5 266.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, stress/scaling_resistor_grid: 1,106 devices, 0.0037 s, 9 MiB</title></path>
+<path class="f4 d" d="M328.5 201.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, stress/scaling_resistor_grid_100x100: 19,802 devices, 0.0276 s, 41 MiB</title></path>
+<path class="f4 d" d="M264.7 257.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, stress/scaling_resistor_grid_32x32: 1,986 devices, 0.0046 s, 11 MiB</title></path>
+<path class="f4 d" d="M84.7 268.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, syntax/global_net: 3 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M127.4 267.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, syntax/ngspice_expressions: 14 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M92.7 268.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, syntax/ngspice_lines: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M92.7 268.1h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, temp/resistor_model_tc: 4 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M73.5 268.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, temp/resistor_tnom: 2 devices, 0.0025 s, 8 MiB</title></path>
+<path class="f4 d" d="M73.5 265.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, temp/temper_model_is: 2 devices, 0.0026 s, 9 MiB</title></path>
+<path class="f4 d" d="M84.7 256.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, variants/step_param_bsource_all_rebuilt: 3 devices, 0.0031 s, 11 MiB</title></path>
+<path class="f4 d" d="M84.7 256.9h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, variants/step_param_bsource_bare: 3 devices, 0.003 s, 11 MiB</title></path>
+<path class="f4 d" d="M92.7 250.5h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, variants/step_param_divider: 4 devices, 0.0036 s, 13 MiB</title></path>
+<path class="f4 d" d="M73.5 256.2h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, variants/step_param_model_value: 2 devices, 0.0031 s, 11 MiB</title></path>
+<path class="f4 d" d="M84.7 241.3h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, variants/step_temp_source: 3 devices, 0.0041 s, 16 MiB</title></path>
+<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M121.0 243.6L178.1 243.3L242.1 238.5L307.2 195.0L370.7 100.8"/>
+<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M121.0 248.3L178.1 247.6L242.1 241.4L307.2 204.6L370.7 123.1"/>
+<path class="s2" stroke-width="2.5" stroke-linejoin="round" d="M121.0 186.3L178.1 186.2L242.1 182.5L307.2 154.8L370.7 79.2"/>
+<path class="s3" stroke-width="2.5" stroke-linejoin="round" d="M121.0 234.2L178.1 234.1L242.1 226.3L307.2 185.3L370.7 102.0"/>
+<path class="s4" stroke-width="2.5" stroke-linejoin="round" d="M121.0 263.5L178.1 263.7L242.1 262.9L307.2 228.8L370.7 153.9"/>
+<path class="f0 r" d="M115.5 243.6a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/op_power_grid_10: 12 devices, 0.0061 s, 16 MiB</title></path>
+<path class="f0 r" d="M172.6 243.3a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/op_power_grid_100: 94 devices, 0.0067 s, 16 MiB</title></path>
+<path class="f0 r" d="M236.6 238.5a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/op_power_grid_1000: 946 devices, 0.019 s, 18 MiB</title></path>
+<path class="f0 r" d="M301.7 195.0a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/op_power_grid_10000: 9,922 devices, 0.0672 s, 50 MiB</title></path>
+<path class="f0 r" d="M365.2 100.8a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/op_power_grid_100000: 98,178 devices, 0.81 s, 464 MiB</title></path>
+<path class="f1 r" d="M116.1 243.3h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/op_power_grid_10: 12 devices, 0.0083 s, 14 MiB</title></path>
+<path class="f1 r" d="M173.1 242.7h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/op_power_grid_100: 94 devices, 0.0088 s, 14 MiB</title></path>
+<path class="f1 r" d="M237.1 236.5h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/op_power_grid_1000: 946 devices, 0.0154 s, 17 MiB</title></path>
+<path class="f1 r" d="M302.3 199.7h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/op_power_grid_10000: 9,922 devices, 0.098 s, 40 MiB</title></path>
+<path class="f1 r" d="M365.8 118.2h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/op_power_grid_100000: 98,178 devices, 1.33 s, 273 MiB</title></path>
+<path class="f2 r" d="M121.0 180.3l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/op_power_grid_10: 12 devices, 0.0619 s, 61 MiB</title></path>
+<path class="f2 r" d="M178.1 180.2l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/op_power_grid_100: 94 devices, 0.0674 s, 62 MiB</title></path>
+<path class="f2 r" d="M242.1 176.5l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/op_power_grid_1000: 946 devices, 0.106 s, 67 MiB</title></path>
+<path class="f2 r" d="M307.2 148.7l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/op_power_grid_10000: 9,922 devices, 0.544 s, 129 MiB</title></path>
+<path class="f2 r" d="M370.7 73.1l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/op_power_grid_100000: 98,178 devices, 6 s, 773 MiB</title></path>
+<path class="f3 r" d="M121.0 227.3l6.9 6.9l-6.9 6.9l-6.9 -6.9z" stroke-width="2"><title>VACASK, sized/op_power_grid_10: 12 devices, 0.0149 s, 20 MiB</title></path>
+<path class="f3 r" d="M178.1 227.3l6.9 6.9l-6.9 6.9l-6.9 -6.9z" stroke-width="2"><title>VACASK, sized/op_power_grid_100: 94 devices, 0.0158 s, 20 MiB</title></path>
+<path class="f3 r" d="M242.1 219.4l6.9 6.9l-6.9 6.9l-6.9 -6.9z" stroke-width="2"><title>VACASK, sized/op_power_grid_1000: 946 devices, 0.0243 s, 24 MiB</title></path>
+<path class="f3 r" d="M307.2 178.4l6.9 6.9l-6.9 6.9l-6.9 -6.9z" stroke-width="2"><title>VACASK, sized/op_power_grid_10000: 9,922 devices, 0.156 s, 63 MiB</title></path>
+<path class="f3 r" d="M370.7 95.1l6.9 6.9l-6.9 6.9l-6.9 -6.9z" stroke-width="2"><title>VACASK, sized/op_power_grid_100000: 98,178 devices, 2.15 s, 450 MiB</title></path>
+<path class="f4 r" d="M119.0 257.5h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/op_power_grid_10: 12 devices, 0.0032 s, 10 MiB</title></path>
+<path class="f4 r" d="M176.0 257.7h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/op_power_grid_100: 94 devices, 0.0031 s, 10 MiB</title></path>
+<path class="f4 r" d="M240.0 256.9h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/op_power_grid_1000: 946 devices, 0.0039 s, 10 MiB</title></path>
+<path class="f4 r" d="M305.1 222.8h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/op_power_grid_10000: 9,922 devices, 0.0142 s, 22 MiB</title></path>
+<path class="f4 r" d="M368.6 147.9h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/op_power_grid_100000: 98,178 devices, 0.134 s, 132 MiB</title></path>
+</svg>
