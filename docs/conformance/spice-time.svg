@@ -2,20 +2,20 @@
 <style>text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#0b0b0b}.m{fill:#52514e}.h{font-size:15px;font-weight:600}.bg{fill:#fcfcfb}.p{fill:#2a78d6}@media (prefers-color-scheme:dark){text{fill:#fff}.m{fill:#c3c2b7}.bg{fill:#1a1a19}.p{fill:#3987e5}}</style>
 <rect class="bg" width="760" height="238" rx="8"/>
 <text class="h" x="16" y="26">SPICE: wall time, shorter is faster</text>
-<text class="m" x="16" y="44">the 331 tests all 5 tools pass</text>
+<text class="m" x="16" y="44">the 341 tests all 5 tools pass</text>
 <text x="16" y="65">circuit-spice</text>
-<rect class="p" x="150" y="52" width="32.2" height="18" rx="4"><title>7.6 s total, median 4 ms per test</title></rect>
-<text x="192.2" y="65"><tspan font-weight="600">7.6 s</tspan><tspan class="m"> median 4 ms/test</tspan></text>
-<text x="16" y="99">ESPice</text>
-<rect class="p" x="150" y="86" width="84.2" height="18" rx="4"><title>20.0 s total, median 7 ms per test</title></rect>
-<text x="244.2" y="99"><tspan font-weight="600">20.0 s</tspan><tspan class="m"> median 7 ms/test</tspan></text>
-<text x="16" y="133">VACASK</text>
-<rect class="p" x="150" y="120" width="187.7" height="18" rx="4"><title>44.5 s total, median 18 ms per test</title></rect>
-<text x="347.7" y="133"><tspan font-weight="600">44.5 s</tspan><tspan class="m"> median 18 ms/test</tspan></text>
-<text x="16" y="167">ngspice</text>
-<rect class="p" x="150" y="154" width="190.9" height="18" rx="4"><title>45.3 s total, median 13 ms per test</title></rect>
-<text x="350.9" y="167"><tspan font-weight="600">45.3 s</tspan><tspan class="m"> median 13 ms/test</tspan></text>
+<rect class="p" x="150" y="52" width="66.3" height="18" rx="4"><title>18.7 s total, median 4 ms per test</title></rect>
+<text x="226.3" y="65"><tspan font-weight="600">18.7 s</tspan><tspan class="m"> median 4 ms/test</tspan></text>
+<text x="16" y="99">ngspice</text>
+<rect class="p" x="150" y="86" width="196.1" height="18" rx="4"><title>55.2 s total, median 11 ms per test</title></rect>
+<text x="356.1" y="99"><tspan font-weight="600">55.2 s</tspan><tspan class="m"> median 11 ms/test</tspan></text>
+<text x="16" y="133">ESPice</text>
+<rect class="p" x="150" y="120" width="200.7" height="18" rx="4"><title>56.5 s total, median 10 ms per test</title></rect>
+<text x="360.7" y="133"><tspan font-weight="600">56.5 s</tspan><tspan class="m"> median 10 ms/test</tspan></text>
+<text x="16" y="167">VACASK</text>
+<rect class="p" x="150" y="154" width="212.6" height="18" rx="4"><title>59.8 s total, median 18 ms per test</title></rect>
+<text x="372.6" y="167"><tspan font-weight="600">59.8 s</tspan><tspan class="m"> median 18 ms/test</tspan></text>
 <text x="16" y="201">Xyce</text>
-<rect class="p" x="150" y="188" width="430.0" height="18" rx="4"><title>101.9 s total, median 99 ms per test</title></rect>
-<text x="590.0" y="201"><tspan font-weight="600">101.9 s</tspan><tspan class="m"> median 99 ms/test</tspan></text>
+<rect class="p" x="150" y="188" width="430.0" height="18" rx="4"><title>121.0 s total, median 95 ms per test</title></rect>
+<text x="590.0" y="201"><tspan font-weight="600">121.0 s</tspan><tspan class="m"> median 95 ms/test</tspan></text>
 </svg>

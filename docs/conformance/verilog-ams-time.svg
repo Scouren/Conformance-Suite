@@ -4,9 +4,9 @@
 <text class="h" x="16" y="26">Verilog-AMS: wall time, shorter is faster</text>
 <text class="m" x="16" y="44">the 18 tests all 2 tools pass</text>
 <text x="16" y="65">OpenVAF-Reloaded</text>
-<rect class="p" x="150" y="52" width="250.3" height="18" rx="4"><title>1.7 s total, median 51 ms per test</title></rect>
-<text x="410.3" y="65"><tspan font-weight="600">1.7 s</tspan><tspan class="m"> median 51 ms/test</tspan></text>
+<rect class="p" x="150" y="52" width="76.2" height="18" rx="4"><title>1.0 s total, median 37 ms per test</title></rect>
+<text x="236.2" y="65"><tspan font-weight="600">1.0 s</tspan><tspan class="m"> median 37 ms/test</tspan></text>
 <text x="16" y="99">VerA</text>
-<rect class="p" x="150" y="86" width="430.0" height="18" rx="4"><title>3.0 s total, median 20 ms per test</title></rect>
-<text x="590.0" y="99"><tspan font-weight="600">3.0 s</tspan><tspan class="m"> median 20 ms/test</tspan></text>
+<rect class="p" x="150" y="86" width="430.0" height="18" rx="4"><title>5.8 s total, median 41 ms per test</title></rect>
+<text x="590.0" y="99"><tspan font-weight="600">5.8 s</tspan><tspan class="m"> median 41 ms/test</tspan></text>
 </svg>

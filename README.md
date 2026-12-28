@@ -335,18 +335,18 @@ Measured 2026-12-28 by `.github/workflows/conformance.yml`, each tool at its lat
 
 | Language | Tool | Version | Passed | Failed | Not supported | Conformance | Time on common tests |
 |---|---|---|---:|---:|---:|---:|---:|
-| Verilog (IEEE 1364-2005) | VerA | vera 0.23.0 | 3585 | 0 | 0 | 100.0% | 23.3 s (2248) |
-| Verilog (IEEE 1364-2005) | Icarus Verilog | Icarus Verilog version 13.0 (stable) (v13_0) | 2990 | 553 | 42 | 83.4% | 56.2 s (2248) |
-| Verilog (IEEE 1364-2005) | Verilator | Verilator 5.054 2026-11-01 rev v5.054 | 2434 | 1109 | 42 | 67.9% | 19635.5 s (2248) |
-| Verilog-A | VerA | vera 0.23.0 | 2402 | 1 | 0 | 100.0% | 533.9 s (1317) |
-| Verilog-A | OpenVAF-Reloaded | openvaf-r v24.0.3mob | 1318 | 787 | 298 | 54.8% | 855.5 s (1317) |
-| Verilog-AMS | VerA | vera 0.23.0 | 753 | 0 | 0 | 100.0% | 3.0 s (18) |
-| Verilog-AMS | OpenVAF-Reloaded | openvaf-r v24.0.3mob | 18 | 66 | 669 | 2.4% | 1.7 s (18) |
-| SPICE | ESPice | espice espice 0.20.0 (VerA 0.23.0 0bc0092b345e7b87977e7240660ce6767ea78367; backends: cpu) | 1018 | 245 | 2 | 80.5% | 20.0 s (331) |
-| SPICE | circuit-spice | circuit-spice 230f9ee8, built for x86-64-v3 | 733 | 353 | 179 | 57.9% | 7.6 s (331) |
-| SPICE | ngspice | ngspice-47 | 704 | 559 | 2 | 55.7% | 45.3 s (331) |
-| SPICE | Xyce | Xyce Release 7.10.0-opensource, netlists by SPRack 0.9.3 | 482 | 75 | 708 | 38.1% | 101.9 s (331) |
-| SPICE | VACASK | VACASK d43049e, models by openvaf-r v24.0.3mob, netlists by SPRack 0.9.3 | 450 | 42 | 773 | 35.6% | 44.5 s (331) |
+| Verilog (IEEE 1364-2005) | VerA | vera 0.23.0 | 3585 | 0 | 0 | 100.0% | 36.5 s (2248) |
+| Verilog (IEEE 1364-2005) | Icarus Verilog | Icarus Verilog version 13.0 (stable) (v13_0) | 2990 | 553 | 42 | 83.4% | 36.4 s (2248) |
+| Verilog (IEEE 1364-2005) | Verilator | Verilator 5.054 2026-11-01 rev v5.054 | 2434 | 1109 | 42 | 67.9% | 21206.4 s (2248) |
+| Verilog-A | VerA | vera 0.23.0 | 2402 | 1 | 0 | 100.0% | 933.2 s (1317) |
+| Verilog-A | OpenVAF-Reloaded | openvaf-r v24.0.3mob | 1318 | 787 | 298 | 54.8% | 708.8 s (1317) |
+| Verilog-AMS | VerA | vera 0.23.0 | 753 | 0 | 0 | 100.0% | 5.8 s (18) |
+| Verilog-AMS | OpenVAF-Reloaded | openvaf-r v24.0.3mob | 18 | 66 | 669 | 2.4% | 1.0 s (18) |
+| SPICE | ESPice | espice 0.20.0 (VerA 0.23.0 0bc0092b345e7b87977e7240660ce6767ea78367; backends: cpu) | 1034 | 218 | 31 | 80.6% | 56.5 s (341) |
+| SPICE | circuit-spice | circuit-spice f287cdca, built for x86-64-v3 | 751 | 110 | 422 | 58.5% | 18.7 s (341) |
+| SPICE | ngspice | ngspice-47, netlists by SPRack 0.9.3 | 718 | 252 | 313 | 56.0% | 55.2 s (341) |
+| SPICE | Xyce | Xyce Release 7.10.0-opensource, netlists by SPRack 0.9.3 | 498 | 74 | 711 | 38.8% | 121.0 s (341) |
+| SPICE | VACASK | VACASK d43049e, models by openvaf-r v24.0.3mob, netlists by SPRack 0.9.3 | 464 | 38 | 781 | 36.2% | 59.8 s (341) |
 
 </details>
 <!-- conformance:end -->
@@ -374,264 +374,282 @@ tools/scaling.sh && python3 tools/scaling.py results/scaling
 ```
 
 <!-- scaling:start -->
-Measured 2026-12-28 on AMD EPYC 9V74 80-Core Processor, 4 processors, 16 GB: every program on the same machine, one after another, one run at a time, one run each.
+Measured 2026-12-28 on Intel(R) Xeon(R) 6975P-C, 4 processors, 15 GB: every program on the same machine, one after another, one run at a time, one run each.
 
-- ESPice: espice espice 0.20.0 (VerA 0.23.0 0bc0092b345e7b87977e7240660ce6767ea78367; backends: cpu)
-- ngspice: ngspice-47
+- ESPice: espice 0.20.0 (VerA 0.23.0 0bc0092b345e7b87977e7240660ce6767ea78367; backends: cpu)
+- ngspice: ngspice-47, netlists by SPRack 0.9.3
 - Xyce: Xyce Release 7.10.0-opensource, netlists by SPRack 0.9.3
 - VACASK: VACASK d43049e, models by openvaf-r v24.0.3mob, netlists by SPRack 0.9.3
-- circuit-spice: circuit-spice 230f9ee8, built for x86-64-v3
+- circuit-spice: circuit-spice 0d8e62a7, built for x86-64-v3
 
-Seconds are the whole process, the reading of the deck too. A start alone costs, by the median `.op` of under 10 devices, ESPice 6 ms, ngspice 8 ms, Xyce 57 ms, VACASK 15 ms, circuit-spice 3 ms: to the left of 100 devices that is what one sees. Memory is the peak resident set. A full mark is a right answer, a hollow one a wrong answer, which is no speed; a deck without an answer has no mark and is counted under each picture. The large marks on a line are one circuit in several sizes (`tests/netlist/sized/`), the faint ones the rest of the suite.
+Seconds are the whole process, the reading of the deck too. A start alone costs, by the median `.op` of under 10 devices, ESPice 4 ms, ngspice 5 ms, Xyce 48 ms, VACASK 12 ms, circuit-spice 2 ms: to the left of 100 devices that is what one sees. Memory is the peak resident set. A full mark is a right answer, a hollow one a wrong answer, which is no speed; a deck without an answer has no mark and is counted under each picture. The large marks on a line are one circuit in several sizes (`tests/netlist/sized/`), the faint ones the rest of the suite. The dashed line is the same circuit with no two transistors alike: equal cells flatter whoever computes them together, and a real netlist has few.
 
 ![.op: seconds against devices](docs/scaling/op-time.svg)
 
-*.op, seconds, 220 decks. ESPice ran 194, 15 wrong, 7 without an answer, 26 not supported; ngspice ran 194, 2 wrong, 40 without an answer, 26 not supported; Xyce ran 143, 18 wrong, 0 without an answer, 77 not supported; VACASK ran 134, 5 wrong, 1 without an answer, 86 not supported; circuit-spice ran 194, 3 wrong, 33 without an answer, 26 not supported.*
+*.op, seconds, 222 decks. ESPice ran 190, 15 wrong, 1 without an answer, 32 not supported; ngspice ran 163, 2 wrong, 1 without an answer, 59 not supported; Xyce ran 145, 18 wrong, 0 without an answer, 77 not supported; VACASK ran 135, 5 wrong, 0 without an answer, 87 not supported; circuit-spice ran 171, 3 wrong, 8 without an answer, 51 not supported.*
 
 ![.op: peak of memory against devices](docs/scaling/op-memory.svg)
 
-*.op, memory, the same decks. ESPice ran 194, 15 wrong, 7 without an answer, 26 not supported; ngspice ran 194, 2 wrong, 40 without an answer, 26 not supported; Xyce ran 143, 18 wrong, 0 without an answer, 77 not supported; VACASK ran 134, 5 wrong, 1 without an answer, 86 not supported; circuit-spice ran 194, 3 wrong, 33 without an answer, 26 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 59 MiB, VACASK 19 MiB, circuit-spice 8 MiB.*
+*.op, memory, the same decks. ESPice ran 190, 15 wrong, 1 without an answer, 32 not supported; ngspice ran 163, 2 wrong, 1 without an answer, 59 not supported; Xyce ran 145, 18 wrong, 0 without an answer, 77 not supported; VACASK ran 135, 5 wrong, 0 without an answer, 87 not supported; circuit-spice ran 171, 3 wrong, 8 without an answer, 51 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 59 MiB, VACASK 19 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `op_power_grid_10` | 12 | 0.006, 16 | 0.008, 14 | 0.062, 61 | 0.015, 20 | 0.003, 10 |
-| `op_power_grid_100` | 94 | 0.007, 16 | 0.009, 14 | 0.067, 62 | 0.016, 20 | 0.003, 10 |
-| `op_power_grid_1000` | 946 | 0.019, 18 | 0.015, 17 | 0.106, 67 | 0.024, 24 | 0.004, 10 |
-| `op_power_grid_10000` | 9,922 | 0.067, 50 | 0.098, 40 | 0.544, 129 | 0.156, 63 | 0.014, 22 |
-| `op_power_grid_100000` | 98,178 | 0.810, 464 | 1.33, 273 | 6.00, 773 | 2.15, 450 | 0.134, 132 |
+| `op_power_grid_10` | 12 | 0.005, 16 | 0.007, 14 | 0.049, 61 | 0.014, 20 | 0.002, 11 |
+| `op_power_grid_100` | 94 | 0.005, 16 | 0.007, 14 | 0.049, 62 | 0.014, 20 | 0.002, 11 |
+| `op_power_grid_1000` | 946 | 0.008, 18 | 0.013, 17 | 0.073, 67 | 0.021, 24 | 0.003, 11 |
+| `op_power_grid_unlike_1000` | 946 | 0.016, 21 | 0.015, 17 | 0.078, 68 | 0.023, 24 | 0.006, 17 |
+| `op_power_grid_10000` | 9,922 | 0.055, 50 | 0.087, 40 | 0.374, 130 | 0.119, 63 | 0.012, 23 |
+| `op_power_grid_unlike_10000` | 9,922 | 0.119, 76 | 0.111, 47 | 0.450, 129 | 0.145, 64 | 0.040, 65 |
+| `op_power_grid_100000` | 98,178 | 0.726, 464 | 1.20, 274 | 4.35, 773 | 1.59, 450 | 0.125, 132 |
 
 </details>
 
 ![.dc: seconds against devices](docs/scaling/dc-time.svg)
 
-*.dc, seconds, 159 decks. ESPice ran 155, 9 wrong, 9 without an answer, 4 not supported; ngspice ran 155, 2 wrong, 32 without an answer, 4 not supported; Xyce ran 105, 17 wrong, 0 without an answer, 54 not supported; VACASK ran 101, 3 wrong, 0 without an answer, 58 not supported; circuit-spice ran 155, 3 wrong, 19 without an answer, 4 not supported.*
+*.dc, seconds, 161 decks. ESPice ran 155, 9 wrong, 7 without an answer, 6 not supported; ngspice ran 136, 3 wrong, 9 without an answer, 25 not supported; Xyce ran 107, 17 wrong, 0 without an answer, 54 not supported; VACASK ran 103, 3 wrong, 0 without an answer, 58 not supported; circuit-spice ran 140, 3 wrong, 2 without an answer, 21 not supported.*
 
 ![.dc: peak of memory against devices](docs/scaling/dc-memory.svg)
 
-*.dc, memory, the same decks. ESPice ran 155, 9 wrong, 9 without an answer, 4 not supported; ngspice ran 155, 2 wrong, 32 without an answer, 4 not supported; Xyce ran 105, 17 wrong, 0 without an answer, 54 not supported; VACASK ran 101, 3 wrong, 0 without an answer, 58 not supported; circuit-spice ran 155, 3 wrong, 19 without an answer, 4 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 59 MiB, VACASK 19 MiB, circuit-spice 8 MiB.*
+*.dc, memory, the same decks. ESPice ran 155, 9 wrong, 7 without an answer, 6 not supported; ngspice ran 136, 3 wrong, 9 without an answer, 25 not supported; Xyce ran 107, 17 wrong, 0 without an answer, 54 not supported; VACASK ran 103, 3 wrong, 0 without an answer, 58 not supported; circuit-spice ran 140, 3 wrong, 2 without an answer, 21 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, VACASK 19 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `dc_clock_tree_10` | 11 | 0.006, 16 | 0.010, 15 | 0.071, 62 | 0.016, 20 | 0.003, 10 |
-| `dc_clock_tree_100` | 104 | 0.011, 17 | 0.013, 15 | 0.068, 62 | 0.021, 20 | 0.004, 10 |
-| `dc_clock_tree_1000` | 1,034 | 0.051, 20 | 0.033, 18 | 0.137, 68 | 0.074, 27 | 0.006, 11 |
-| `dc_clock_tree_10000` | 10,334 | 0.466, 65 | 0.269, 56 | 1.26, 155 | 0.933, 98 | 0.027, 25 |
-| `dc_clock_tree_100000` | 103,334 | 3.94, 502 | 3.43, 439 | 13, 1035 | 11, 805 | 0.233, 147 |
+| `dc_clock_tree_10` | 11 | 0.005, 16 | 0.007, 14 | 0.051, 61 | 0.014, 20 | 0.002, 11 |
+| `dc_clock_tree_100` | 104 | 0.008, 17 | 0.009, 15 | 0.054, 62 | 0.017, 20 | 0.002, 11 |
+| `dc_clock_tree_1000` | 1,034 | 0.040, 20 | 0.028, 18 | 0.113, 68 | 0.061, 28 | 0.005, 11 |
+| `dc_clock_tree_unlike_1000` | 1,034 | 0.059, 30 | 0.031, 19 | 0.121, 71 | 0.064, 27 | 0.017, 23 |
+| `dc_clock_tree_10000` | 10,334 | 0.407, 65 | 0.230, 57 | 0.766, 155 | 0.572, 98 | 0.025, 26 |
+| `dc_clock_tree_unlike_10000` | 10,334 | 0.434, 137 | 0.277, 69 | 0.934, 159 | 0.569, 98 | 0.117, 109 |
+| `dc_clock_tree_100000` | 103,334 | 2.84, 502 | 2.83, 438 | 9.70, 1035 | 8.22, 805 | 0.223, 137 |
 
 </details>
 
 ![.ac: seconds against devices](docs/scaling/ac-time.svg)
 
-*.ac, seconds, 152 decks. ESPice ran 149, 16 wrong, 8 without an answer, 3 not supported; ngspice ran 149, 4 wrong, 31 without an answer, 3 not supported; Xyce ran 98, 7 wrong, 3 without an answer, 54 not supported; VACASK ran 96, 5 wrong, 2 without an answer, 56 not supported; circuit-spice ran 149, 3 wrong, 37 without an answer, 3 not supported.*
+*.ac, seconds, 154 decks. ESPice ran 150, 16 wrong, 7 without an answer, 4 not supported; ngspice ran 125, 4 wrong, 5 without an answer, 29 not supported; Xyce ran 99, 7 wrong, 2 without an answer, 55 not supported; VACASK ran 96, 5 wrong, 0 without an answer, 58 not supported; circuit-spice ran 126, 3 wrong, 12 without an answer, 28 not supported.*
 
 ![.ac: peak of memory against devices](docs/scaling/ac-memory.svg)
 
-*.ac, memory, the same decks. ESPice ran 149, 16 wrong, 8 without an answer, 3 not supported; ngspice ran 149, 4 wrong, 31 without an answer, 3 not supported; Xyce ran 98, 7 wrong, 3 without an answer, 54 not supported; VACASK ran 96, 5 wrong, 2 without an answer, 56 not supported; circuit-spice ran 149, 3 wrong, 37 without an answer, 3 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, VACASK 19 MiB, circuit-spice 8 MiB.*
+*.ac, memory, the same decks. ESPice ran 150, 16 wrong, 7 without an answer, 4 not supported; ngspice ran 125, 4 wrong, 5 without an answer, 29 not supported; Xyce ran 99, 7 wrong, 2 without an answer, 55 not supported; VACASK ran 96, 5 wrong, 0 without an answer, 58 not supported; circuit-spice ran 126, 3 wrong, 12 without an answer, 28 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, VACASK 19 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `ac_amplifier_10` | 12 | 0.006, 16 | 0.008, 14 | 0.058, 61 | 0.016, 20 | 0.003, 10 |
-| `ac_amplifier_100` | 108 | 0.007, 17 | 0.009, 14 | 0.060, 61 | 0.017, 20 | 0.027, 10 |
-| `ac_amplifier_1000` | 1,068 | 0.012, 19 | 0.015, 16 | 0.093, 67 | 0.027, 23 | 0.005, 15 |
-| `ac_amplifier_10000` | 10,668 | 0.082, 45 | 0.084, 31 | 0.592, 250 | 0.168, 56 | 0.015, 67 |
-| `ac_amplifier_100000` | 106,668 | 0.578, 286 | 1.29, 207 | no answer | 2.38, 379 | 0.108, 403 |
+| `ac_amplifier_10` | 12 | 0.004, 16 | 0.006, 14 | 0.049, 61 | 0.014, 20 | 0.002, 11 |
+| `ac_amplifier_100` | 108 | 0.005, 17 | 0.006, 14 | 0.050, 62 | 0.013, 20 | 0.002, 11 |
+| `ac_amplifier_1000` | 1,068 | 0.009, 19 | 0.011, 16 | 0.073, 67 | 0.021, 24 | 0.003, 16 |
+| `ac_amplifier_unlike_1000` | 1,068 | 0.014, 20 | 0.013, 17 | 0.080, 67 | 0.024, 24 | 0.006, 24 |
+| `ac_amplifier_10000` | 10,668 | 0.073, 45 | 0.078, 30 | 0.436, 250 | 0.127, 56 | 0.014, 64 |
+| `ac_amplifier_unlike_10000` | 10,668 | 0.096, 61 | 0.095, 36 | 0.477, 252 | 0.139, 57 | 0.033, 91 |
+| `ac_amplifier_100000` | 106,668 | 0.491, 286 | 1.08, 208 | no answer | 1.58, 378 | 0.108, 406 |
 
 </details>
 
 ![.tran: seconds against devices](docs/scaling/tran-time.svg)
 
-*.tran, seconds, 247 decks. ESPice ran 234, 11 wrong, 22 without an answer, 13 not supported; ngspice ran 232, 11 wrong, 69 without an answer, 15 not supported; Xyce ran 118, 12 wrong, 9 without an answer, 129 not supported; VACASK ran 85, 9 wrong, 1 without an answer, 162 not supported; circuit-spice ran 234, 10 wrong, 96 without an answer, 13 not supported.*
+*.tran, seconds, 249 decks. ESPice ran 231, 11 wrong, 17 without an answer, 18 not supported; ngspice ran 176, 12 wrong, 6 without an answer, 73 not supported; Xyce ran 120, 12 wrong, 9 without an answer, 129 not supported; VACASK ran 86, 9 wrong, 0 without an answer, 163 not supported; circuit-spice ran 170, 10 wrong, 30 without an answer, 79 not supported.*
 
 ![.tran: peak of memory against devices](docs/scaling/tran-memory.svg)
 
-*.tran, memory, the same decks. ESPice ran 234, 11 wrong, 22 without an answer, 13 not supported; ngspice ran 232, 11 wrong, 69 without an answer, 15 not supported; Xyce ran 118, 12 wrong, 9 without an answer, 129 not supported; VACASK ran 85, 9 wrong, 1 without an answer, 162 not supported; circuit-spice ran 234, 10 wrong, 96 without an answer, 13 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 57 MiB, VACASK 19 MiB, circuit-spice 8 MiB.*
+*.tran, memory, the same decks. ESPice ran 231, 11 wrong, 17 without an answer, 18 not supported; ngspice ran 176, 12 wrong, 6 without an answer, 73 not supported; Xyce ran 120, 12 wrong, 9 without an answer, 129 not supported; VACASK ran 86, 9 wrong, 0 without an answer, 163 not supported; circuit-spice ran 170, 10 wrong, 30 without an answer, 79 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 58 MiB, VACASK 20 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `tran_clock_tree_10` | 11 | 0.011, 16 | 0.040, 14 | 0.076, 62 | 0.019, 20 | 0.004, 10 |
-| `tran_clock_tree_100` | 104 | 0.059, 17 | 0.057, 15 | 0.118, 62 | 0.062, 21 | 0.011, 11 |
-| `tran_clock_tree_1000` | 1,034 | 0.532, 20 | 0.278, 18 | 0.529, 68 | 0.542, 28 | 0.051, 18 |
-| `tran_clock_tree_10000` | 10,334 | 4.86, 67 | 2.78, 54 | 7.87, 155 | 9.30, 103 | 0.332, 68 |
-| `tran_clock_tree_100000` | 103,334 | 40, 511 | 40, 439 | 78, 1038 | 99, 851 | 3.37, 507 |
+| `tran_clock_tree_10` | 11 | 0.009, 16 | 0.024, 14 | 0.055, 61 | 0.016, 20 | 0.003, 11 |
+| `tran_clock_tree_100` | 104 | 0.045, 17 | 0.051, 15 | 0.086, 62 | 0.047, 21 | 0.008, 11 |
+| `tran_clock_tree_1000` | 1,034 | 0.408, 20 | 0.292, 18 | 0.479, 68 | 0.461, 28 | 0.048, 18 |
+| `tran_clock_tree_unlike_1000` | 1,034 | 0.446, 30 | 0.283, 19 | 0.533, 71 | 0.463, 28 | 0.261, 28 |
+| `tran_clock_tree_10000` | 10,334 | 4.44, 67 | 2.23, 57 | 4.14, 156 | 5.15, 103 | 0.326, 72 |
+| `tran_clock_tree_unlike_10000` | 10,334 | 3.04, 137 | 2.33, 69 | 5.08, 159 | 5.20, 103 | 1.99, 154 |
+| `tran_clock_tree_100000` | 103,334 | 32, 511 | 34, 439 | 56, 1038 | 75, 851 | 2.82, 525 |
 
 </details>
 
 ![.tf: seconds against devices](docs/scaling/tf-time.svg)
 
-*.tf, seconds, 21 decks. ESPice ran 20, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 20, 1 wrong, 0 without an answer, 1 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 21 not supported; VACASK ran 20, 1 wrong, 0 without an answer, 1 not supported; circuit-spice ran 20, 1 wrong, 0 without an answer, 1 not supported.*
+*.tf, seconds, 23 decks. ESPice ran 22, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 22, 1 wrong, 0 without an answer, 1 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 23 not supported; VACASK ran 22, 1 wrong, 0 without an answer, 1 not supported; circuit-spice ran 22, 1 wrong, 0 without an answer, 1 not supported.*
 
 ![.tf: peak of memory against devices](docs/scaling/tf-memory.svg)
 
-*.tf, memory, the same decks. ESPice ran 20, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 20, 1 wrong, 0 without an answer, 1 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 21 not supported; VACASK ran 20, 1 wrong, 0 without an answer, 1 not supported; circuit-spice ran 20, 1 wrong, 0 without an answer, 1 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, VACASK 19 MiB, circuit-spice 8 MiB.*
+*.tf, memory, the same decks. ESPice ran 22, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 22, 1 wrong, 0 without an answer, 1 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 23 not supported; VACASK ran 22, 1 wrong, 0 without an answer, 1 not supported; circuit-spice ran 22, 1 wrong, 0 without an answer, 1 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, VACASK 19 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `tf_amplifier_10` | 12 | 0.006, 16 | 0.008, 14 | - | 0.016, 20 | 0.003, 10 |
-| `tf_amplifier_100` | 108 | 0.006, 16 | 0.009, 14 | - | 0.016, 20 | 0.003, 10 |
-| `tf_amplifier_1000` | 1,068 | 0.010, 18 | 0.013, 16 | - | 0.023, 23 | 0.004, 10 |
-| `tf_amplifier_10000` | 10,668 | 0.069, 35 | 0.069, 30 | - | 0.127, 52 | 0.011, 21 |
-| `tf_amplifier_100000` | 106,668 | 0.386, 205 | 0.836, 205 | - | 1.79, 335 | 0.061, 97 |
+| `tf_amplifier_10` | 12 | 0.005, 16 | 0.007, 14 | - | 0.014, 20 | 0.002, 11 |
+| `tf_amplifier_100` | 108 | 0.005, 16 | 0.007, 14 | - | 0.014, 20 | 0.002, 11 |
+| `tf_amplifier_1000` | 1,068 | 0.007, 18 | 0.011, 16 | - | 0.020, 23 | 0.003, 11 |
+| `tf_amplifier_unlike_1000` | 1,068 | 0.013, 19 | 0.012, 17 | - | 0.021, 23 | 0.005, 17 |
+| `tf_amplifier_10000` | 10,668 | 0.066, 35 | 0.059, 33 | - | 0.093, 52 | 0.008, 21 |
+| `tf_amplifier_unlike_10000` | 10,668 | 0.077, 56 | 0.076, 39 | - | 0.106, 52 | 0.027, 52 |
+| `tf_amplifier_100000` | 106,668 | 0.335, 205 | 0.674, 205 | - | 1.28, 335 | 0.057, 101 |
 
 </details>
 
 ![.sens: seconds against devices](docs/scaling/sens-time.svg)
 
-*.sens, seconds, 15 decks. ESPice ran 15, 0 wrong, 2 without an answer, 0 not supported; ngspice ran 15, 2 wrong, 0 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 15 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 15 not supported; circuit-spice ran 15, 0 wrong, 2 without an answer, 0 not supported.*
+*.sens, seconds, 15 decks. ESPice ran 15, 0 wrong, 2 without an answer, 0 not supported; ngspice ran 15, 2 wrong, 0 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 15 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 15 not supported; circuit-spice ran 14, 0 wrong, 1 without an answer, 1 not supported.*
 
 ![.sens: peak of memory against devices](docs/scaling/sens-memory.svg)
 
-*.sens, memory, the same decks. ESPice ran 15, 0 wrong, 2 without an answer, 0 not supported; ngspice ran 15, 2 wrong, 0 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 15 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 15 not supported; circuit-spice ran 15, 0 wrong, 2 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, circuit-spice 8 MiB.*
+*.sens, memory, the same decks. ESPice ran 15, 0 wrong, 2 without an answer, 0 not supported; ngspice ran 15, 2 wrong, 0 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 15 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 15 not supported; circuit-spice ran 14, 0 wrong, 1 without an answer, 1 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `sens_divider_10` | 13 | 0.006, 14 | 0.008, 14 | - | - | 0.003, 9 |
-| `sens_divider_100` | 103 | 0.007, 14 | 0.014, 15 | - | - | 0.003, 9 |
-| `sens_divider_1000` | 1,003 | 0.079, 16 | 0.331, 19 | - | - | 0.005, 25 |
-| `sens_divider_10000` | 10,003 | 6.89, 33 | 31, 71 | - | - | 0.172, 1559 |
+| `sens_divider_10` | 13 | 0.005, 14 | 0.006, 14 | - | - | 0.002, 9 |
+| `sens_divider_100` | 103 | 0.005, 15 | 0.012, 15 | - | - | 0.002, 9 |
+| `sens_divider_1000` | 1,003 | 0.071, 16 | 0.279, 19 | - | - | 0.002, 9 |
+| `sens_divider_10000` | 10,003 | 6.67, 33 | 32, 71 | - | - | 0.009, 26 |
 
 </details>
 
 ![.pz: seconds against devices](docs/scaling/pz-time.svg)
 
-*.pz, seconds, 29 decks. ESPice ran 29, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 29, 2 wrong, 19 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 29 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 29 not supported; circuit-spice ran 29, 1 wrong, 5 without an answer, 0 not supported.*
+*.pz, seconds, 29 decks. ESPice ran 29, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 29, 2 wrong, 18 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 29 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 29 not supported; circuit-spice ran 29, 1 wrong, 5 without an answer, 0 not supported.*
 
 ![.pz: peak of memory against devices](docs/scaling/pz-memory.svg)
 
-*.pz, memory, the same decks. ESPice ran 29, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 29, 2 wrong, 19 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 29 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 29 not supported; circuit-spice ran 29, 1 wrong, 5 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, circuit-spice 8 MiB.*
+*.pz, memory, the same decks. ESPice ran 29, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 29, 2 wrong, 18 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 29 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 29 not supported; circuit-spice ran 29, 1 wrong, 5 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `pz_rc_line_10` | 11 | 0.006, 15 | 0.008, 14 | - | - | 0.003, 9 |
-| `pz_rc_line_100` | 101 | 0.006, 15 | 0.011, 14 | - | - | 0.003, 9 |
-| `pz_rc_line_1000` | 1,001 | 0.143, 23 | wrong (0.085, 15) | - | - | wrong (0.013, 15) |
+| `pz_rc_line_10` | 11 | 0.005, 15 | 0.006, 14 | - | - | 0.002, 9 |
+| `pz_rc_line_100` | 101 | 0.005, 15 | 0.009, 14 | - | - | 0.002, 9 |
+| `pz_rc_line_1000` | 1,001 | 0.134, 23 | wrong (0.074, 15) | - | - | wrong (0.010, 15) |
 
 </details>
 
 ![.noise: seconds against devices](docs/scaling/noise-time.svg)
 
-*.noise, seconds, 73 decks. ESPice ran 69, 5 wrong, 3 without an answer, 4 not supported; ngspice ran 69, 2 wrong, 15 without an answer, 4 not supported; Xyce ran 42, 6 wrong, 1 without an answer, 31 not supported; VACASK ran 48, 13 wrong, 0 without an answer, 25 not supported; circuit-spice ran 69, 6 wrong, 13 without an answer, 4 not supported.*
+*.noise, seconds, 75 decks. ESPice ran 70, 5 wrong, 2 without an answer, 5 not supported; ngspice ran 57, 2 wrong, 0 without an answer, 18 not supported; Xyce ran 44, 6 wrong, 1 without an answer, 31 not supported; VACASK ran 50, 13 wrong, 0 without an answer, 25 not supported; circuit-spice ran 60, 6 wrong, 2 without an answer, 15 not supported.*
 
 ![.noise: peak of memory against devices](docs/scaling/noise-memory.svg)
 
-*.noise, memory, the same decks. ESPice ran 69, 5 wrong, 3 without an answer, 4 not supported; ngspice ran 69, 2 wrong, 15 without an answer, 4 not supported; Xyce ran 42, 6 wrong, 1 without an answer, 31 not supported; VACASK ran 48, 13 wrong, 0 without an answer, 25 not supported; circuit-spice ran 69, 6 wrong, 13 without an answer, 4 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, VACASK 19 MiB, circuit-spice 8 MiB.*
+*.noise, memory, the same decks. ESPice ran 70, 5 wrong, 2 without an answer, 5 not supported; ngspice ran 57, 2 wrong, 0 without an answer, 18 not supported; Xyce ran 44, 6 wrong, 1 without an answer, 31 not supported; VACASK ran 50, 13 wrong, 0 without an answer, 25 not supported; circuit-spice ran 60, 6 wrong, 2 without an answer, 15 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, VACASK 19 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `noise_amplifier_10` | 12 | 0.007, 16 | 0.009, 14 | 0.063, 61 | 0.015, 20 | 0.003, 10 |
-| `noise_amplifier_100` | 108 | 0.009, 17 | 0.009, 14 | 0.068, 62 | 0.017, 20 | 0.004, 11 |
-| `noise_amplifier_1000` | 1,068 | 0.027, 22 | 0.019, 16 | 0.111, 68 | 0.029, 24 | 0.010, 24 |
-| `noise_amplifier_10000` | 10,668 | 0.155, 77 | 0.128, 31 | 0.947, 260 | 0.206, 58 | 0.078, 125 |
-| `noise_amplifier_100000` | 106,668 | 1.30, 610 | 3.86, 184 | no answer | 3.38, 398 | 0.926, 1035 |
+| `noise_amplifier_10` | 12 | 0.005, 16 | 0.007, 15 | 0.050, 61 | 0.013, 20 | 0.002, 11 |
+| `noise_amplifier_100` | 108 | 0.007, 17 | 0.007, 14 | 0.051, 62 | 0.014, 20 | 0.002, 11 |
+| `noise_amplifier_1000` | 1,068 | 0.016, 22 | 0.015, 16 | 0.091, 68 | 0.024, 24 | 0.004, 17 |
+| `noise_amplifier_unlike_1000` | 1,068 | 0.023, 28 | 0.017, 17 | 0.095, 68 | 0.027, 24 | 0.007, 23 |
+| `noise_amplifier_10000` | 10,668 | 0.141, 77 | 0.135, 31 | 0.641, 260 | 0.164, 58 | 0.032, 66 |
+| `noise_amplifier_unlike_10000` | 10,668 | 0.173, 127 | 0.158, 36 | 0.672, 262 | 0.180, 59 | 0.053, 97 |
+| `noise_amplifier_100000` | 106,668 | 1.14, 608 | 4.11, 184 | no answer | 2.20, 398 | 0.388, 442 |
 
 </details>
 
 ![.disto: seconds against devices](docs/scaling/disto-time.svg)
 
-*.disto, seconds, 17 decks. ESPice ran 16, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 10, 0 wrong, 0 without an answer, 7 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 17 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 17 not supported; circuit-spice ran 16, 0 wrong, 16 without an answer, 1 not supported.*
+*.disto, seconds, 17 decks. ESPice ran 16, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 10, 0 wrong, 0 without an answer, 7 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 17 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 17 not supported; circuit-spice ran 0, 0 wrong, 0 without an answer, 17 not supported.*
 
 ![.disto: peak of memory against devices](docs/scaling/disto-memory.svg)
 
-*.disto, memory, the same decks. ESPice ran 16, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 10, 0 wrong, 0 without an answer, 7 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 17 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 17 not supported; circuit-spice ran 16, 0 wrong, 16 without an answer, 1 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB.*
+*.disto, memory, the same decks. ESPice ran 16, 0 wrong, 0 without an answer, 1 not supported; ngspice ran 10, 0 wrong, 0 without an answer, 7 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 17 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 17 not supported; circuit-spice ran 0, 0 wrong, 0 without an answer, 17 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB.*
 
 ![.sp: seconds against devices](docs/scaling/sp-time.svg)
 
-*.sp, seconds, 39 decks. ESPice ran 39, 0 wrong, 5 without an answer, 0 not supported; ngspice ran 38, 0 wrong, 22 without an answer, 1 not supported; Xyce ran 28, 1 wrong, 2 without an answer, 11 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 39 not supported; circuit-spice ran 39, 0 wrong, 12 without an answer, 0 not supported.*
+*.sp, seconds, 41 decks. ESPice ran 41, 0 wrong, 5 without an answer, 0 not supported; ngspice ran 32, 0 wrong, 14 without an answer, 9 not supported; Xyce ran 30, 1 wrong, 2 without an answer, 11 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 41 not supported; circuit-spice ran 33, 0 wrong, 4 without an answer, 8 not supported.*
 
 ![.sp: peak of memory against devices](docs/scaling/sp-memory.svg)
 
-*.sp, memory, the same decks. ESPice ran 39, 0 wrong, 5 without an answer, 0 not supported; ngspice ran 38, 0 wrong, 22 without an answer, 1 not supported; Xyce ran 28, 1 wrong, 2 without an answer, 11 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 39 not supported; circuit-spice ran 39, 0 wrong, 12 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 61 MiB, circuit-spice 8 MiB.*
+*.sp, memory, the same decks. ESPice ran 41, 0 wrong, 5 without an answer, 0 not supported; ngspice ran 32, 0 wrong, 14 without an answer, 9 not supported; Xyce ran 30, 1 wrong, 2 without an answer, 11 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 41 not supported; circuit-spice ran 33, 0 wrong, 4 without an answer, 8 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 61 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `sp_amplifier_10` | 14 | 0.006, 16 | 0.009, 14 | 0.067, 62 | - | 0.003, 10 |
-| `sp_amplifier_100` | 110 | 0.007, 17 | 0.009, 15 | 0.064, 62 | - | 0.004, 10 |
-| `sp_amplifier_1000` | 1,070 | 0.012, 19 | 0.015, 16 | 0.098, 67 | - | 0.006, 18 |
-| `sp_amplifier_10000` | 10,670 | 0.082, 45 | 0.089, 31 | 0.688, 250 | - | 0.019, 75 |
-| `sp_amplifier_100000` | 106,670 | 0.593, 288 | 1.76, 210 | no answer | - | 0.157, 474 |
+| `sp_amplifier_10` | 14 | 0.005, 16 | 0.007, 14 | 0.052, 62 | - | 0.002, 11 |
+| `sp_amplifier_100` | 110 | 0.005, 17 | 0.008, 14 | 0.052, 62 | - | 0.002, 11 |
+| `sp_amplifier_1000` | 1,070 | 0.009, 19 | 0.012, 16 | 0.083, 67 | - | 0.004, 18 |
+| `sp_amplifier_unlike_1000` | 1,070 | 0.015, 21 | 0.014, 17 | 0.084, 68 | - | 0.007, 24 |
+| `sp_amplifier_10000` | 10,670 | 0.075, 45 | 0.086, 31 | 0.502, 250 | - | 0.019, 75 |
+| `sp_amplifier_unlike_10000` | 10,670 | 0.098, 61 | 0.102, 37 | 0.525, 253 | - | 0.038, 107 |
+| `sp_amplifier_100000` | 106,670 | 0.522, 288 | 1.29, 210 | no answer | - | 0.175, 476 |
 
 </details>
 
 ![.four: seconds against devices](docs/scaling/four-time.svg)
 
-*.four, seconds, 20 decks. ESPice ran 20, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 20, 1 wrong, 1 without an answer, 0 not supported; Xyce ran 17, 0 wrong, 1 without an answer, 3 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 20 not supported; circuit-spice ran 20, 0 wrong, 0 without an answer, 0 not supported.*
+*.four, seconds, 22 decks. ESPice ran 22, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 22, 1 wrong, 0 without an answer, 0 not supported; Xyce ran 19, 0 wrong, 0 without an answer, 3 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 22 not supported; circuit-spice ran 22, 0 wrong, 0 without an answer, 0 not supported.*
 
 ![.four: peak of memory against devices](docs/scaling/four-memory.svg)
 
-*.four, memory, the same decks. ESPice ran 20, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 20, 1 wrong, 1 without an answer, 0 not supported; Xyce ran 17, 0 wrong, 1 without an answer, 3 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 20 not supported; circuit-spice ran 20, 0 wrong, 0 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, circuit-spice 8 MiB.*
+*.four, memory, the same decks. ESPice ran 22, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 22, 1 wrong, 0 without an answer, 0 not supported; Xyce ran 19, 0 wrong, 0 without an answer, 3 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 22 not supported; circuit-spice ran 22, 0 wrong, 0 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, ngspice 14 MiB, Xyce 60 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `four_amplifier_10` | 12 | 0.013, 16 | 0.112, 14 | 0.099, 61 | - | 0.006, 10 |
-| `four_amplifier_100` | 108 | 0.072, 17 | 0.136, 15 | 0.156, 61 | - | 0.013, 12 |
-| `four_amplifier_1000` | 1,068 | 0.680, 19 | 0.433, 16 | 0.773, 67 | - | 0.080, 26 |
-| `four_amplifier_10000` | 10,668 | 18, 48 | 3.35, 34 | 9.56, 114 | - | 0.615, 191 |
-| `four_amplifier_100000` | 106,668 | 40, 307 | no answer | no answer | - | 6.16, 1617 |
+| `four_amplifier_10` | 12 | 0.011, 16 | 0.055, 14 | 0.070, 61 | - | 0.004, 11 |
+| `four_amplifier_100` | 108 | 0.056, 17 | 0.119, 14 | 0.116, 62 | - | 0.012, 14 |
+| `four_amplifier_1000` | 1,068 | 0.532, 19 | 0.407, 16 | 0.610, 67 | - | 0.071, 27 |
+| `four_amplifier_unlike_1000` | 1,068 | 0.473, 23 | 0.412, 17 | 0.660, 67 | - | 0.124, 35 |
+| `four_amplifier_10000` | 10,668 | 18, 48 | 3.69, 34 | 7.23, 115 | - | 0.558, 192 |
+| `four_amplifier_unlike_10000` | 10,668 | 3.47, 80 | 3.65, 39 | 7.97, 117 | - | 3.04, 222 |
+| `four_amplifier_100000` | 106,668 | 31, 307 | 52, 210 | 86, 641 | - | 5.20, 1630 |
 
 </details>
 
 ![.fft: seconds against devices](docs/scaling/fft-time.svg)
 
-*.fft, seconds, 8 decks. ESPice ran 8, 6 wrong, 0 without an answer, 0 not supported; ngspice ran 8, 0 wrong, 8 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 2 without an answer, 0 not supported.*
+*.fft, seconds, 8 decks. ESPice ran 8, 6 wrong, 0 without an answer, 0 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 8 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 2 without an answer, 0 not supported.*
 
 ![.fft: peak of memory against devices](docs/scaling/fft-memory.svg)
 
-*.fft, memory, the same decks. ESPice ran 8, 6 wrong, 0 without an answer, 0 not supported; ngspice ran 8, 0 wrong, 8 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 2 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 16 MiB, circuit-spice 9 MiB.*
+*.fft, memory, the same decks. ESPice ran 8, 6 wrong, 0 without an answer, 0 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 8 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 2 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 16 MiB, circuit-spice 9 MiB.*
 
 ![.hb and .pss: seconds against devices](docs/scaling/periodic-time.svg)
 
-*.hb and .pss, seconds, 67 decks. ESPice ran 60, 3 wrong, 4 without an answer, 7 not supported; ngspice ran 62, 0 wrong, 62 without an answer, 5 not supported; Xyce ran 14, 3 wrong, 0 without an answer, 53 not supported; VACASK ran 14, 2 wrong, 0 without an answer, 53 not supported; circuit-spice ran 61, 0 wrong, 27 without an answer, 6 not supported.*
+*.hb and .pss, seconds, 69 decks. ESPice ran 62, 3 wrong, 4 without an answer, 7 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 69 not supported; Xyce ran 16, 3 wrong, 0 without an answer, 53 not supported; VACASK ran 16, 2 wrong, 0 without an answer, 53 not supported; circuit-spice ran 48, 0 wrong, 12 without an answer, 21 not supported.*
 
 ![.hb and .pss: peak of memory against devices](docs/scaling/periodic-memory.svg)
 
-*.hb and .pss, memory, the same decks. ESPice ran 60, 3 wrong, 4 without an answer, 7 not supported; ngspice ran 62, 0 wrong, 62 without an answer, 5 not supported; Xyce ran 14, 3 wrong, 0 without an answer, 53 not supported; VACASK ran 14, 2 wrong, 0 without an answer, 53 not supported; circuit-spice ran 61, 0 wrong, 27 without an answer, 6 not supported. The floor is the program itself, loaded: ESPice 14 MiB, Xyce 62 MiB, VACASK 20 MiB, circuit-spice 8 MiB.*
+*.hb and .pss, memory, the same decks. ESPice ran 62, 3 wrong, 4 without an answer, 7 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 69 not supported; Xyce ran 16, 3 wrong, 0 without an answer, 53 not supported; VACASK ran 16, 2 wrong, 0 without an answer, 53 not supported; circuit-spice ran 48, 0 wrong, 12 without an answer, 21 not supported. The floor is the program itself, loaded: ESPice 14 MiB, Xyce 62 MiB, VACASK 20 MiB, circuit-spice 9 MiB.*
 
 <details><summary>The decks of size: seconds, MiB</summary>
 
 | Deck | Devices | ESPice | ngspice | Xyce | VACASK | circuit-spice |
 |---|---:|---:|---:|---:|---:|---:|
-| `hb_amplifier_10` | 12 | 0.007, 16 | no answer | 0.072, 65 | 0.017, 21 | 0.005, 14 |
-| `hb_amplifier_100` | 108 | 0.011, 17 | no answer | 0.094, 69 | 0.035, 23 | 0.010, 18 |
-| `hb_amplifier_1000` | 1,068 | 0.051, 25 | no answer | 0.418, 116 | 0.239, 48 | 0.063, 35 |
-| `hb_amplifier_10000` | 10,668 | 0.386, 107 | no answer | 3.74, 596 | 3.81, 314 | 0.586, 184 |
-| `hb_amplifier_100000` | 106,668 | 3.50, 912 | no answer | wrong (49, 5435) | 45, 3156 | 6.28, 1465 |
+| `hb_amplifier_10` | 12 | 0.005, 16 | - | 0.057, 64 | 0.015, 21 | 0.003, 15 |
+| `hb_amplifier_100` | 108 | 0.008, 17 | - | 0.076, 69 | 0.030, 24 | 0.006, 19 |
+| `hb_amplifier_1000` | 1,068 | 0.038, 25 | - | 0.346, 116 | 0.214, 48 | 0.032, 36 |
+| `hb_amplifier_unlike_1000` | 1,068 | 0.045, 27 | - | 0.359, 116 | 0.229, 48 | 0.052, 40 |
+| `hb_amplifier_10000` | 10,668 | 0.336, 108 | - | 3.05, 596 | 2.97, 314 | 0.340, 183 |
+| `hb_amplifier_unlike_10000` | 10,668 | 0.354, 124 | - | 3.24, 597 | 4.97, 371 | 0.424, 208 |
+| `hb_amplifier_100000` | 106,668 | 3.22, 912 | - | wrong (42, 5435) | 43, 3156 | 3.59, 1465 |
 
 </details>
 
 ![.pnoise: seconds against devices](docs/scaling/pnoise-time.svg)
 
-*.pnoise, seconds, 8 decks. ESPice ran 8, 7 wrong, 0 without an answer, 0 not supported; ngspice ran 8, 0 wrong, 8 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 0 without an answer, 0 not supported.*
+*.pnoise, seconds, 8 decks. ESPice ran 8, 7 wrong, 0 without an answer, 0 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 8 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 0 without an answer, 0 not supported.*
 
 ![.pnoise: peak of memory against devices](docs/scaling/pnoise-memory.svg)
 
-*.pnoise, memory, the same decks. ESPice ran 8, 7 wrong, 0 without an answer, 0 not supported; ngspice ran 8, 0 wrong, 8 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 0 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, circuit-spice 13 MiB.*
+*.pnoise, memory, the same decks. ESPice ran 8, 7 wrong, 0 without an answer, 0 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 8 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 8 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 8 not supported; circuit-spice ran 8, 0 wrong, 0 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, circuit-spice 13 MiB.*
 
 ![.mc: seconds against devices](docs/scaling/mc-time.svg)
 
-*.mc, seconds, 10 decks. ESPice ran 10, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 10, 0 wrong, 10 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 10 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 10 not supported; circuit-spice ran 10, 0 wrong, 0 without an answer, 0 not supported.*
+*.mc, seconds, 10 decks. ESPice ran 10, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 10 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 10 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 10 not supported; circuit-spice ran 10, 0 wrong, 0 without an answer, 0 not supported.*
 
 ![.mc: peak of memory against devices](docs/scaling/mc-memory.svg)
 
-*.mc, memory, the same decks. ESPice ran 10, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 10, 0 wrong, 10 without an answer, 0 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 10 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 10 not supported; circuit-spice ran 10, 0 wrong, 0 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, circuit-spice 8 MiB.*
+*.mc, memory, the same decks. ESPice ran 10, 0 wrong, 0 without an answer, 0 not supported; ngspice ran 0, 0 wrong, 0 without an answer, 10 not supported; Xyce ran 0, 0 wrong, 0 without an answer, 10 not supported; VACASK ran 0, 0 wrong, 0 without an answer, 10 not supported; circuit-spice ran 10, 0 wrong, 0 without an answer, 0 not supported. The floor is the program itself, loaded: ESPice 14 MiB, circuit-spice 9 MiB.*
 
 No chart, for fewer than two of these programs have a right answer there: .stb, .pac.
 <!-- scaling:end -->

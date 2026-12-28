@@ -6,28 +6,28 @@
 <rect class="f" x="94" y="38" width="12" height="12" rx="3"/><text class="m" x="112" y="48">Failed</text>
 <rect class="trk" x="172" y="38" width="12" height="12" rx="3"/><text class="m" x="190" y="48">Not supported</text>
 <text x="16" y="77">ESPice</text>
-<rect class="trk" x="150" y="64" width="430" height="18" rx="4"><title>2 not supported</title></rect>
-<rect class="p" x="150.0" y="64" width="344.0" height="18" rx="4"><title>1018 passed (80.5%)</title></rect>
-<rect class="f" x="496.0" y="64" width="81.3" height="18" rx="4"><title>245 failed (19.4%)</title></rect>
-<text x="592" y="77"><tspan font-weight="600">80.5%</tspan><tspan class="m"> 1018 / 1265</tspan></text>
+<rect class="trk" x="150" y="64" width="430" height="18" rx="4"><title>31 not supported</title></rect>
+<rect class="p" x="150.0" y="64" width="344.5" height="18" rx="4"><title>1034 passed (80.6%)</title></rect>
+<rect class="f" x="496.5" y="64" width="71.1" height="18" rx="4"><title>218 failed (17.0%)</title></rect>
+<text x="592" y="77"><tspan font-weight="600">80.6%</tspan><tspan class="m"> 1034 / 1283</tspan></text>
 <text x="16" y="111">circuit-spice</text>
-<rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>179 not supported</title></rect>
-<rect class="p" x="150.0" y="98" width="247.2" height="18" rx="4"><title>733 passed (57.9%)</title></rect>
-<rect class="f" x="399.2" y="98" width="118.0" height="18" rx="4"><title>353 failed (27.9%)</title></rect>
-<text x="592" y="111"><tspan font-weight="600">57.9%</tspan><tspan class="m"> 733 / 1265</tspan></text>
+<rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>422 not supported</title></rect>
+<rect class="p" x="150.0" y="98" width="249.7" height="18" rx="4"><title>751 passed (58.5%)</title></rect>
+<rect class="f" x="401.7" y="98" width="34.9" height="18" rx="4"><title>110 failed (8.6%)</title></rect>
+<text x="592" y="111"><tspan font-weight="600">58.5%</tspan><tspan class="m"> 751 / 1283</tspan></text>
 <text x="16" y="145">ngspice</text>
-<rect class="trk" x="150" y="132" width="430" height="18" rx="4"><title>2 not supported</title></rect>
-<rect class="p" x="150.0" y="132" width="237.3" height="18" rx="4"><title>704 passed (55.7%)</title></rect>
-<rect class="f" x="389.3" y="132" width="188.0" height="18" rx="4"><title>559 failed (44.2%)</title></rect>
-<text x="592" y="145"><tspan font-weight="600">55.7%</tspan><tspan class="m"> 704 / 1265</tspan></text>
+<rect class="trk" x="150" y="132" width="430" height="18" rx="4"><title>313 not supported</title></rect>
+<rect class="p" x="150.0" y="132" width="238.6" height="18" rx="4"><title>718 passed (56.0%)</title></rect>
+<rect class="f" x="390.6" y="132" width="82.5" height="18" rx="4"><title>252 failed (19.6%)</title></rect>
+<text x="592" y="145"><tspan font-weight="600">56.0%</tspan><tspan class="m"> 718 / 1283</tspan></text>
 <text x="16" y="179">Xyce</text>
-<rect class="trk" x="150" y="166" width="430" height="18" rx="4"><title>708 not supported</title></rect>
-<rect class="p" x="150.0" y="166" width="161.8" height="18" rx="4"><title>482 passed (38.1%)</title></rect>
-<rect class="f" x="313.8" y="166" width="23.5" height="18" rx="4"><title>75 failed (5.9%)</title></rect>
-<text x="592" y="179"><tspan font-weight="600">38.1%</tspan><tspan class="m"> 482 / 1265</tspan></text>
+<rect class="trk" x="150" y="166" width="430" height="18" rx="4"><title>711 not supported</title></rect>
+<rect class="p" x="150.0" y="166" width="164.9" height="18" rx="4"><title>498 passed (38.8%)</title></rect>
+<rect class="f" x="316.9" y="166" width="22.8" height="18" rx="4"><title>74 failed (5.8%)</title></rect>
+<text x="592" y="179"><tspan font-weight="600">38.8%</tspan><tspan class="m"> 498 / 1283</tspan></text>
 <text x="16" y="213">VACASK</text>
-<rect class="trk" x="150" y="200" width="430" height="18" rx="4"><title>773 not supported</title></rect>
-<rect class="p" x="150.0" y="200" width="151.0" height="18" rx="4"><title>450 passed (35.6%)</title></rect>
-<rect class="f" x="303.0" y="200" width="12.3" height="18" rx="4"><title>42 failed (3.3%)</title></rect>
-<text x="592" y="213"><tspan font-weight="600">35.6%</tspan><tspan class="m"> 450 / 1265</tspan></text>
+<rect class="trk" x="150" y="200" width="430" height="18" rx="4"><title>781 not supported</title></rect>
+<rect class="p" x="150.0" y="200" width="153.5" height="18" rx="4"><title>464 passed (36.2%)</title></rect>
+<rect class="f" x="305.5" y="200" width="10.7" height="18" rx="4"><title>38 failed (3.0%)</title></rect>
+<text x="592" y="213"><tspan font-weight="600">36.2%</tspan><tspan class="m"> 464 / 1283</tspan></text>
 </svg>

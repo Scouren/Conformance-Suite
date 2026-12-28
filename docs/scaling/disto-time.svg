@@ -6,35 +6,35 @@
 <path class="f2" d="M156.5 37.0l5.0 9.0h-9.9z"/><text class="m" x="166.5" y="47">Xyce</text>
 <path class="f3" d="M207.4 36.4l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/><text class="m" x="217.4" y="47">VACASK</text>
 <path class="f4" d="M278.7 37.0h3.4v3.2h3.2v3.4h-3.2v3.2h-3.4v-3.2h-3.2v-3.4h3.2z"/><text class="m" x="290.4" y="47">circuit-spice</text>
-<path class="g" d="M46 232.0H378"/><text class="m" x="40" y="236.0" text-anchor="end">0.01</text>
-<path class="g" d="M46 94.1H378"/><text class="m" x="40" y="98.1" text-anchor="end">0.1</text>
+<path class="g" d="M46 219.2H378"/><text class="m" x="40" y="223.2" text-anchor="end">0.01</text>
+<path class="g" d="M46 81.3H378"/><text class="m" x="40" y="85.3" text-anchor="end">0.1</text>
 <path class="g" d="M72.6 62V290"/><text class="m" x="72.6" y="307" text-anchor="middle">1</text>
 <path class="g" d="M346.8 62V290"/><text class="m" x="346.8" y="307" text-anchor="middle">10</text>
 <text class="m" x="212.0" y="323" text-anchor="middle">devices</text>
-<path class="f0 d" d="M259.6 261.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bench_disto_bjt_ce: 5 devices, 0.0061 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 263.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bench_disto_diode_clipper: 3 devices, 0.0059 s, 15 MiB</title></path>
-<path class="f0 d" d="M233.0 261.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bench_disto_mos_cs: 4 devices, 0.0061 s, 15 MiB</title></path>
-<path class="f0 d" d="M259.6 261.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bjt_caps: 5 devices, 0.0061 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 263.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_0p001: 3 devices, 0.0059 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 263.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_0p002: 3 devices, 0.0059 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 262.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_0p01: 3 devices, 0.006 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 261.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_cap: 3 devices, 0.0061 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 263.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/linear_divider_0p001: 3 devices, 0.0059 s, 14 MiB</title></path>
-<path class="f0 d" d="M198.8 265.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/linear_divider_0p01: 3 devices, 0.0057 s, 14 MiB</title></path>
-<path class="f0 d" d="M198.8 263.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/linear_divider_0p1: 3 devices, 0.0059 s, 14 MiB</title></path>
-<path class="f0 d" d="M259.6 257.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_bjt_caps: 5 devices, 0.0065 s, 15 MiB</title></path>
-<path class="f0 d" d="M259.6 258.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_bjt_ce: 5 devices, 0.0064 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 261.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_diode: 3 devices, 0.0061 s, 15 MiB</title></path>
-<path class="f0 d" d="M198.8 261.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_diode_cap: 3 devices, 0.0061 s, 15 MiB</title></path>
-<path class="f0 d" d="M233.0 262.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_diode_rc: 4 devices, 0.006 s, 15 MiB</title></path>
-<path class="f1 d" d="M261.2 244.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bench_disto_bjt_ce: 5 devices, 0.0079 s, 14 MiB</title></path>
-<path class="f1 d" d="M200.4 244.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bench_disto_diode_clipper: 3 devices, 0.0079 s, 14 MiB</title></path>
-<path class="f1 d" d="M234.6 242.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bench_disto_mos_cs: 4 devices, 0.0082 s, 14 MiB</title></path>
-<path class="f1 d" d="M261.2 244.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bjt_caps: 5 devices, 0.0079 s, 14 MiB</title></path>
-<path class="f1 d" d="M200.4 245.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/diode_cap: 3 devices, 0.0078 s, 14 MiB</title></path>
-<path class="f1 d" d="M261.2 244.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_bjt_caps: 5 devices, 0.0079 s, 14 MiB</title></path>
-<path class="f1 d" d="M261.2 243.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_bjt_ce: 5 devices, 0.008 s, 14 MiB</title></path>
-<path class="f1 d" d="M200.4 244.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_diode: 3 devices, 0.0079 s, 14 MiB</title></path>
-<path class="f1 d" d="M200.4 244.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_diode_cap: 3 devices, 0.0079 s, 14 MiB</title></path>
-<path class="f1 d" d="M234.6 243.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_diode_rc: 4 devices, 0.008 s, 14 MiB</title></path>
+<path class="f0 d" d="M259.6 261.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bench_disto_bjt_ce: 5 devices, 0.0049 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 263.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bench_disto_diode_clipper: 3 devices, 0.0048 s, 15 MiB</title></path>
+<path class="f0 d" d="M233.0 261.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bench_disto_mos_cs: 4 devices, 0.0049 s, 15 MiB</title></path>
+<path class="f0 d" d="M259.6 261.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/bjt_caps: 5 devices, 0.0049 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 265.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_0p001: 3 devices, 0.0046 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 265.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_0p002: 3 devices, 0.0046 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 263.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_0p01: 3 devices, 0.0048 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 252.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/diode_cap: 3 devices, 0.0057 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 264.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/linear_divider_0p001: 3 devices, 0.0047 s, 14 MiB</title></path>
+<path class="f0 d" d="M198.8 264.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/linear_divider_0p01: 3 devices, 0.0047 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 265.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/linear_divider_0p1: 3 devices, 0.0046 s, 14 MiB</title></path>
+<path class="f0 d" d="M259.6 259.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_bjt_caps: 5 devices, 0.0051 s, 15 MiB</title></path>
+<path class="f0 d" d="M259.6 257.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_bjt_ce: 5 devices, 0.0053 s, 16 MiB</title></path>
+<path class="f0 d" d="M198.8 260.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_diode: 3 devices, 0.005 s, 15 MiB</title></path>
+<path class="f0 d" d="M198.8 261.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_diode_cap: 3 devices, 0.0049 s, 15 MiB</title></path>
+<path class="f0 d" d="M233.0 261.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, disto/two_tone_diode_rc: 4 devices, 0.0049 s, 15 MiB</title></path>
+<path class="f1 d" d="M261.2 254.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bench_disto_bjt_ce: 5 devices, 0.0054 s, 14 MiB</title></path>
+<path class="f1 d" d="M200.4 256.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bench_disto_diode_clipper: 3 devices, 0.0052 s, 14 MiB</title></path>
+<path class="f1 d" d="M234.6 259.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bench_disto_mos_cs: 4 devices, 0.005 s, 14 MiB</title></path>
+<path class="f1 d" d="M261.2 260.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/bjt_caps: 5 devices, 0.0049 s, 14 MiB</title></path>
+<path class="f1 d" d="M200.4 264.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/diode_cap: 3 devices, 0.0046 s, 14 MiB</title></path>
+<path class="f1 d" d="M261.2 262.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_bjt_caps: 5 devices, 0.0047 s, 14 MiB</title></path>
+<path class="f1 d" d="M261.2 260.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_bjt_ce: 5 devices, 0.0049 s, 14 MiB</title></path>
+<path class="f1 d" d="M200.4 262.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_diode: 3 devices, 0.0047 s, 14 MiB</title></path>
+<path class="f1 d" d="M200.4 262.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_diode_cap: 3 devices, 0.0047 s, 14 MiB</title></path>
+<path class="f1 d" d="M234.6 261.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, disto/two_tone_diode_rc: 4 devices, 0.0048 s, 14 MiB</title></path>
 </svg>
