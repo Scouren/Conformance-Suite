@@ -362,7 +362,7 @@ runs the large decks with both its solvers and counts with the faster right
 answer. circuit-spice and VACASK's models are compiled for the processor's vector
 units, the others for any x86-64. All run at the deck's own tolerances (`reltol=1e-3` in the decks of size). One `reltol` is not one accuracy:
 two right answers may still differ by the deck's tolerance, and a program may be
-faster for being nearer to it. Since its commit 1cc14f34 (29 December 2026)
+faster for being nearer to it. Since its commit 6951aa25 (28 December 2026)
 circuit-spice finds the equal parts of a deck and computes each kind once. In the
 decks of size nearly all cells are alike, so its full lines there show how fast it
 reads and writes a deck more than how fast it solves one: compare it by the dashed
