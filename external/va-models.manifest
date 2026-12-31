@@ -13,10 +13,10 @@ verilog-a	compile	angelov/vacode/angelov.va
 verilog-a	compile	angelov/vacode/angelov_gan.va
 verilog-a	reject	bsim4/vacode/bsim4.va	-	LRM=VAMS-2023 2.7 (VD-021) (forbids it; suite issue #1)
 verilog-a	compile	bsim6/vacode/BSIM6.1.1.va
-verilog-a	compile	bsim6/vacode/bsim6.0.va
-verilog-a	compile	bsimbulk/vacode/bsimbulk.va
-verilog-a	compile	bsimbulk/vacode/bsimbulk106.va
-verilog-a	compile	bsimbulk/vacode/bsimbulk107.va
+verilog-a	reject	bsim6/vacode/bsim6.0.va	-	LRM=VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+verilog-a	reject	bsimbulk/vacode/bsimbulk.va	-	LRM=VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+verilog-a	reject	bsimbulk/vacode/bsimbulk106.va	-	LRM=VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+verilog-a	reject	bsimbulk/vacode/bsimbulk107.va	-	LRM=VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
 verilog-a	compile	bsimcmg/vacode/bsimcmg.va
 verilog-a	compile	bsimcmg/vacode110/bsimcmg.va
 verilog-a	compile	bsimcmg/vacode111/bsimcmg.va

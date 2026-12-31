@@ -2,7 +2,7 @@
 // capabilities available in the C language", so C (C11 7.21.6.1) fixes what
 // each spelling produces; the integer conversions share the same
 // `%[flags][width][.precision]` prefix. Pinned through §9.5.3 $sformat plus a
-// string comparison, exactly as display_argument_runs.va does — the
+// string comparison — the
 // formatted text is the assertion, and every want below is derived by hand
 // from C's printf:
 //

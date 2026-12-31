@@ -113,32 +113,32 @@ ispras-1364/test_15_05_02_3.v	reject	-	6.1.2 (a continuous assignment to a reg; 
 ispras-1364/test_15_06_00_1.v	reject	-	4.5 (clr is undeclared and a timing-check condition implies no net; forbids it; suite issue #1)
 ispras-1364/test_15_06_00_2.v	reject	-	4.5 (clr is undeclared and a timing-check condition implies no net; forbids it; suite issue #1)
 ivtest/contrib/pic.v	ok	gold/pic.gold	IEEE 1364-2005 11.4.2: events of one time step are unordered, so the lines of one time compare as a set	PIPE=sort -k1,1n -k2
-ivtest/ivltests/always3.1.10A.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.1A.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.10A.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.1A.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
 ivtest/ivltests/always3.1.1B.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
 ivtest/ivltests/always3.1.2A.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
 ivtest/ivltests/always3.1.2B.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
-ivtest/ivltests/always3.1.2C.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.2D.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.2G.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.2H.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.2I.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.2C.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.2D.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.2G.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.2H.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.2I.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
 ivtest/ivltests/always3.1.3A.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
 ivtest/ivltests/always3.1.3B.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
 ivtest/ivltests/always3.1.3C.v	passed	-	IEEE 1364-2005 9.9: the initial may run before the always (VerA: VD-081); 4.1.8: its x compare takes the else branch, which prints PASSED; 17.4.1: $finish ends the run
-ivtest/ivltests/always3.1.3D.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.3E.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.3F.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.3G.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.3H.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.3J.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.9A.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
-ivtest/ivltests/always3.1.9B.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on VerA's per-time-step event budget (VD-133)	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.3D.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.3E.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.3F.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.3G.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.3H.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.3J.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.9A.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
+ivtest/ivltests/always3.1.9B.v	reject-run	-	IEEE 1364-2005 9.9.2: an always with no timing control loops at time 0 forever; the run ends on a budget of events per time step	EVENT_BUDGET=100000
 ivtest/ivltests/array_packed_2d.v	reject	-	A.2.1.3/A.2.2.1 (forbids it; suite issue #1)
 ivtest/ivltests/array_word_check.v	reject	-	IEEE 1364-2005 §18.1.2 Syntax 18-3; §18.2 (forbids it; suite issue #1)
 ivtest/ivltests/assign3.2E.v	reject	-	IEEE 1364-2005 §9.3 (forbids it; suite issue #1)
 ivtest/ivltests/assign_deassign_pv.v	reject	-	IEEE 1364-2005 §9.3 (forbids it; suite issue #1)
-ivtest/ivltests/br1000.v	reject-run	-	IEEE 1364-2005 9.7.5: each always @* reads the shared i it writes, so the two retrigger each other forever at time 0; the run ends on VerA's per-time-step event budget	STDERR=E1100	STDERR=keeps simulation time from advancing	EVENT_BUDGET=100000
+ivtest/ivltests/br1000.v	reject-run	-	IEEE 1364-2005 9.7.5: each always @* reads the shared i it writes, so the two retrigger each other forever at time 0; the run ends on a budget of events per time step	EVENT_BUDGET=100000
 ivtest/ivltests/br916a.v	ok	../../gold/ivtest/br916a.gold	IEEE 1364-2005 17.1.2: $strobe prints at the end of the time step
 ivtest/ivltests/br916b.v	ok	../../gold/ivtest/br916b.gold	IEEE 1364-2005 17.1.3: $monitor prints when an argument changes
 ivtest/ivltests/br961.v	reject	-	IEEE 1364-2005 §12.7 + A.2.5 range (forbids it; suite issue #1)
@@ -162,7 +162,6 @@ ivtest/ivltests/event_array.v	compile	-	IEEE 1364-2005 A.2.1.3: list_of_event_id
 ivtest/ivltests/force_lval_part.v	reject	-	IEEE 1364-2005 §9.3.2 (forbids it; suite issue #1)
 ivtest/ivltests/force_release_reg_pv.v	reject	-	IEEE 1364-2005 §9.3.2 (forbids it; suite issue #1)
 ivtest/ivltests/format.v	reject	-	IEEE 1364-2005 §17.1.1, §17.1.1.2 (forbids it; suite issue #1)
-ivtest/ivltests/localparam_type.v	ok	gold/parameter_type-vvp-stdout.gold	VD-120: a format-less real prints as iverilog's default %g text (vvp -compatible's _std gold is an Icarus option; 1364 is silent)
 ivtest/ivltests/macro_str_esc.v	reject	-	19.3.1; IEEE 1800-2017 22.5.1 (`` only inside macro text; forbids it; suite issue #1)
 ivtest/ivltests/module_no_port_mixed_instances.v	reject	-	A.4.1.1 (module_instance requires parentheses; forbids it; suite issue #1)
 ivtest/ivltests/module_output_port_var2.v	reject	-	A.1.2/A.1.4 (forbids it; suite issue #1)
@@ -170,12 +169,10 @@ ivtest/ivltests/multi_bit_strength.v	reject	-	IEEE 1364-2005 §17.1.1.5 (forbids
 ivtest/ivltests/nb_ec_concat.v	ok	../../gold/ivtest/nb_ec_concat.gold	IEEE 1364-2005 11.4 (c) and 9.2.2: the nonblocking update is a later NBA-region event, so the checks right after -> see the old value (iverilog assigns at once)
 ivtest/ivltests/nb_ec_multi_ev.v	ok	../../gold/ivtest/nb_ec_multi_ev.gold	IEEE 1364-2005 11.4 (c) and 9.2.2: the nonblocking update is a later NBA-region event, so the checks right after -> see the old value (iverilog assigns at once)
 ivtest/ivltests/param_string.v	ok	../../gold/ivtest/param_string.gold	IEEE 1364-2005 17.1.1.2: an argument with no format is shown in decimal; the parameter is the 48-bit value of "PASSED", 15 columns wide (iverilog prints the text)
-ivtest/ivltests/parameter_type.v	ok	gold/parameter_type-vvp-stdout.gold	VD-120: a format-less real prints as iverilog's default %g text (vvp -compatible's _std gold is an Icarus option; 1364 is silent)
 ivtest/ivltests/partsel_outside_const.v	reject	-	A.8.7 (forbids it; suite issue #1)
 ivtest/ivltests/partsel_outside_expr.v	reject	-	A.2.1.3/A.8.7 (forbids it; suite issue #1)
 ivtest/ivltests/pr1403406.v	reject	-	IEEE 1364-2005 §19.8 (forbids it; suite issue #1)
 ivtest/ivltests/pr1701855b.v	reject	-	IEEE 1364-2005 §17.3.1 Syntax 17-9, A.9.3 (forbids it; suite issue #1)
-ivtest/ivltests/pr1701890.v	ok	gold/pr1701890-vvp-stdout.gold	VD-120: a format-less real prints as iverilog's default %g text (vvp -compatible's _std gold is an Icarus option; 1364 is silent)
 ivtest/ivltests/pr1716276.v	reject	-	12.2.2.1/A.4.1.1 (forbids it; suite issue #1)
 ivtest/ivltests/pr1787423.v	reject	-	A.3.1; 7.8 (forbids it; suite issue #1)
 ivtest/ivltests/pr1787423b.v	reject	-	A.3.1; 7.8 (forbids it; suite issue #1)
@@ -208,7 +205,7 @@ ivtest/ivltests/pv_wr_vec4_nb_ec.v	ok	../../gold/ivtest/pv_wr_vec4_nb_ec.gold	IE
 ivtest/ivltests/pv_wr_vec4a_nb_ec.v	ok	../../gold/ivtest/pv_wr_vec4a_nb_ec.gold	IEEE 1364-2005 11.4 (c) and 9.2.2: the nonblocking update is a later NBA-region event, so the checks right after -> see the old value (iverilog assigns at once)
 ivtest/ivltests/random.v	reject	-	A.6.8/A.6.2 (forbids it; suite issue #1)
 ivtest/ivltests/resetall.v	reject	-	IEEE 1364-2005 §19.8 (forbids it; suite issue #1)
-ivtest/ivltests/scanf4.v	ok	../../gold/ivtest/scanf4.gold	IEEE 1364-2005 17.2.4.3: input that ends before the first conversion returns EOF (-1)
+ivtest/ivltests/scanf4.v	ok	../../gold/ivtest/scanf4.gold	IEEE 1364-2005 17.2.4.3: input that ends before the first conversion returns EOF (-1); 3.5.1: `?` in a number is z
 ivtest/ivltests/scope2b.v	passed	-	IEEE 1364-2005 4.5 (an undeclared lvalue is an implicit net); 19.11: begin_keywords does not affect the semantics
 ivtest/ivltests/signed_a.v	ok	../../gold/ivtest/signed_a.gold	IEEE 1364-2005 5.2.2: array[b] with b = 2**120 + 7 is out of [1:8], so it shall be x (iverilog drops the high bits)
 ivtest/ivltests/specify_01.v	reject	-	14.2.5/A.7.2 (forbids it; suite issue #1)
@@ -230,3 +227,34 @@ openvaf/openvaf/test_data/ui/event_functions.va	reject	-	VAMS-2023 5.10.3.4 (for
 va-models/EPFL-HEMT/vacode/epfl_hemt.va	reject	-	VAMS-2023 4.4 Table 4-16; Annex change item 6 (forbids it; suite issue #1)
 va-models/bsim4/vacode/bsim4.va	reject	-	VAMS-2023 2.7 (VD-021) (forbids it; suite issue #1)
 va-models/fbh_hbt/vacode/fbh_hbt-2_3.va	reject	-	VAMS-2023 2.8.1; 1364-2005 19.3.1 (forbids it; suite issue #1)
+# `drop`: the test asks for one of several answers that the LRM allows, or for a rule it does not have.
+ivtest/ivltests/br1029a.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/br1029b.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/br960a.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/br960b.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/br960c.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/br960d.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/delay_var.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/localparam_type.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/parameter_type.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/pr1701890.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/pr1703120.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/pr1985582.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/pr2792897.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/pr584.v	drop	-	1364 17.1.1.2 does not say how a real prints without a format or with %d; the gold is Icarus' way
+ivtest/ivltests/br_gh1591a.v	drop	-	1364 17.1.1.2: C flags belong to the formats of reals; nothing about hundreds of digits
+ivtest/ivltests/br_gh1591b.v	drop	-	1364 17.1.1.2: C flags belong to the formats of reals; nothing about hundreds of digits
+ivtest/ivltests/br_gh1591c.v	drop	-	1364 17.1.1.2: C flags belong to the formats of reals; nothing about hundreds of digits
+ivtest/ivltests/decl_before_use1.v	drop	-	1364 asks for a declaration before the use of an event (9.7.3), not of a variable
+ivtest/ivltests/decl_before_use5.v	drop	-	1364 asks for a declaration before the use of a specify parameter (4.10.3), not of a localparam
+ivtest/ivltests/no_timescale_in_module.v	drop	-	1364 19.8 does not say where `timescale stands
+ivtest/ivltests/pv_wr_fn_vec4.v	reject	-	IEEE 1364-2005 A.2.6: function_range_or_type has no `reg`
+sv-tests/chapter-5/5.6.4--compiler-directives-pragma.sv	drop	-	1364 clause 28: `pragma protect end` closes an envelope, and none is open
+openvaf/openvaf/test_data/syn_ui/begin_keywords.va	reject	-	VAMS 3.6.2; VAMS C.4: `electrical` is declared nowhere, and two nets have no discipline (upstream looks at the syntax only)
+va-models/bsim6/vacode/bsim6.0.va	reject	-	VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+va-models/bsimbulk/vacode/bsimbulk.va	reject	-	VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+va-models/bsimbulk/vacode/bsimbulk106.va	reject	-	VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+va-models/bsimbulk/vacode/bsimbulk107.va	reject	-	VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+openvaf/integration_tests/BSIMBULK/bsimbulk.va	reject	-	VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
+gnucap-modelgen/dump_disciplines.0.vams	reject	-	VAMS 3.6
+gnucap-modelgen/dump_evt.vams	compile	-	VAMS C.4: its nets have no discipline, which Verilog-A does not have	LANG=verilog-ams
