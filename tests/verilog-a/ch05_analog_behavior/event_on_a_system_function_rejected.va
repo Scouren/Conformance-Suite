@@ -1,0 +1,15 @@
+// §5.10: an analog event expression is a global event (initial_step,
+// final_step), a monitored event (cross, above, timer), a named event, or an
+// `or` of them. `$abstime` is a system function, not an event.
+//
+//! lrm 5.10
+//! reject-only E0706
+`include "disciplines.vams"
+module m(p);
+  inout p; electrical p;
+  real x;
+  analog begin
+    @($abstime) x = 1.0;
+    I(p) <+ x * V(p);
+  end
+endmodule

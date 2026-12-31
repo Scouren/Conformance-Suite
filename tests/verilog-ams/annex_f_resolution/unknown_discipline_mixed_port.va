@@ -64,6 +64,7 @@
 //! lrm F.2.2:10
 //! lrm F.2.2:15
 //! lrm F.2.1:7
+//! lrm 7.8.4
 //! reject-only E0903
 //! reject E0922
 //! neighbour resolveto_resolution.va

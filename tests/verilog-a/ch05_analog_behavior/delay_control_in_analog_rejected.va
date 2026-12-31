@@ -6,6 +6,7 @@
 //
 //! lrm 5.2
 //! lrm 5.2:1001
+//! lrm A.6.5
 //! reject-only E0254
 //! neighbour analog_block.va
 `include "disciplines.vams"

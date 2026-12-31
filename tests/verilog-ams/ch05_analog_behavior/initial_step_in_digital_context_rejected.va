@@ -20,6 +20,7 @@
 //! lrm 5.10:3
 //! reject-only digital context
 //! neighbour cross_expr_tol_and_time_tol_both_hold.va
+//! reject-only E0708
 `include "disciplines.vams"
 `timescale 1ns/1ps
 module b3_initial_step_in_digital_context(p);

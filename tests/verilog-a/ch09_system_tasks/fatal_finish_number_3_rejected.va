@@ -14,6 +14,7 @@
 //! lrm 9.7.3
 //! lrm 9.7.3:2
 //! reject-only finish_number
+//! reject-only E0824
 //! neighbour fatal_finish_number_2_exit_status.va
 `include "check.vh"
 module b6_fatal_finish_number_3_rejected(p, n);

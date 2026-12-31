@@ -1,0 +1,11 @@
+// §6.6.1: a genvar shall not be assigned x or z. The analog for loop's
+// initial assignment gives `i` the value 1'bx. Neighbour, the same in a
+// generate loop: genvar_set_to_x_rejected.va.
+//! lrm 6.6.1
+//! reject-only E0486
+`include "disciplines.vams"
+module m(p);
+  inout p; electrical p;
+  genvar i;
+  analog for (i = 1'bx; i < 2; i = i + 1) I(p) <+ V(p);
+endmodule

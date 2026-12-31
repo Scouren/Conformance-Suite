@@ -5,6 +5,7 @@
 // The string below opens on one line and closes on the next. Legal
 // neighbour: b_A_8_8_strings.v.
 //! inherited IEEE 1364-2005 A.8.8
+//! lrm 2.7
 //! reject E0138
 //! reject a string literal may not span lines
 //! neighbour b_A_8_8_strings.v
