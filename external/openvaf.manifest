@@ -13,7 +13,7 @@ verilog-a	reject	openvaf/test_data/ui/param_ty.va
 verilog-a	reject	openvaf/test_data/ui/port_without_direction.va
 verilog-a	reject	openvaf/test_data/ui/transition_tolerance_err.va
 verilog-a	reject	openvaf/test_data/ui/vams2023_jumps.va
-verilog-a	compile	openvaf/test_data/syn_ui/begin_keywords.va
+verilog-a	reject	openvaf/test_data/syn_ui/begin_keywords.va	-	LRM=VAMS 3.6.2; VAMS C.4: `electrical` is declared nowhere, and two nets have no discipline (upstream looks at the syntax only)
 verilog-a	reject	openvaf/test_data/syn_ui/begin_keywords_err.va
 verilog-a	compile	openvaf/test_data/syn_ui/module_overwrite_unknown_lint.va
 verilog-a	reject	openvaf/test_data/syn_ui/overwrite_reserved_ident.va
@@ -25,7 +25,7 @@ verilog-a	compile	integration_tests/ASMHEMT/asmhemt.va
 verilog-a	reject	integration_tests/BSIM3/bsim3.va	-	LRM=VAMS-2023 2.7 (+1364-2005 3.6; VD-021) (forbids it; suite issue #1)
 verilog-a	reject	integration_tests/BSIM4/bsim4.va	-	LRM=VAMS-2023 2.7 (VD-021) (forbids it; suite issue #1)
 verilog-a	reject	integration_tests/BSIM6/bsim6.va	-	LRM=VAMS-2023 A.6.3/A.6.4 (Syntax 5-1) (forbids it; suite issue #1)
-verilog-a	compile	integration_tests/BSIMBULK/bsimbulk.va
+verilog-a	reject	integration_tests/BSIMBULK/bsimbulk.va	-	LRM=VAMS-2023 2.7 (+1364-2005 3.6): a string literal is contained on a single line
 verilog-a	compile	integration_tests/BSIMCMG/bsimcmg.va
 verilog-a	compile	integration_tests/BSIMCMG/bsimimg.va
 verilog-a	compile	integration_tests/BSIMIMG/bsimimg.va

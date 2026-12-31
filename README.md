@@ -253,13 +253,15 @@ Where the governing LRM (IEEE 1364-2005, VAMS-2023) decides a test
 differently from its upstream suite, `external/expectations.tsv` overrides
 the row's want and gold and names the clause, written into the row as
 `LRM=`. Most are upstream tests of a construct the LRM forbids, now `reject`
-(issue #1); the gold files it adds live in `external/gold/`. A name there that
-no manifest has stops `manifests.py`.
+(issue #1); the gold files it adds live in `external/gold/`. `drop` leaves a
+test out that asks for one of several answers the LRM allows, or for a rule it
+does not have, and says which clause is silent. `LANG=` runs a test as another
+language. A name there that no manifest has stops `manifests.py`.
 
 | Manifest | Upstream | Selected | Rule |
 |---|---|---:|---|
-| `ivtest` | Icarus Verilog `ivtest` | 1854 | `regress-vlg.list` ("any simulator that supports standard Verilog") and the vvp JSON tests, without Icarus-only options or non-1364 system tasks |
-| `sv-tests` | chipsalliance/sv-tests | 131 | tests whose text is IEEE 1364-2005 |
+| `ivtest` | Icarus Verilog `ivtest` | 1833 | `regress-vlg.list` ("any simulator that supports standard Verilog") and the vvp JSON tests, without Icarus-only options or non-1364 system tasks |
+| `sv-tests` | chipsalliance/sv-tests | 130 | tests whose text is IEEE 1364-2005 |
 | `ispras-1364` | ISP RAS `ieee-1364-2005` | 327 | the standard's own examples; POSITIVE compile, NEGATIVE reject, VARYING left out |
 | `openvaf` | OpenVAF-Reloaded | 65 | diagnostic tests (an `error` in the expected log means reject) and the integration-test models |
 | `gnucap-modelgen` | gnucap-modelgen-verilog | 195 | model tests; `.error.` names reject |

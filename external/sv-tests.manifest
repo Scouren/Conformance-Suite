@@ -4,6 +4,7 @@
 # left out: 98 needing runner flags or UVM
 # left out: 37 with no module (a preprocessor-only test)
 # left out: 6 calling a non-1364 system task
+# left out: 1 asking for what the standard leaves open or does not say (expectations.tsv)
 #root sv-tests/tests
 verilog	reject	chapter-10/10.3--proc-assignment--bad.sv	-	STD=1364-2005
 verilog	compile	chapter-10/10.3.1--net-decl-assignment.sv	-	STD=1364-2005
@@ -88,7 +89,6 @@ verilog	compile	chapter-5/5.6.4--compiler-directives-celldefine.sv	-	STD=1364-20
 verilog	compile	chapter-5/5.6.4--compiler-directives-debug-line.sv	-	STD=1364-2005
 verilog	compile	chapter-5/5.6.4--compiler-directives-default-nettype.sv	-	STD=1364-2005
 verilog	compile	chapter-5/5.6.4--compiler-directives-include.sv	-	STD=1364-2005
-verilog	compile	chapter-5/5.6.4--compiler-directives-pragma.sv	-	STD=1364-2005
 verilog	compile	chapter-5/5.6.4--compiler-directives-resetall.sv	-	STD=1364-2005
 verilog	compile	chapter-5/5.6.4--compiler-directives-timescale.sv	-	STD=1364-2005
 verilog	compile	chapter-5/5.6.4--compiler-directives-unconnected-drive.sv	-	STD=1364-2005

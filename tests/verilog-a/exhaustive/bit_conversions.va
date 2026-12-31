@@ -7,7 +7,6 @@
 module ex122_bit_conversions(p, n);
   inout p, n;
   electrical p, n;
-  integer bits;
   analog begin
     // §9.11 also permits $rtoi and $itor in analog code. Their numerical
     // conversions run in ch09_system_tasks/conversion_functions.va and
@@ -15,8 +14,8 @@ module ex122_bit_conversions(p, n);
     // 1.0 is 0x3FF0000000000000 = 4607182418800017408.
     `CHECKI("$realtobits(1.0)", $realtobits(1.0), 4607182418800017408);
     `CHECKX("$bitstoreal round trip", $bitstoreal($realtobits(0.1)), 0.1);
-    bits = $realtobits(-2.5);
-    `CHECKX("round trip of a negative", $bitstoreal(bits), -2.5);
+    // (Not through a variable: the pattern has 64 bits, an `integer` keeps 32, 3.2.)
+    `CHECKX("round trip of a negative", $bitstoreal($realtobits(-2.5)), -2.5);
     // §9.14 $clog2 is the ceiling of the base-2 log: the bits needed for N values.
     `CHECKI("$clog2(1)", $clog2(1), 0);
     `CHECKI("$clog2(2)", $clog2(2), 1);

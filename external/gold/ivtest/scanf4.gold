@@ -1,1 +1,6 @@
+FAILED(b) argument value, expected 01xxzxz, got 00000000000000000000000000000000000000000000000000000000001zxzxz
+FAILED(o) argument value, expected 01234567xzxzx, got 00000000001234567xzxzz
+FAILED(d8) argument value, expected x, got                    z
+FAILED(h1) argument value, expected 0123456789xzxzx, got 00123456789xzxzz
+FAILED(h3) argument value, expected 0123456789xzxzx, got 00123456789xzxzz
 FAILED(ep) to parse zero arguments found          -1

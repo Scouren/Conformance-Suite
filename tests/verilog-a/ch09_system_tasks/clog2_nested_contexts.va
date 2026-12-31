@@ -26,8 +26,7 @@
 // width 32: (7+1)/2=4; its separate $clog2 is 2. These neighbours ensure the
 // argument context does not leak into ordinary analog arithmetic or calls.
 // Wide bitwise values and aliases keep their bits: 2**32+1 -> 33, and the
-// 33-bit all-ones literal -> 33. Wider arithmetic limitations have named
-// neighbours reject_clog2_wide_arithmetic{,_default}.va, not an XFAIL.
+// 33-bit all-ones literal -> 33.
 //! lrm 9.14
 //! lrm 6.3.4
 //! lrm 6.3.4:1000

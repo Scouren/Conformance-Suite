@@ -8,10 +8,6 @@
 // way it is interpolated, and 1.0 > 0.5 makes hi = 1. One check, printed by
 // the digital $strobe at 1 ns.
 //
-// The legal neighbour of probe_in_continuous_assign_refused.va: the same
-// probe, read here by a procedural statement instead of a continuous
-// assignment.
-//
 //! lrm 7.3.6.3
 //! analysis tran
 //! time 0, 2n

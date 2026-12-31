@@ -5,8 +5,7 @@
 // rate becomes 1.5 in the second event. Integer-second deadlines 0,2,3,6
 // give four fires. One source call per accepted point gives 1,2,3,4 lines;
 // repeating the function to compute the final period would add extra lines.
-// Each of four points checks both counts, giving checks = 8. Refusal neighbor:
-// timer_changed_effectful_file_function_input_rejected.va changes a call input.
+// Each of four points checks both counts, giving checks = 8.
 //! lrm 4.2.2
 //! lrm 5.10.3.3
 //! lrm 9.5.9
