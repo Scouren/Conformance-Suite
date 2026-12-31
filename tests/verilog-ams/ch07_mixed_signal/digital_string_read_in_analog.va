@@ -2,13 +2,16 @@
 // whatever the variable's type. A tool that has no conversion for a string
 // (Table 7-1 converts no string) refuses it as a limitation, never as a rule.
 //
-// BY HAND: s is "a" from 1 ns on, so x = 1.0 once the analog block runs after
-// 2 ns; the check is gated on $abstime so it does not read s before `initial`.
+// BY HAND: in units of 1 ns (the unit of a source without `timescale is the
+// tool's own, IEEE 1364-2005 19.8), s is "a" from 1 ns on, so x = 1.0 once the
+// analog block runs after 2 ns; the check is gated on $abstime so it does not
+// read s before `initial`.
 //
 //! lrm 7.3.2
 //! wave V(p) = 1, 1
 //! time 0, 5n
 //! analysis tran
+`timescale 1ns/1ns
 `include "check.vh"
 `include "disciplines.vams"
 module m(p);
