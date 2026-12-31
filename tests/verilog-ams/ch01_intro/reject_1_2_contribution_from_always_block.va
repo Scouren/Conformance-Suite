@@ -15,6 +15,7 @@
 //
 //! lrm 1.2
 //! lrm 1.2:1000
+//! lrm 7.3
 //! reject-only E0435
 //! neighbour analog_and_digital_declarations_coexist.va
 `include "disciplines.vams"

@@ -18,6 +18,7 @@
 //
 //! lrm 5.6.8.2
 //! lrm 5.6.8.2:2
+//! lrm 5.6.7.2
 //! reject-only E0409
 //! neighbour hierarchical_named_branch_accumulates.va
 `include "disciplines.vams"

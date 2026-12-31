@@ -15,6 +15,7 @@
 //
 //! lrm 2.8.1
 //! lrm 2.8.1:1001
+//! lrm 6.8
 //! reject-only E0362
 //! neighbour escaped_identifiers.va
 `include "disciplines.vams"

@@ -16,17 +16,3 @@ suite out at `tests/conformance` and runs `tests/` through its own harness
 | `osdi/` | ngspice decks over `--emit-osdi` models, described in `MANIFEST` |
 | `external/` | The external analog suites' manifests and triage (`cmcqa`, `hicum-qa`, `va-models`, `vampyre`, `xyce`) |
 | `ieee1364/` | Support scripts for a 1364 chapter (the protected-envelope vector check) |
-| `xfail` | VerA's own expected failures under its harness |
-
-## xfail
-
-One test per line: its path relative to the suite root, then `#` and the
-reason. Lines starting with `#` are comments.
-
-```
-tests/verilog/28_protected_envelopes/protected_md5_digest.v # Protected-envelope decryption and its test key-provider adapter are unavailable (E0146).
-```
-
-A listed test that passes fails the run, so remove its line once VerA meets
-the rule. This list is VerA's harness's; `tools/vera.xfail` is the `conform`
-baseline for the same tool and is kept separately.

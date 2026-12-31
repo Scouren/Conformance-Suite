@@ -21,6 +21,7 @@
 //
 //! lrm 9.5.4
 //! lrm 9.5.4.2
+//! lrm 9.5.2
 //! reject-only E0888
 //! reject `$fscanf`'s descriptor argument is a real
 `include "disciplines.vams"

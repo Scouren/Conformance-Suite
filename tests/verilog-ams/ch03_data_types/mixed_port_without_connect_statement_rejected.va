@@ -14,6 +14,7 @@
 //
 //! lrm 3.11
 //! lrm 3.11:3
+//! lrm 7.8.4
 //! reject-only E0927
 //! neighbour mixed_port_with_connect_statement.va
 `include "check.vh"

@@ -7,6 +7,7 @@
 // Legal neighbour: port_signed_inheritance.v (each port declared
 // once as a port).
 //! inherited IEEE 1364-2005 12.3.3
+//! lrm 6.2
 //! reject E0218
 //! reject port redeclared in the module body
 //! neighbour port_signed_inheritance.v

@@ -16,6 +16,7 @@
 //
 //! lrm G.1
 //! lrm 4.5.13
+//! lrm 9
 //! reject-only E0808
 //! neighbour ../ch04_expressions/limexp.va
 `include "disciplines.vams"

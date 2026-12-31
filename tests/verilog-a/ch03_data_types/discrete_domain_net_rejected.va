@@ -1,0 +1,22 @@
+// Annex C.4: "the domain binding type discrete shall be an error in
+// Verilog-A." A net of a discipline that declares `domain discrete` is such a
+// use; Annex D.1's `logic` is one.
+//
+// EXACTLY ONE RULE IS BROKEN: `d` is declared, never probed and never
+// contributed to (that is contribution_to_discrete_net_rejected.va, §5.6.1,
+// which a Verilog-AMS tool refuses for a different reason), and the analog
+// block is a legal 1-ohm load on the electrical port.
+//
+// The Verilog-AMS reading of the same source is legal: `logic d;` is a digital
+// port there.
+//
+//! lrm C.4
+//! lrm C.7
+//! lrm 3.6.2.2
+//! reject-only E0250
+`include "disciplines.vams"
+module ch3_discrete_domain_net(p, d);
+  inout p; electrical p;
+  input d; logic d;
+  analog I(p) <+ V(p);
+endmodule

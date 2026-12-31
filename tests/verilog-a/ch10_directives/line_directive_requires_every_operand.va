@@ -15,6 +15,7 @@
 // E0128 is VerA's "malformed `line directive".
 //
 //! lrm 10.7
+//! inherited IEEE 1364-2005 19.7
 //! reject-only E0128
 `include "disciplines.vams"
 `line 10 "virtual.va"

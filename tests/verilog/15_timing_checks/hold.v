@@ -30,6 +30,7 @@
 // notifier's transcript lines above are what this checks.
 // gold: hand derivation, §15.2.2 (above)
 //! inherited IEEE 1364-2005 15.2 15.2.2 15.5
+//! warn W1199
 `timescale 1ns/1ns
 module b_15_2_2_hold_ff(clk, d);
   input clk, d;

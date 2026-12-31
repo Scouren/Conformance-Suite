@@ -36,6 +36,7 @@
 //
 //! lrm C.7
 //! lrm 5.10.5
+//! lrm 5.10.1
 //! reject-only E0704
 //! reject posedge
 //! reject negedge
