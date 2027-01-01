@@ -7,11 +7,12 @@
 <rect class="trk" x="172" y="38" width="12" height="12" rx="3"/><text class="m" x="190" y="48">Not supported</text>
 <text x="16" y="77">VerA</text>
 <rect class="trk" x="150" y="64" width="430" height="18" rx="4"><title>0 not supported</title></rect>
-<rect class="p" x="150.0" y="64" width="428.0" height="18" rx="4"><title>753 passed (100.0%)</title></rect>
-<text x="592" y="77"><tspan font-weight="600">100.0%</tspan><tspan class="m"> 753 / 753</tspan></text>
+<rect class="p" x="150.0" y="64" width="426.3" height="18" rx="4"><title>753 passed (99.6%)</title></rect>
+<rect class="f" x="578.3" y="64" width="1.0" height="18" rx="4"><title>3 failed (0.4%)</title></rect>
+<text x="592" y="77"><tspan font-weight="600">99.6%</tspan><tspan class="m"> 753 / 756</tspan></text>
 <text x="16" y="111">OpenVAF-Reloaded</text>
-<rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>669 not supported</title></rect>
-<rect class="p" x="150.0" y="98" width="8.3" height="18" rx="4"><title>18 passed (2.4%)</title></rect>
-<rect class="f" x="160.3" y="98" width="35.7" height="18" rx="4"><title>66 failed (8.8%)</title></rect>
-<text x="592" y="111"><tspan font-weight="600">2.4%</tspan><tspan class="m"> 18 / 753</tspan></text>
+<rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>672 not supported</title></rect>
+<rect class="p" x="150.0" y="98" width="8.2" height="18" rx="4"><title>18 passed (2.4%)</title></rect>
+<rect class="f" x="160.2" y="98" width="35.5" height="18" rx="4"><title>66 failed (8.7%)</title></rect>
+<text x="592" y="111"><tspan font-weight="600">2.4%</tspan><tspan class="m"> 18 / 756</tspan></text>
 </svg>

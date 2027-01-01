@@ -5,57 +5,42 @@
 <path class="f1" d="M82.8 38.0h8.1v8.1h-8.1z"/><text class="m" x="96.89999999999999" y="47">ngspice</text>
 <path class="f2" d="M156.5 37.0l5.0 9.0h-9.9z"/><text class="m" x="166.5" y="47">Xyce</text>
 <path class="f3" d="M207.4 36.4l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/><text class="m" x="217.4" y="47">VACASK</text>
-<path class="f4" d="M278.7 37.0h3.4v3.2h3.2v3.4h-3.2v3.2h-3.4v-3.2h-3.2v-3.4h3.2z"/><text class="m" x="290.4" y="47">circuit-spice</text>
-<path class="g" d="M46 259.1H378"/><text class="m" x="40" y="263.1" text-anchor="end">10</text>
-<path class="g" d="M46 121.2H378"/><text class="m" x="40" y="125.2" text-anchor="end">100</text>
+<path class="g" d="M46 284.7H378"/><text class="m" x="40" y="288.7" text-anchor="end">10</text>
+<path class="g" d="M46 146.8H378"/><text class="m" x="40" y="150.8" text-anchor="end">100</text>
 <path class="g" d="M53.6 62V290"/><text class="m" x="53.6" y="307" text-anchor="middle">1</text>
 <path class="g" d="M132.5 62V290"/><text class="m" x="132.5" y="307" text-anchor="middle">10</text>
 <path class="g" d="M211.3 62V290"/><text class="m" x="211.3" y="307" text-anchor="middle">100</text>
 <path class="g" d="M290.2 62V290"/><text class="m" x="290.2" y="307" text-anchor="middle">1k</text>
 <path class="g" d="M369.0 62V290"/><text class="m" x="369.0" y="307" text-anchor="middle">10k</text>
 <text class="m" x="212.0" y="323" text-anchor="middle">devices</text>
-<path class="f0 d" d="M136.9 233.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, multi_analysis/bench_sens_diffpair: 13 devices, 0.0058 s, 15 MiB</title></path>
-<path class="f0 d" d="M86.7 238.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/balanced: 3 devices, 0.004 s, 14 MiB</title></path>
-<path class="f0 d" d="M110.4 238.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/bench_sens_bridge: 6 devices, 0.004 s, 14 MiB</title></path>
-<path class="f0 d" d="M96.5 234.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/bjt_infinite_defaults: 4 devices, 0.0044 s, 15 MiB</title></path>
-<path class="f0 d" d="M86.7 235.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/diode_ngspice: 3 devices, 0.004 s, 15 MiB</title></path>
-<path class="f0 d" d="M86.7 238.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/divider: 3 devices, 0.0037 s, 14 MiB</title></path>
-<path class="f0 d" d="M86.7 238.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/high_impedance: 3 devices, 0.0037 s, 14 MiB</title></path>
-<path class="f0 d" d="M86.7 238.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/low_impedance: 3 devices, 0.0037 s, 14 MiB</title></path>
-<path class="f0 d" d="M86.7 238.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/negative_bias: 3 devices, 0.0037 s, 14 MiB</title></path>
-<path class="f1 d" d="M138.4 237.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, multi_analysis/bench_sens_diffpair: 13 devices, 0.0058 s, 14 MiB</title></path>
-<path class="s1 d" d="M112.0 236.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/ac_ladder: 6 devices, 0.0061 s, 14 MiB, wrong answer</title></path>
-<path class="s1 d" d="M105.7 237.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/ac_parallel_rc: 5 devices, 0.0058 s, 14 MiB, wrong answer</title></path>
-<path class="f1 d" d="M88.2 237.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/balanced: 3 devices, 0.0059 s, 14 MiB</title></path>
-<path class="f1 d" d="M112.0 237.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/bench_sens_bridge: 6 devices, 0.0057 s, 14 MiB</title></path>
-<path class="f1 d" d="M98.1 238.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/bjt_infinite_defaults: 4 devices, 0.0057 s, 14 MiB</title></path>
-<path class="f1 d" d="M88.2 238.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/diode_ngspice: 3 devices, 0.0054 s, 14 MiB</title></path>
-<path class="f1 d" d="M88.2 238.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/divider: 3 devices, 0.0051 s, 14 MiB</title></path>
-<path class="f1 d" d="M88.2 237.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/high_impedance: 3 devices, 0.0054 s, 14 MiB</title></path>
-<path class="f1 d" d="M88.2 238.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/low_impedance: 3 devices, 0.0053 s, 14 MiB</title></path>
-<path class="f1 d" d="M88.2 237.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/negative_bias: 3 devices, 0.0054 s, 14 MiB</title></path>
-<path class="f4 d" d="M143.6 254.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, multi_analysis/bench_sens_diffpair: 13 devices, 0.0019 s, 10 MiB</title></path>
-<path class="f4 d" d="M93.4 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/balanced: 3 devices, 0.0015 s, 9 MiB</title></path>
-<path class="f4 d" d="M117.1 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/bench_sens_bridge: 6 devices, 0.0016 s, 9 MiB</title></path>
-<path class="f4 d" d="M103.2 254.0h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/bjt_infinite_defaults: 4 devices, 0.0017 s, 11 MiB</title></path>
-<path class="f4 d" d="M93.4 257.4h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/diode_ngspice: 3 devices, 0.0016 s, 10 MiB</title></path>
-<path class="f4 d" d="M93.4 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/divider: 3 devices, 0.0015 s, 9 MiB</title></path>
-<path class="f4 d" d="M93.4 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/high_impedance: 3 devices, 0.0015 s, 9 MiB</title></path>
-<path class="f4 d" d="M93.4 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/low_impedance: 3 devices, 0.0015 s, 9 MiB</title></path>
-<path class="f4 d" d="M93.4 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, sens/negative_bias: 3 devices, 0.0015 s, 9 MiB</title></path>
-<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M141.5 238.2L212.3 236.7L290.3 230.5L369.0 188.4"/>
-<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M141.5 239.1L212.3 236.7L290.3 220.3L369.0 141.3"/>
-<path class="s4" stroke-width="2.5" stroke-linejoin="round" d="M141.5 264.9L212.3 264.8L290.3 264.0L369.0 202.3"/>
-<path class="f0 r" d="M136.0 238.2a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_10: 13 devices, 0.0046 s, 14 MiB</title></path>
-<path class="f0 r" d="M206.8 236.7a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_100: 103 devices, 0.005 s, 15 MiB</title></path>
-<path class="f0 r" d="M284.8 230.5a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_1000: 1,003 devices, 0.0706 s, 16 MiB</title></path>
-<path class="f0 r" d="M363.5 188.4a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_10000: 10,003 devices, 6.67 s, 33 MiB</title></path>
-<path class="f1 r" d="M136.5 234.1h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_10: 13 devices, 0.0065 s, 14 MiB</title></path>
-<path class="f1 r" d="M207.4 231.8h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_100: 103 devices, 0.0116 s, 15 MiB</title></path>
-<path class="f1 r" d="M285.3 215.3h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_1000: 1,003 devices, 0.279 s, 19 MiB</title></path>
-<path class="f1 r" d="M364.1 136.4h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_10000: 10,003 devices, 32.3 s, 71 MiB</title></path>
-<path class="f4 r" d="M139.4 258.8h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sens_divider_10: 13 devices, 0.0017 s, 9 MiB</title></path>
-<path class="f4 r" d="M210.2 258.8h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sens_divider_100: 103 devices, 0.0017 s, 9 MiB</title></path>
-<path class="f4 r" d="M288.2 257.9h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sens_divider_1000: 1,003 devices, 0.0022 s, 9 MiB</title></path>
-<path class="f4 r" d="M366.9 196.2h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/sens_divider_10000: 10,003 devices, 0.0093 s, 26 MiB</title></path>
+<path class="f0 d" d="M136.9 259.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, multi_analysis/bench_sens_diffpair: 13 devices, 0.0095 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.7 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/balanced: 3 devices, 0.007 s, 14 MiB</title></path>
+<path class="f0 d" d="M110.4 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/bench_sens_bridge: 6 devices, 0.0068 s, 14 MiB</title></path>
+<path class="f0 d" d="M96.5 260.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/bjt_infinite_defaults: 4 devices, 0.0074 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.7 260.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/diode_ngspice: 3 devices, 0.0068 s, 15 MiB</title></path>
+<path class="f0 d" d="M86.7 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/divider: 3 devices, 0.0069 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.7 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/high_impedance: 3 devices, 0.0069 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.7 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/low_impedance: 3 devices, 0.0068 s, 14 MiB</title></path>
+<path class="f0 d" d="M86.7 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, sens/negative_bias: 3 devices, 0.0068 s, 14 MiB</title></path>
+<path class="f1 d" d="M138.4 262.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, multi_analysis/bench_sens_diffpair: 13 devices, 0.0111 s, 14 MiB</title></path>
+<path class="s1 d" d="M112.0 262.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/ac_ladder: 6 devices, 0.0099 s, 14 MiB, wrong answer</title></path>
+<path class="s1 d" d="M105.7 263.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/ac_parallel_rc: 5 devices, 0.0092 s, 14 MiB, wrong answer</title></path>
+<path class="f1 d" d="M88.2 263.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/balanced: 3 devices, 0.0091 s, 14 MiB</title></path>
+<path class="f1 d" d="M112.0 264.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/bench_sens_bridge: 6 devices, 0.0094 s, 14 MiB</title></path>
+<path class="f1 d" d="M98.1 264.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/bjt_infinite_defaults: 4 devices, 0.01 s, 14 MiB</title></path>
+<path class="f1 d" d="M88.2 263.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/diode_ngspice: 3 devices, 0.0097 s, 14 MiB</title></path>
+<path class="f1 d" d="M88.2 263.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/divider: 3 devices, 0.0091 s, 14 MiB</title></path>
+<path class="f1 d" d="M88.2 263.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/high_impedance: 3 devices, 0.0095 s, 14 MiB</title></path>
+<path class="f1 d" d="M88.2 264.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/low_impedance: 3 devices, 0.0093 s, 14 MiB</title></path>
+<path class="f1 d" d="M88.2 263.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, sens/negative_bias: 3 devices, 0.0094 s, 14 MiB</title></path>
+<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M141.5 263.8L212.3 262.8L290.3 256.0L369.0 214.0"/>
+<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M141.5 264.8L212.3 262.0L290.3 245.3L369.0 167.2"/>
+<path class="f0 r" d="M136.0 263.8a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_10: 13 devices, 0.0069 s, 14 MiB</title></path>
+<path class="f0 r" d="M206.8 262.8a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_100: 103 devices, 0.0086 s, 14 MiB</title></path>
+<path class="f0 r" d="M284.8 256.0a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_1000: 1,003 devices, 0.0947 s, 16 MiB</title></path>
+<path class="f0 r" d="M363.5 214.0a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/sens_divider_10000: 10,003 devices, 8.24 s, 33 MiB</title></path>
+<path class="f1 r" d="M136.5 259.8h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_10: 13 devices, 0.0095 s, 14 MiB</title></path>
+<path class="f1 r" d="M207.4 257.1h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_100: 103 devices, 0.0171 s, 15 MiB</title></path>
+<path class="f1 r" d="M285.3 240.4h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_1000: 1,003 devices, 0.405 s, 19 MiB</title></path>
+<path class="f1 r" d="M364.1 162.2h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/sens_divider_10000: 10,003 devices, 36 s, 71 MiB</title></path>
 </svg>

@@ -7,16 +7,16 @@
 <rect class="trk" x="172" y="38" width="12" height="12" rx="3"/><text class="m" x="190" y="48">Not supported</text>
 <text x="16" y="77">VerA</text>
 <rect class="trk" x="150" y="64" width="430" height="18" rx="4"><title>0 not supported</title></rect>
-<rect class="p" x="150.0" y="64" width="428.0" height="18" rx="4"><title>3585 passed (100.0%)</title></rect>
-<text x="592" y="77"><tspan font-weight="600">100.0%</tspan><tspan class="m"> 3585 / 3585</tspan></text>
+<rect class="p" x="150.0" y="64" width="427.6" height="18" rx="4"><title>3567 passed (99.9%)</title></rect>
+<text x="592" y="77"><tspan font-weight="600">99.9%</tspan><tspan class="m"> 3567 / 3570</tspan></text>
 <text x="16" y="111">Icarus Verilog</text>
 <rect class="trk" x="150" y="98" width="430" height="18" rx="4"><title>42 not supported</title></rect>
-<rect class="p" x="150.0" y="98" width="356.6" height="18" rx="4"><title>2990 passed (83.4%)</title></rect>
-<rect class="f" x="508.6" y="98" width="64.3" height="18" rx="4"><title>553 failed (15.4%)</title></rect>
-<text x="592" y="111"><tspan font-weight="600">83.4%</tspan><tspan class="m"> 2990 / 3585</tspan></text>
+<rect class="p" x="150.0" y="98" width="356.7" height="18" rx="4"><title>2978 passed (83.4%)</title></rect>
+<rect class="f" x="508.7" y="98" width="64.2" height="18" rx="4"><title>550 failed (15.4%)</title></rect>
+<text x="592" y="111"><tspan font-weight="600">83.4%</tspan><tspan class="m"> 2978 / 3570</tspan></text>
 <text x="16" y="145">Verilator</text>
 <rect class="trk" x="150" y="132" width="430" height="18" rx="4"><title>42 not supported</title></rect>
-<rect class="p" x="150.0" y="132" width="289.9" height="18" rx="4"><title>2434 passed (67.9%)</title></rect>
-<rect class="f" x="441.9" y="132" width="131.0" height="18" rx="4"><title>1109 failed (30.9%)</title></rect>
-<text x="592" y="145"><tspan font-weight="600">67.9%</tspan><tspan class="m"> 2434 / 3585</tspan></text>
+<rect class="p" x="150.0" y="132" width="291.5" height="18" rx="4"><title>2437 passed (68.3%)</title></rect>
+<rect class="f" x="443.5" y="132" width="129.4" height="18" rx="4"><title>1091 failed (30.6%)</title></rect>
+<text x="592" y="145"><tspan font-weight="600">68.3%</tspan><tspan class="m"> 2437 / 3570</tspan></text>
 </svg>

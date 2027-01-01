@@ -5,10 +5,8 @@
 <path class="f1" d="M82.8 38.0h8.1v8.1h-8.1z"/><text class="m" x="96.89999999999999" y="47">ngspice</text>
 <path class="f2" d="M156.5 37.0l5.0 9.0h-9.9z"/><text class="m" x="166.5" y="47">Xyce</text>
 <path class="f3" d="M207.4 36.4l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/><text class="m" x="217.4" y="47">VACASK</text>
-<path class="f4" d="M278.7 37.0h3.4v3.2h3.2v3.4h-3.2v3.2h-3.4v-3.2h-3.2v-3.4h3.2z"/><text class="m" x="290.4" y="47">circuit-spice</text>
-<path class="g" d="M46 271.2H378"/><text class="m" x="40" y="275.2" text-anchor="end">10</text>
-<path class="g" d="M46 183.6H378"/><text class="m" x="40" y="187.6" text-anchor="end">100</text>
-<path class="g" d="M46 96.0H378"/><text class="m" x="40" y="100.0" text-anchor="end">1k</text>
+<path class="g" d="M46 284.6H378"/><text class="m" x="40" y="288.6" text-anchor="end">10</text>
+<path class="g" d="M46 150.8H378"/><text class="m" x="40" y="154.8" text-anchor="end">100</text>
 <path class="g" d="M52.1 62V290"/><text class="m" x="52.1" y="307" text-anchor="middle">1</text>
 <path class="g" d="M115.5 62V290"/><text class="m" x="115.5" y="307" text-anchor="middle">10</text>
 <path class="g" d="M178.9 62V290"/><text class="m" x="178.9" y="307" text-anchor="middle">100</text>
@@ -16,97 +14,71 @@
 <path class="g" d="M305.6 62V290"/><text class="m" x="305.6" y="307" text-anchor="middle">10k</text>
 <path class="g" d="M369.0 62V290"/><text class="m" x="369.0" y="307" text-anchor="middle">100k</text>
 <text class="m" x="212.0" y="323" text-anchor="middle">devices</text>
-<path class="f0 d" d="M66.6 254.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/dc_only: 2 devices, 0.011 s, 15 MiB</title></path>
-<path class="f0 d" d="M66.6 257.2a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/deck_tran_window: 2 devices, 0.0051 s, 14 MiB</title></path>
-<path class="f0 d" d="M85.7 257.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/differential_output: 4 devices, 0.0053 s, 14 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/harmonic_count_1: 2 devices, 0.0119 s, 16 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/harmonic_count_16: 2 devices, 0.012 s, 16 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/harmonic_count_3: 2 devices, 0.0119 s, 16 MiB</title></path>
-<path class="f0 d" d="M85.7 256.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/multi_output: 4 devices, 0.0059 s, 15 MiB</title></path>
-<path class="f0 d" d="M66.6 254.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/offset: 2 devices, 0.0119 s, 15 MiB</title></path>
-<path class="f0 d" d="M66.6 254.7a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_0: 2 devices, 0.0119 s, 15 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_180: 2 devices, 0.0119 s, 16 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_30: 2 devices, 0.0118 s, 16 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_90: 2 devices, 0.0117 s, 16 MiB</title></path>
-<path class="f0 d" d="M77.8 251.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/polynomial_2: 3 devices, 0.02 s, 17 MiB</title></path>
-<path class="f0 d" d="M77.8 251.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/polynomial_3: 3 devices, 0.0204 s, 17 MiB</title></path>
-<path class="f0 d" d="M66.6 254.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/sine: 2 devices, 0.0119 s, 16 MiB</title></path>
-<path class="f1 d" d="M68.2 257.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/dc_only: 2 devices, 0.0424 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 256.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/deck_tran_window: 2 devices, 0.0082 s, 14 MiB</title></path>
-<path class="f1 d" d="M87.3 256.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/differential_output: 4 devices, 0.0082 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 257.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/harmonic_count_1: 2 devices, 0.0438 s, 14 MiB</title></path>
-<path class="s1 d" d="M68.2 256.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/harmonic_count_16: 2 devices, 0.0445 s, 14 MiB, wrong answer</title></path>
-<path class="f1 d" d="M68.2 257.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/harmonic_count_3: 2 devices, 0.0443 s, 14 MiB</title></path>
-<path class="f1 d" d="M87.3 256.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/multi_output: 4 devices, 0.0098 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 257.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/offset: 2 devices, 0.0454 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 257.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_0: 2 devices, 0.0452 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 256.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_180: 2 devices, 0.0455 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 257.0h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_30: 2 devices, 0.0448 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 257.5h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_90: 2 devices, 0.0458 s, 14 MiB</title></path>
-<path class="f1 d" d="M79.4 256.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/polynomial_2: 3 devices, 0.0513 s, 14 MiB</title></path>
-<path class="f1 d" d="M79.4 256.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/polynomial_3: 3 devices, 0.0498 s, 14 MiB</title></path>
-<path class="f1 d" d="M68.2 257.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/sine: 2 devices, 0.0445 s, 14 MiB</title></path>
-<path class="f2 d" d="M71.2 200.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/dc_only: 2 devices, 0.273 s, 60 MiB</title></path>
-<path class="f2 d" d="M71.2 200.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/deck_tran_window: 2 devices, 0.0511 s, 61 MiB</title></path>
-<path class="f2 d" d="M90.3 200.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/differential_output: 4 devices, 0.0491 s, 61 MiB</title></path>
-<path class="f2 d" d="M90.3 200.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/multi_output: 4 devices, 0.051 s, 61 MiB</title></path>
-<path class="f2 d" d="M71.2 200.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/offset: 2 devices, 0.292 s, 61 MiB</title></path>
-<path class="f2 d" d="M71.2 200.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_0: 2 devices, 0.277 s, 61 MiB</title></path>
-<path class="f2 d" d="M71.2 200.9l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_180: 2 devices, 0.274 s, 60 MiB</title></path>
-<path class="f2 d" d="M71.2 200.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_30: 2 devices, 0.275 s, 61 MiB</title></path>
-<path class="f2 d" d="M71.2 200.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_90: 2 devices, 0.273 s, 61 MiB</title></path>
-<path class="f2 d" d="M82.4 200.2l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/polynomial_2: 3 devices, 0.292 s, 61 MiB</title></path>
-<path class="f2 d" d="M82.4 200.4l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/polynomial_3: 3 devices, 0.287 s, 61 MiB</title></path>
-<path class="f2 d" d="M71.2 200.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/sine: 2 devices, 0.274 s, 61 MiB</title></path>
-<path class="f4 d" d="M73.3 263.8h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/dc_only: 2 devices, 0.011 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 272.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/deck_tran_window: 2 devices, 0.0027 s, 9 MiB</title></path>
-<path class="f4 d" d="M92.4 272.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/differential_output: 4 devices, 0.0027 s, 9 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/harmonic_count_1: 2 devices, 0.0112 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/harmonic_count_16: 2 devices, 0.0112 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/harmonic_count_3: 2 devices, 0.0113 s, 12 MiB</title></path>
-<path class="f4 d" d="M92.4 272.6h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/multi_output: 4 devices, 0.003 s, 9 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/offset: 2 devices, 0.0109 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/phase_0: 2 devices, 0.0113 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/phase_180: 2 devices, 0.0114 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/phase_30: 2 devices, 0.0113 s, 12 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/phase_90: 2 devices, 0.0112 s, 12 MiB</title></path>
-<path class="f4 d" d="M84.5 249.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/polynomial_2: 3 devices, 0.0252 s, 17 MiB</title></path>
-<path class="f4 d" d="M84.5 249.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/polynomial_3: 3 devices, 0.0259 s, 17 MiB</title></path>
-<path class="f4 d" d="M73.3 263.7h1.4v1.3h1.3v1.4h-1.3v1.3h-1.4v-1.3h-1.3v-1.4h1.3z" stroke-width="1"><title>circuit-spice, four/sine: 2 devices, 0.0115 s, 12 MiB</title></path>
-<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M120.5 252.4L181.0 251.6L244.1 246.7L307.4 211.7L370.8 140.9"/>
-<path class="s0" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 240.1L307.4 192.1"/>
-<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M120.5 257.6L181.0 257.1L244.1 253.8L307.4 225.1L370.8 155.4"/>
-<path class="s1" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 251.5L307.4 219.1"/>
-<path class="s2" stroke-width="2.5" stroke-linejoin="round" d="M120.5 202.4L181.0 201.7L244.1 199.1L307.4 178.3L370.8 112.9"/>
-<path class="s2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 199.1L307.4 177.7"/>
-<path class="s4" stroke-width="2.5" stroke-linejoin="round" d="M120.5 266.8L181.0 259.4L244.1 233.4L307.4 158.8L370.8 77.4"/>
-<path class="s4" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 223.3L307.4 153.3"/>
-<path class="f0 r" d="M115.0 252.4a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_10: 12 devices, 0.0105 s, 16 MiB</title></path>
-<path class="f0 r" d="M175.5 251.6a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_100: 108 devices, 0.056 s, 17 MiB</title></path>
-<path class="f0 r" d="M238.6 246.7a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_1000: 1,068 devices, 0.532 s, 19 MiB</title></path>
-<path class="f0 r" d="M301.9 211.7a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_10000: 10,668 devices, 18.4 s, 48 MiB</title></path>
-<path class="f0 r" d="M365.3 140.9a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_100000: 106,668 devices, 30.8 s, 307 MiB</title></path>
-<path class="f0 r" d="M240.1 240.1a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_unlike_1000: 1,068 devices, 0.473 s, 23 MiB</title></path>
-<path class="f0 r" d="M303.4 192.1a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_unlike_10000: 10,668 devices, 3.47 s, 80 MiB</title></path>
-<path class="f1 r" d="M115.6 252.6h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_10: 12 devices, 0.0554 s, 14 MiB</title></path>
-<path class="f1 r" d="M176.1 252.2h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_100: 108 devices, 0.119 s, 14 MiB</title></path>
-<path class="f1 r" d="M239.1 248.9h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_1000: 1,068 devices, 0.407 s, 16 MiB</title></path>
-<path class="f1 r" d="M302.5 220.2h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_10000: 10,668 devices, 3.69 s, 34 MiB</title></path>
-<path class="f1 r" d="M365.8 150.5h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_100000: 106,668 devices, 51.9 s, 210 MiB</title></path>
-<path class="f1 r" d="M240.5 247.9h7.2v7.2h-7.2z" stroke-width="2"><title>ngspice, sized/four_amplifier_unlike_1000: 1,068 devices, 0.412 s, 17 MiB</title></path>
-<path class="f1 r" d="M303.8 215.5h7.2v7.2h-7.2z" stroke-width="2"><title>ngspice, sized/four_amplifier_unlike_10000: 10,668 devices, 3.65 s, 39 MiB</title></path>
-<path class="f2 r" d="M120.5 196.4l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_10: 12 devices, 0.0704 s, 61 MiB</title></path>
-<path class="f2 r" d="M181.0 195.6l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_100: 108 devices, 0.116 s, 62 MiB</title></path>
-<path class="f2 r" d="M244.1 193.0l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_1000: 1,068 devices, 0.61 s, 67 MiB</title></path>
-<path class="f2 r" d="M307.4 172.3l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_10000: 10,668 devices, 7.23 s, 115 MiB</title></path>
-<path class="f2 r" d="M370.8 106.9l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_100000: 106,668 devices, 85.6 s, 641 MiB</title></path>
-<path class="f2 r" d="M244.1 194.7l4.4 8.0h-8.8z" stroke-width="2"><title>Xyce, sized/four_amplifier_unlike_1000: 1,068 devices, 0.66 s, 67 MiB</title></path>
-<path class="f2 r" d="M307.4 173.3l4.4 8.0h-8.8z" stroke-width="2"><title>Xyce, sized/four_amplifier_unlike_10000: 10,668 devices, 7.97 s, 117 MiB</title></path>
-<path class="f4 r" d="M118.4 260.7h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_10: 12 devices, 0.0045 s, 11 MiB</title></path>
-<path class="f4 r" d="M178.9 253.4h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_100: 108 devices, 0.0116 s, 14 MiB</title></path>
-<path class="f4 r" d="M242.0 227.3h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_1000: 1,068 devices, 0.0715 s, 27 MiB</title></path>
-<path class="f4 r" d="M305.3 152.8h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_10000: 10,668 devices, 0.558 s, 192 MiB</title></path>
-<path class="f4 r" d="M368.7 71.4h4.2v4.0h4.0v4.2h-4.0v4.0h-4.2v-4.0h-4.0v-4.2h4.0z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_100000: 106,668 devices, 5.2 s, 1630 MiB</title></path>
-<path class="f4 r" d="M242.5 218.9h3.0v2.9h2.9v3.0h-2.9v2.9h-3.0v-2.9h-2.9v-3.0h2.9z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_unlike_1000: 1,068 devices, 0.124 s, 35 MiB</title></path>
-<path class="f4 r" d="M305.9 148.9h3.0v2.9h2.9v3.0h-2.9v2.9h-3.0v-2.9h-2.9v-3.0h2.9z" stroke-width="2"><title>circuit-spice, sized/four_amplifier_unlike_10000: 10,668 devices, 3.04 s, 222 MiB</title></path>
+<path class="f0 d" d="M66.6 258.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/dc_only: 2 devices, 0.0182 s, 16 MiB</title></path>
+<path class="f0 d" d="M66.6 263.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/deck_tran_window: 2 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f0 d" d="M85.7 263.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/differential_output: 4 devices, 0.0081 s, 14 MiB</title></path>
+<path class="f0 d" d="M66.6 259.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/harmonic_count_1: 2 devices, 0.0193 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.6 259.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/harmonic_count_16: 2 devices, 0.0198 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.6 259.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/harmonic_count_3: 2 devices, 0.0189 s, 15 MiB</title></path>
+<path class="f0 d" d="M85.7 262.8a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/multi_output: 4 devices, 0.0088 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.6 258.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/offset: 2 devices, 0.0191 s, 16 MiB</title></path>
+<path class="f0 d" d="M66.6 258.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_0: 2 devices, 0.0192 s, 16 MiB</title></path>
+<path class="f0 d" d="M66.6 258.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_180: 2 devices, 0.0191 s, 16 MiB</title></path>
+<path class="f0 d" d="M66.6 259.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_30: 2 devices, 0.0194 s, 15 MiB</title></path>
+<path class="f0 d" d="M66.6 258.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/phase_90: 2 devices, 0.0192 s, 16 MiB</title></path>
+<path class="f0 d" d="M77.8 254.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/polynomial_2: 3 devices, 0.035 s, 17 MiB</title></path>
+<path class="f0 d" d="M77.8 254.3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/polynomial_3: 3 devices, 0.0355 s, 17 MiB</title></path>
+<path class="f0 d" d="M66.6 258.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="1"><title>ESPice, four/sine: 2 devices, 0.0197 s, 16 MiB</title></path>
+<path class="f1 d" d="M68.2 264.1h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/dc_only: 2 devices, 0.0719 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 263.4h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/deck_tran_window: 2 devices, 0.0142 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.3 264.2h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/differential_output: 4 devices, 0.0142 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 264.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/harmonic_count_1: 2 devices, 0.0744 s, 14 MiB</title></path>
+<path class="s1 d" d="M68.2 263.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/harmonic_count_16: 2 devices, 0.0737 s, 14 MiB, wrong answer</title></path>
+<path class="f1 d" d="M68.2 263.9h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/harmonic_count_3: 2 devices, 0.0747 s, 14 MiB</title></path>
+<path class="f1 d" d="M87.3 264.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/multi_output: 4 devices, 0.0159 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 264.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/offset: 2 devices, 0.0748 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 264.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_0: 2 devices, 0.0746 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 264.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_180: 2 devices, 0.075 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 264.7h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_30: 2 devices, 0.0747 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 263.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/phase_90: 2 devices, 0.0748 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 263.6h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/polynomial_2: 3 devices, 0.0842 s, 14 MiB</title></path>
+<path class="f1 d" d="M79.4 263.3h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/polynomial_3: 3 devices, 0.083 s, 14 MiB</title></path>
+<path class="f1 d" d="M68.2 263.8h3.2v3.2h-3.2z" stroke-width="1"><title>ngspice, four/sine: 2 devices, 0.0739 s, 14 MiB</title></path>
+<path class="f2 d" d="M71.2 178.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/dc_only: 2 devices, 0.574 s, 61 MiB</title></path>
+<path class="f2 d" d="M71.2 178.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/deck_tran_window: 2 devices, 0.0741 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.3 178.6l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/differential_output: 4 devices, 0.0705 s, 60 MiB</title></path>
+<path class="f2 d" d="M90.3 178.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/multi_output: 4 devices, 0.0683 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.2 178.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/offset: 2 devices, 0.576 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.2 178.1l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_0: 2 devices, 0.568 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.2 178.0l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_180: 2 devices, 0.578 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.2 178.3l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_30: 2 devices, 0.58 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.2 178.7l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/phase_90: 2 devices, 0.576 s, 60 MiB</title></path>
+<path class="f2 d" d="M82.4 177.8l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/polynomial_2: 3 devices, 0.614 s, 61 MiB</title></path>
+<path class="f2 d" d="M82.4 178.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/polynomial_3: 3 devices, 0.605 s, 60 MiB</title></path>
+<path class="f2 d" d="M71.2 178.5l2.0 3.6h-4.0z" stroke-width="1"><title>Xyce, four/sine: 2 devices, 0.582 s, 60 MiB</title></path>
+<path class="s0" stroke-width="2.5" stroke-linejoin="round" d="M120.5 256.0L181.0 254.7L244.1 247.2L307.4 193.9L370.8 85.6"/>
+<path class="s0" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 237.1L307.4 163.7"/>
+<path class="s1" stroke-width="2.5" stroke-linejoin="round" d="M120.5 265.5L181.0 263.7L244.1 257.3L307.4 214.4"/>
+<path class="s1" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 255.6L307.4 205.4"/>
+<path class="s2" stroke-width="2.5" stroke-linejoin="round" d="M120.5 179.3L181.0 179.4L244.1 174.6L307.4 143.1"/>
+<path class="s2" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="5 4" d="M244.1 176.7L307.4 142.2"/>
+<path class="f0 r" d="M115.0 256.0a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_10: 12 devices, 0.0169 s, 16 MiB</title></path>
+<path class="f0 r" d="M175.5 254.7a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_100: 108 devices, 0.0918 s, 17 MiB</title></path>
+<path class="f0 r" d="M238.6 247.2a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_1000: 1,068 devices, 0.848 s, 19 MiB</title></path>
+<path class="f0 r" d="M301.9 193.9a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_10000: 10,668 devices, 23.7 s, 48 MiB</title></path>
+<path class="f0 r" d="M365.3 85.6a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_100000: 106,668 devices, 49.7 s, 307 MiB</title></path>
+<path class="f0 r" d="M240.1 237.1a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_unlike_1000: 1,068 devices, 0.781 s, 23 MiB</title></path>
+<path class="f0 r" d="M303.4 163.7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="2"><title>ESPice, sized/four_amplifier_unlike_10000: 10,668 devices, 4.8 s, 80 MiB</title></path>
+<path class="f1 r" d="M115.6 260.6h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_10: 12 devices, 0.14 s, 14 MiB</title></path>
+<path class="f1 r" d="M176.1 258.7h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_100: 108 devices, 0.179 s, 14 MiB</title></path>
+<path class="f1 r" d="M239.1 252.3h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_1000: 1,068 devices, 0.554 s, 16 MiB</title></path>
+<path class="f1 r" d="M302.5 209.5h9.9v9.9h-9.9z" stroke-width="2"><title>ngspice, sized/four_amplifier_10000: 10,668 devices, 4.14 s, 33 MiB</title></path>
+<path class="f1 r" d="M240.5 252.0h7.2v7.2h-7.2z" stroke-width="2"><title>ngspice, sized/four_amplifier_unlike_1000: 1,068 devices, 0.555 s, 16 MiB</title></path>
+<path class="f1 r" d="M303.8 201.8h7.2v7.2h-7.2z" stroke-width="2"><title>ngspice, sized/four_amplifier_unlike_10000: 10,668 devices, 4.17 s, 39 MiB</title></path>
+<path class="f2 r" d="M120.5 173.2l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_10: 12 devices, 0.11 s, 61 MiB</title></path>
+<path class="f2 r" d="M181.0 173.4l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_100: 108 devices, 0.189 s, 61 MiB</title></path>
+<path class="f2 r" d="M244.1 168.5l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_1000: 1,068 devices, 0.971 s, 66 MiB</title></path>
+<path class="f2 r" d="M307.4 137.0l6.1 11.0h-12.1z" stroke-width="2"><title>Xyce, sized/four_amplifier_10000: 10,668 devices, 9.43 s, 114 MiB</title></path>
+<path class="f2 r" d="M244.1 172.3l4.4 8.0h-8.8z" stroke-width="2"><title>Xyce, sized/four_amplifier_unlike_1000: 1,068 devices, 1 s, 64 MiB</title></path>
+<path class="f2 r" d="M307.4 137.8l4.4 8.0h-8.8z" stroke-width="2"><title>Xyce, sized/four_amplifier_unlike_10000: 10,668 devices, 10.5 s, 116 MiB</title></path>
 </svg>
